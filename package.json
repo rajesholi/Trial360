@@ -38,7 +38,7 @@
     "promptfoo": "0.126.0",
     "supabase": "^2.119.0",
     "tailwindcss": "^4",
-    "typescript": "^5",
+    "typescript": "^7",
     "vitest": "^5.0.3",
     "xmllint-wasm": "^5.3.0"
   }
