@@ -1,0 +1,12 @@
+# SOP-007 §9 / SOC 2 CC7.1: weekly check of npm dependencies for security updates.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]

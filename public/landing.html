@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TMF360 | Real-time TMF oversight. Inspection-ready at every milestone.</title>
+<meta name="description" content="TMF360 is the trial master file in Trial360 OS: filed by zone and artifact, checked in Document Intake and QC, scored for inspection readiness, and built for 21 CFR Part 11.">
+<link rel="canonical" href="https://www.trial360os.com/landing.html">
+<link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trial360 OS">
+<meta property="og:title" content="TMF360 | Real-time TMF oversight">
+<meta property="og:description" content="A trial master file that stays inspection-ready: filed by zone and artifact, QC-reviewed and built for 21 CFR Part 11.">
+<meta property="og:url" content="https://www.trial360os.com/landing.html">
+<meta property="og:image" content="https://www.trial360os.com/images/product/tmf-navigator.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/reddit-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>
+  /* Same design as the homepage and platform page (trial360.html): floating glass header, warm hero,
+     liquid-glass cards over soft colour glows, navy glass closing card, wordmark footer. */
+  :root{
+    --ink:#1F2B4D; --ink-soft:#4A5370; --ink-faint:#5F6784; --line:#DDE0E8; --line-soft:#E9EBF1;
+    --navy:#1F2B4D; --navy-2:#18233F; --brand:#F1590F; --orange:#C9470A; --orange-dark:#9A3412; --peach:#FDF3EC;
+    --green:#1F7A4A; --green-pale:#E3F4EA;
+    --font:'Reddit Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --sec:clamp(30px,3.2vw,46px);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth; scroll-padding-top:100px;}
+  body{font-family:var(--font); font-size:16px; line-height:1.6; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; letter-spacing:-0.008em;}
+  img,svg{display:block;}
+  a{color:inherit; text-decoration:none;}
+  button{font:inherit; color:inherit; background:none; border:0; cursor:pointer;}
+  :focus-visible{outline:2px solid var(--navy); outline-offset:3px; border-radius:4px;}
+  h1,h2,h3,h4,h5{font-family:var(--font); font-weight:700; color:var(--navy); letter-spacing:-0.03em; text-wrap:balance;}
+  .sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  .skip{position:absolute; left:16px; top:-60px; z-index:100; background:var(--ink); color:#fff; padding:10px 16px; border-radius:12px; font-size:14.5px;}
+  .skip:focus{top:12px;}
+  .wrap{max-width:1300px; margin:0 auto; padding:0 40px;}
+  @media (max-width:640px){ .wrap{padding:0 16px;} }
+
+  .eyebrow{display:flex; align-items:center; gap:12px; font-size:13px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--navy); margin-bottom:14px;}
+  .eyebrow::before{content:''; width:30px; height:3px; border-radius:3px; background:var(--brand); flex:none;}
+
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; height:54px; padding:0 30px; border-radius:999px; font-weight:600; font-size:16.5px;
+    border:2px solid transparent; white-space:nowrap; transition:background .15s, border-color .15s, color .15s, transform .15s;}
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:linear-gradient(180deg,#E2652B 0%,#C9480F 100%); color:#fff; box-shadow:0 10px 22px -12px rgba(201,71,10,.8);}
+  .btn-primary:hover{background:linear-gradient(180deg,#D3571F 0%,#B23E0B 100%);}
+  .btn-outline{background:rgba(255,255,255,.7); color:var(--navy); border-color:#CBD0DB;}
+  .btn-outline:hover{border-color:var(--navy); background:#fff;}
+
+  /* ---------- HEADER: floating liquid-glass bar ---------- */
+  header{position:sticky; top:0; z-index:50; padding:12px 0 0; margin-bottom:-80px; pointer-events:none;}
+  header .wrap{max-width:1440px; padding:0 20px;}
+  nav{pointer-events:auto; position:relative; display:flex; align-items:center; justify-content:space-between; gap:28px;
+    height:68px; padding:0 14px 0 32px; border-radius:999px;
+    box-shadow:0 0 0 1px rgba(31,43,77,.05), 0 18px 40px -18px rgba(31,43,77,.32), 0 3px 10px -4px rgba(31,43,77,.10);}
+  nav::before, .nav-menu::before{content:''; position:absolute; inset:0; z-index:0; pointer-events:none; border-radius:inherit;
+    background:radial-gradient(120% 140% at 18% -40%, rgba(255,255,255,.55), rgba(255,255,255,0) 50%),
+      linear-gradient(135deg, rgba(255,255,255,.62) 0%, rgba(255,255,255,.42) 48%, rgba(255,255,255,.56) 100%);
+    -webkit-backdrop-filter:blur(10px) saturate(1.8); backdrop-filter:blur(10px) saturate(1.8);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(255,255,255,.45), inset 0 0 14px rgba(255,255,255,.22);}
+  nav::after, .nav-menu::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.2px;
+    background:linear-gradient(135deg, rgba(255,255,255,.95), rgba(255,255,255,.08) 40%, rgba(255,255,255,.08) 60%, rgba(255,255,255,.95));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  nav > *{position:relative; z-index:1;}
+  .logo{display:flex; align-items:center; gap:10px; flex:none;}
+  .logo-mark{width:32px; height:auto;}
+  .logo-word{font-weight:700; font-size:21px; letter-spacing:-0.02em; color:var(--navy); white-space:nowrap;}
+  .logo-word span{color:var(--brand);}
+  .nav-links{display:flex; align-items:center; gap:36px; margin:0 auto;}
+  .nav-links > a, .nav-drop > button{font-size:15px; font-weight:600; color:var(--navy); display:inline-flex; align-items:center; gap:6px; padding:8px 0; white-space:nowrap;}
+  .nav-links > a:hover, .nav-drop > button:hover, .nav-drop > button[aria-current]{color:var(--orange);}
+  .nav-drop{position:relative;}
+  .nav-drop svg{transition:transform .2s;}
+  .nav-drop.open svg{transform:rotate(180deg);}
+  .nav-menu{position:absolute; top:calc(100% + 18px); left:-22px; min-width:248px; padding:8px; border-radius:22px; isolation:isolate;
+    box-shadow:0 24px 48px -20px rgba(31,43,77,.38); opacity:0; visibility:hidden; transform:translateY(-8px) scale(.97); transform-origin:24% 0;
+    transition:opacity .22s, transform .32s cubic-bezier(.2,.9,.25,1.15), visibility 0s linear .32s;}
+  .nav-drop.open .nav-menu, .nav-menu:focus-within{opacity:1; visibility:visible; transform:none; transition:opacity .22s, transform .32s cubic-bezier(.2,.9,.25,1.15), visibility 0s;}
+  .nav-menu a{position:relative; z-index:1; display:block; padding:11px 16px; border-radius:14px; font-size:14.5px; font-weight:500; color:var(--navy);}
+  .nav-menu a:hover, .nav-menu a[aria-current]{background:rgba(255,255,255,.7); color:var(--orange);}
+  .nav-actions{display:flex; align-items:center; gap:10px; flex:none;}
+  .pill-btn{display:inline-flex; align-items:center; justify-content:center; height:46px; padding:0 24px; border-radius:999px; font-weight:600; font-size:15px; border:2px solid transparent; white-space:nowrap; transition:background .15s, transform .12s;}
+  .pill-btn:hover{transform:translateY(-1px);}
+  .pill-btn.solid{background:var(--orange); color:#fff; box-shadow:0 10px 22px -12px rgba(201,71,10,.8);}
+  .pill-btn.solid:hover{background:var(--orange-dark);}
+  .pill-btn.line{background:#fff; color:var(--navy); border-color:var(--orange);}
+  .pill-btn.line:hover{background:var(--peach);}
+  @media (max-width:1240px){ .nav-links{gap:20px;} }
+  @media (max-width:1100px){ .nav-links > a.opt{display:none;} }
+  @media (max-width:960px){ .nav-links{display:none;} }
+  @media (max-width:640px){ header{padding-top:8px; margin-bottom:-72px;} header .wrap{padding:0 10px;} nav{height:60px; padding:0 8px 0 18px; gap:12px;} .pill-btn{height:42px; padding:0 16px; font-size:14px;} .logo-word{font-size:18px;} }
+  @media (max-width:420px){ .nav-actions .line{display:none;} }
+
+  /* ---------- HERO: warm light background, text left, TMF360 folder right ---------- */
+  .hero{position:relative; overflow:hidden; isolation:isolate; padding:120px 0 30px;
+    background:radial-gradient(760px 460px at -4% -8%, rgba(253,222,198,.95), transparent 70%), radial-gradient(620px 420px at 104% 62%, rgba(253,228,208,.75), transparent 70%),
+      radial-gradient(520px 360px at 60% 40%, rgba(255,240,229,.7), transparent 70%), linear-gradient(180deg,#FFF7F1 0%,#FFFFFF 100%);}
+  .hero::before{content:''; position:absolute; z-index:-1; inset:0; pointer-events:none;
+    background:radial-gradient(360px 220px at 14% 86%, rgba(241,89,15,.14), transparent 70%), radial-gradient(380px 240px at 46% 96%, rgba(124,140,232,.18), transparent 70%);
+    animation:blobDrift 16s ease-in-out infinite alternate;}
+  .hero-inner{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:40px; align-items:center;}
+  .hero h1{font-size:clamp(36px,3.9vw,56px); line-height:1.06; letter-spacing:-0.035em; font-weight:760;}
+  .h1-line{display:block;}
+  .h1-line + .h1-line{color:var(--orange);}
+  @media (min-width:640px){ .h1-line{white-space:nowrap;} }
+  .lead{font-size:19px; line-height:1.55; color:var(--ink-soft); margin-top:24px; max-width:540px;}
+  .hero-ctas{display:flex; gap:14px; margin-top:34px; flex-wrap:wrap;}
+  .standards{display:flex; align-items:center; flex-wrap:wrap; row-gap:8px; margin-top:34px; font-size:14.5px; font-weight:500; color:var(--navy);}
+  .standards svg{margin-right:10px; flex:none;}
+  .standards span{white-space:nowrap;}
+  .standards > span{padding:0 14px; margin-left:-1px; border-left:1px solid #B9BFCC;}
+  .standards svg + span{border-left:0; padding-left:0; margin-left:0;}
+  @media (max-width:980px){ .hero-inner{grid-template-columns:1fr; gap:10px;} }
+  @media (max-width:640px){ .hero{padding-top:100px;} .lead{font-size:17px;} .btn{height:50px; padding:0 24px; font-size:15.5px;} }
+
+  /* TMF360 folder: papers fall into it (the clip follows the front panel's top edge so they slide behind it) */
+  .hero-art{width:100%; max-width:500px; margin:0 auto;}
+  .hero-scene{position:relative; animation:heroFloat 6s ease-in-out infinite;}
+  .hero-scene img{width:100%; height:auto;}
+  .hero-static{display:none;}
+  .papers{position:absolute; inset:0; clip-path:polygon(0 0,100% 0,100% 65.6%,69.4% 65.6%,67.8% 66%,64.6% 65.6%,61.4% 65.1%,58.2% 64.6%,55% 64.1%,51.8% 63.9%,50.2% 65.6%,48.6% 65.9%,47% 66.8%,45.5% 65.2%,43.9% 63.1%,42.3% 61.5%,39.1% 62%,35.9% 61.3%,31.1% 60.8%,27.9% 60.3%,0 60.3%);}
+  .paper{position:absolute; left:40%; top:68%; width:20%; aspect-ratio:1.38; background:linear-gradient(160deg,#fff 55%,#EEF0F4); border-radius:3px; padding:11px 12px; box-shadow:0 8px 18px -8px rgba(11,27,58,.35), 0 0 0 1px rgba(11,27,58,.06); display:flex; gap:8px; opacity:0; animation:paperDrop 6s cubic-bezier(.45,0,.75,.4) infinite;}
+  .paper .col{flex:1; display:flex; flex-direction:column; justify-content:center; gap:7px;}
+  .paper i{display:block; height:5px; border-radius:99px; background:#CDD3DC;}
+  .paper i.acc{background:var(--brand); width:42%;}
+  .paper i.s{width:58%;}
+  .paper i.m{width:78%;}
+  .paper .img{width:34%; align-self:center; aspect-ratio:1; border-radius:2px; background:#DDE2E9 linear-gradient(135deg,transparent 55%,#C3CAD4 56%);}
+  .paper .pie{width:30%; align-self:center; aspect-ratio:1; border-radius:50%; background:conic-gradient(var(--brand) 0 25%,#D3D8E0 0);}
+  .paper .bars{width:32%; align-self:flex-end; height:62%; background:linear-gradient(to top,var(--brand) 28%,transparent 0) 0 100%/16% 100% no-repeat,linear-gradient(to top,var(--brand) 46%,transparent 0) 28% 100%/16% 100% no-repeat,linear-gradient(to top,var(--brand) 66%,transparent 0) 56% 100%/16% 100% no-repeat,linear-gradient(to top,var(--brand) 92%,transparent 0) 84% 100%/16% 100% no-repeat;}
+  .paper .dots{display:flex; gap:5px;}
+  .paper .dots b{width:5px; height:5px; border-radius:50%; background:var(--brand);}
+  .paper:nth-child(1){--dx:20%; --r0:14deg; --r1:5deg; animation-delay:-6s;}
+  .paper:nth-child(2){--dx:-24%; --r0:-12deg; --r1:-4deg; animation-delay:-4.8s;}
+  .paper:nth-child(3){--dx:26%; --r0:10deg; --r1:7deg; animation-delay:-3.6s;}
+  .paper:nth-child(4){--dx:-16%; --r0:-16deg; --r1:-6deg; animation-delay:-2.4s;}
+  .paper:nth-child(5){--dx:12%; --r0:12deg; --r1:3deg; animation-delay:-1.2s;}
+  @keyframes paperDrop{
+    0%{transform:translate(var(--dx),-430%) rotate(var(--r0)); opacity:0;}
+    8%{opacity:1;}
+    70%{transform:translate(0,-60%) rotate(var(--r1)); opacity:1;}
+    92%,100%{transform:translate(0,0) rotate(0deg); opacity:1;}
+  }
+  @keyframes heroFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  @media (max-width:980px){ .hero-art{max-width:400px;} }
+
+  /* ---------- SECTIONS: soft colour glows behind each one so the glass has something to bend ---------- */
+  section{position:relative; isolation:isolate; padding:var(--sec) 0;}
+  section::before{content:''; position:absolute; z-index:-1; inset:-140px 0; pointer-events:none;}
+  #assistant::before{background:radial-gradient(420px 300px at 92% 18%, rgba(124,140,232,.20), transparent 70%), radial-gradient(420px 300px at 4% 62%, rgba(241,89,15,.13), transparent 70%);}
+  #capabilities::before{background:radial-gradient(420px 300px at 96% 30%, rgba(241,89,15,.12), transparent 70%), radial-gradient(420px 300px at 6% 80%, rgba(124,140,232,.18), transparent 70%);}
+  #compliance::before{background:radial-gradient(420px 260px at 10% 60%, rgba(124,140,232,.18), transparent 70%), radial-gradient(420px 260px at 90% 40%, rgba(241,89,15,.12), transparent 70%);}
+  #who::before{background:radial-gradient(420px 280px at 85% 20%, rgba(241,89,15,.13), transparent 70%), radial-gradient(460px 300px at 8% 80%, rgba(124,140,232,.18), transparent 70%);}
+  .head{max-width:760px; margin-bottom:36px;}
+  .head.center{margin-left:auto; margin-right:auto; text-align:center;}
+  .head.center .eyebrow{justify-content:center;}
+  h2{font-size:clamp(30px,3.2vw,44px); line-height:1.08;}
+  .head p{font-size:18px; color:var(--ink-soft); margin-top:14px; line-height:1.6;}
+  .head p a{color:var(--orange); font-weight:600; text-decoration:underline; text-underline-offset:3px;}
+  @media (max-width:700px){ .head{margin-bottom:26px;} }
+
+  /* Liquid glass: clear tint, blur, bright rim, curved top glint. */
+  .glass{position:relative; isolation:isolate; border-radius:22px;
+    background:linear-gradient(150deg, rgba(255,255,255,.80) 0%, rgba(255,255,255,.56) 50%, rgba(255,255,255,.70) 100%);
+    -webkit-backdrop-filter:blur(16px) saturate(1.7); backdrop-filter:blur(16px) saturate(1.7);
+    box-shadow:inset 0 0 0 1px rgba(31,43,77,.08), inset 0 0 18px rgba(31,43,77,.04), inset 0 -6px 12px -8px rgba(31,43,77,.12), inset 0 2px 1px -1px #fff,
+      0 18px 36px -24px rgba(31,43,77,.42), 0 6px 14px -10px rgba(31,43,77,.12);}
+  .glass::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.3px; z-index:2;
+    background:linear-gradient(140deg, #fff 0%, rgba(255,255,255,.45) 24%, rgba(255,255,255,0) 50%, rgba(255,255,255,.2) 72%, rgba(255,255,255,.95) 100%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  .glass::before{content:''; position:absolute; left:8px; right:8px; top:3px; height:min(46%,90px); z-index:-1; pointer-events:none;
+    border-radius:16px 16px 50% 50% / 16px 16px 100% 100%;
+    background:linear-gradient(180deg, rgba(255,255,255,.7) 0%, rgba(255,255,255,.12) 60%, rgba(255,255,255,0) 100%);}
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){ .glass{background:rgba(255,255,255,.92);} }
+  .glass > *{position:relative; z-index:1;}
+
+  /* status tags inside demo cards */
+  .tag{justify-self:end; font-size:11px; font-weight:800; padding:4px 10px; border-radius:999px; text-transform:uppercase; letter-spacing:.03em; white-space:nowrap;}
+  .tag.missing{background:#FDE7E7; color:#B4232C;}
+  .tag.expiring{background:#FFF1DC; color:#93590A;}
+  .tag.pending{background:#E9F0FF; color:#2349A8;}
+  .tag.filed{background:var(--green-pale); color:var(--green);}
+
+  /* ---------- AI ASSISTANT: text, demo window, example questions ---------- */
+  .assist{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.45fr) minmax(0,.85fr); gap:24px; align-items:start;}
+  .assist-text h2{font-size:clamp(28px,2.7vw,38px);}
+  .assist-text > p:not(.eyebrow){font-size:17px; color:var(--ink-soft); line-height:1.55; margin-top:16px;}
+  .checks{list-style:none; margin:22px 0 0; display:grid; gap:12px;}
+  .checks li{position:relative; padding-left:32px; font-size:16px; color:var(--ink-soft); line-height:1.5;}
+  .checks li strong{color:var(--navy); font-weight:700;}
+  .checks li::before{content:''; position:absolute; left:0; top:2px; width:20px; height:20px; border-radius:50%;
+    background:#22A562 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat;
+    box-shadow:0 0 0 4px rgba(34,165,98,.14);}
+  .term{padding:10px;}
+  .term-bar{display:flex; align-items:center; justify-content:space-between; gap:10px; height:34px; padding:0 8px 8px;}
+  .term-bar .dots{display:flex; gap:6px; align-items:center;}
+  .term-bar .dots i{width:10px; height:10px; border-radius:50%; background:rgba(31,43,77,.18); display:block;}
+  .term-bar .dots i:first-child{background:#F4A47C;}
+  .term-bar .title{margin-left:10px; font-size:12.5px; font-weight:600; color:var(--ink-faint); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .term-bar .demo{font-size:11px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:var(--ink-faint); background:rgba(31,43,77,.06); padding:3px 10px; border-radius:999px; flex:none;}
+  .term-body{background:#fff; border-radius:14px; box-shadow:0 0 0 1px rgba(31,43,77,.08); padding:18px;}
+  .term-messages{min-height:250px;}
+  .msg-user{margin-left:auto; margin-bottom:14px; width:fit-content; max-width:85%; background:var(--orange); color:#fff; font-weight:600; font-size:14px; padding:10px 16px; border-radius:14px 14px 4px 14px;}
+  .site-table{border:1px solid var(--line-soft); border-radius:12px; overflow:hidden; margin-bottom:14px;}
+  .site-row{display:grid; grid-template-columns:1.1fr 1fr auto; gap:10px; align-items:center; padding:11px 14px; font-size:13.5px; border-bottom:1px solid var(--line-soft);}
+  .site-row:last-child{border-bottom:none;}
+  .site-row .name{font-weight:700; color:var(--navy);}
+  .site-row .health{color:var(--ink-soft);}
+  .msg-ai-text{background:#F7F8FB; border:1px solid var(--line-soft); border-radius:12px; padding:14px 16px; font-size:13.5px; line-height:1.65; color:var(--ink-soft); margin-bottom:14px;}
+  .msg-ai-text b{color:var(--navy); font-weight:700;}
+  .msg-ai-text .ref{font-size:11px; font-weight:700; color:var(--orange); background:var(--peach); padding:1px 6px; border-radius:6px; margin-left:2px;}
+  .term-input{display:flex; gap:10px; align-items:center; border:1px solid var(--line); border-radius:999px; padding:5px 5px 5px 16px;}
+  .term-input input{flex:1; min-width:0; border:none; outline:none; font-size:14px; font-family:inherit; background:transparent; color:var(--navy);}
+  .term-input input::placeholder{color:#8A91A8;}
+  .term-input a{height:38px; padding:0 18px; font-size:14px;}
+  .fade-in{animation:fadeInUp .38s ease both;}
+  @keyframes fadeInUp{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+  .examples{padding:18px;}
+  .examples .label{font-size:12.5px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:12px;}
+  .example-btn{display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; text-align:left; font-size:14px; font-weight:600; color:var(--navy);
+    background:rgba(255,255,255,.75); box-shadow:0 0 0 1px rgba(31,43,77,.08); padding:11px 14px; border-radius:12px; margin-bottom:9px; transition:background .2s, box-shadow .2s;}
+  .example-btn:hover{background:#fff;}
+  .example-btn svg{width:14px; height:14px; flex-shrink:0; stroke:var(--orange);}
+  .example-btn.active-example{background:var(--peach); box-shadow:0 0 0 1px rgba(241,89,15,.35);}
+  .insight{margin-top:14px; background:var(--peach); border-radius:14px; padding:14px 16px; box-shadow:0 0 0 1px rgba(241,89,15,.18);}
+  .insight .label{color:var(--orange); margin-bottom:6px;}
+  .insight p{font-size:13.5px; line-height:1.55; color:var(--ink-soft);}
+  .insight b{color:var(--orange-dark); font-weight:700;}
+  .strip{margin-top:28px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr));}
+  .strip > div{padding:24px 26px; display:flex; gap:14px; align-items:flex-start;}
+  .strip > div + div{border-left:1px solid rgba(31,43,77,.08);}
+  .strip svg{color:var(--brand); flex:none; margin-top:2px;}
+  .strip h3{font-size:16px; letter-spacing:-0.01em; margin-bottom:4px;}
+  .strip p{font-size:14px; color:var(--ink-soft); line-height:1.5;}
+  .demo-note{font-size:14px; color:var(--ink-faint); margin-top:14px;}
+  @media (max-width:1100px){ .assist{grid-template-columns:minmax(0,1fr) minmax(0,1fr);} .assist-text{grid-column:1 / -1; max-width:720px;} .strip{grid-template-columns:1fr 1fr;} .strip > div:nth-child(3){border-left:0;} .strip > div:nth-child(n+3){border-top:1px solid rgba(31,43,77,.08);} }
+  @media (max-width:760px){ .assist{grid-template-columns:minmax(0,1fr);} .strip{grid-template-columns:1fr;} .strip > div + div{border-left:0; border-top:1px solid rgba(31,43,77,.08);} .site-row{grid-template-columns:1fr auto;} .site-row .health{display:none;} }
+
+  /* ---------- CAPABILITIES: six glass cards with a small proof panel ---------- */
+  .cap-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px;}
+  .cap{display:flex; flex-direction:column; padding:30px 28px 26px; transition:transform .3s cubic-bezier(.2,.8,.2,1);}
+  .cap:hover{transform:translateY(-3px);}
+  .cap > svg{color:var(--brand); margin-bottom:18px;}
+  .cap h3{font-size:21px; letter-spacing:-0.015em; margin-bottom:10px; line-height:1.2;}
+  .cap p{font-size:15.5px; color:var(--ink-soft); line-height:1.55; margin-bottom:20px;}
+  .proof{margin-top:auto; background:rgba(255,255,255,.8); box-shadow:0 0 0 1px rgba(31,43,77,.08); border-radius:12px; padding:12px 14px; font-size:13px; color:var(--ink-soft);}
+  .proof .row{display:flex; justify-content:space-between; align-items:center; gap:10px;}
+  .proof .row + .row{margin-top:9px;}
+  .proof b{color:var(--navy); font-weight:700;}
+  .bar{height:6px; border-radius:999px; background:#E6E9F0; overflow:hidden; margin-top:9px;}
+  .bar span{display:block; height:100%; background:var(--brand); border-radius:999px;}
+  @media (max-width:1000px){ .cap-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:680px){ .cap-grid{grid-template-columns:1fr;} .cap{padding:24px 22px 22px;} }
+
+  /* ---------- STANDARDS: glass pills ---------- */
+  .pills{display:flex; flex-wrap:wrap; justify-content:center; gap:12px;}
+  .pill{display:inline-flex; align-items:center; gap:9px; padding:12px 20px; border-radius:999px; font-size:15px; font-weight:600; color:var(--navy);}
+  .pill svg{color:var(--brand); flex:none;}
+
+  /* ---------- WHO IT'S FOR: glass tiles ---------- */
+  .who{display:flex; flex-wrap:wrap; justify-content:center; gap:16px;}
+  .who .role{flex:0 1 calc((100% - 64px) / 5); padding:24px 20px; text-align:center; border-radius:18px;}
+  .role svg{color:var(--brand); margin:0 auto 14px;}
+  .role h3{font-size:17px; letter-spacing:-0.015em; margin-bottom:6px;}
+  .role p{font-size:14px; color:var(--ink-soft); line-height:1.5;}
+  @media (max-width:1100px){ .who .role{flex-basis:calc((100% - 32px) / 3);} }
+  @media (max-width:700px){ .who .role{flex-basis:calc((100% - 16px) / 2); padding:20px 14px;} }
+
+  /* ---------- STATS ---------- */
+  .stats{display:grid; grid-template-columns:repeat(3,1fr); max-width:860px; margin:0 auto; padding:30px 10px;}
+  .stat{text-align:center;}
+  .stat + .stat{border-left:1px solid rgba(31,43,77,.09);}
+  .stat .num{font-size:clamp(34px,3.4vw,46px); font-weight:760; color:var(--orange); letter-spacing:-0.03em; line-height:1.1;}
+  .stat .lbl{font-size:13px; font-weight:700; letter-spacing:.05em; color:var(--ink-faint); text-transform:uppercase; margin-top:6px;}
+  @media (max-width:640px){ .stats{grid-template-columns:1fr; padding:10px 20px;} .stat{padding:18px 0;} .stat + .stat{border-left:0; border-top:1px solid rgba(31,43,77,.09);} }
+
+  /* ---------- CLOSING CARD: navy glass ---------- */
+  .cta-sec::before{background:radial-gradient(340px 170px at 14% 55%, rgba(124,140,232,.30), transparent 70%), radial-gradient(340px 170px at 82% 45%, rgba(241,89,15,.26), transparent 70%);}
+  .cta{position:relative; isolation:isolate; overflow:hidden; display:flex; justify-content:space-between; align-items:center; gap:40px; flex-wrap:wrap;
+    padding:48px 56px; border-radius:22px;
+    background:radial-gradient(60% 140% at 100% 100%, rgba(241,89,15,.30), transparent 60%), linear-gradient(120deg,#1C2748 0%,#25335E 100%);
+    box-shadow:0 26px 54px -26px rgba(24,35,63,.6), 0 8px 18px -10px rgba(24,35,63,.3), inset 0 1px 1px rgba(255,255,255,.35);}
+  .cta::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.2px;
+    background:linear-gradient(135deg, rgba(255,255,255,.55), rgba(255,255,255,.08) 35%, rgba(255,255,255,.03) 60%, rgba(255,255,255,.30) 85%, rgba(255,255,255,.5));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  .cta > div:first-child{flex:1 1 420px; max-width:600px;}
+  .cta h2{color:#fff; font-size:clamp(26px,2.6vw,36px);}
+  .cta p{color:#D3D8E6; font-size:17px; margin-top:12px; line-height:1.55;}
+  .cta-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .cta .btn-outline{background:rgba(255,255,255,.10); border-color:rgba(255,255,255,.55); color:#fff; box-shadow:inset 0 1px 0 rgba(255,255,255,.35);}
+  .cta .btn-outline:hover{background:rgba(255,255,255,.18); border-color:#fff;}
+  @media (max-width:700px){ .cta{padding:34px 26px; gap:26px;} }
+
+  /* ---------- FOOTER + WORDMARK ---------- */
+  footer .foot-grid{display:grid; grid-template-columns:1.4fr repeat(3,1fr); border-top:1px solid var(--line); padding-top:36px;}
+  .foot-grid > div{padding:4px 28px;}
+  .foot-grid > div + div{border-left:1px solid var(--line);}
+  .foot-grid > div:first-child{padding-left:0;}
+  .foot-brand .logo-mark{width:26px;}
+  .foot-brand .logo-word{font-size:17px;}
+  .foot-brand p{font-size:15px; color:var(--ink-soft); margin-top:14px; max-width:260px; line-height:1.55;}
+  .foot-col h5{font-size:16px; font-weight:700; color:var(--navy); margin-bottom:12px; letter-spacing:-0.01em;}
+  .foot-col a{display:block; font-size:15.5px; color:var(--ink-soft); line-height:1.6; padding:3px 0;}
+  .foot-col a:hover{color:var(--orange);}
+  .foot-mark{margin-top:40px; overflow:hidden; background:radial-gradient(ellipse 50% 90% at 85% 0%, rgba(241,89,15,.22), transparent 70%), linear-gradient(120deg,#1C2748 0%,#25335E 100%);}
+  .foot-mark .wrap{padding-top:clamp(28px,4vw,56px); padding-bottom:clamp(24px,3vw,44px);}
+  .foot-mark-word{display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; white-space:nowrap; font-size:min(200px,calc((100vw - 80px) / 5.95)); line-height:.9; letter-spacing:-0.04em;}
+  .foot-mark-word img{height:.8em; width:auto; margin-right:.14em; flex:none;}
+  .foot-mark-word span{color:var(--brand);}
+  .foot-mark-rule{height:1px; margin-top:clamp(20px,2.6vw,36px); background:rgba(255,255,255,.22);}
+  .foot-copy{padding-top:16px; font-size:13px; color:#C3CCE0; text-align:center;}
+  @media (max-width:760px){
+    footer .foot-grid{grid-template-columns:1fr 1fr; row-gap:24px;}
+    .foot-grid > div{padding:0 12px;}
+    .foot-grid > div:first-child{grid-column:1 / -1; padding:0;}
+    .foot-grid > div:nth-child(2), .foot-grid > div:nth-child(4){border-left:0; padding-left:0;}
+    .foot-mark-word{font-size:calc((100vw - 32px) / 5.95);}
+  }
+
+  /* ---------- MOTION (only with .motion: JS on, reduced motion off) ---------- */
+  @keyframes heroRise{from{opacity:0; transform:translateY(22px); filter:blur(4px);} to{opacity:1; transform:none; filter:blur(0);}}
+  @keyframes blobDrift{0%{transform:translate3d(0,0,0) scale(1);} 50%{transform:translate3d(3%,-4%,0) scale(1.06);} 100%{transform:translate3d(-2%,3%,0) scale(.97);}}
+  .motion .hero .eyebrow{animation:heroRise .7s cubic-bezier(.2,.8,.2,1) both;}
+  /* heading typing (JS adds .typing; letters stay in place, only hidden until typed) — same as trial360.html */
+  .typing .ch{visibility:hidden;}
+  .typing .ch.on{visibility:visible;}
+  .caret{position:relative; display:inline-block; width:0; height:1em; vertical-align:top;}
+  .caret::after{content:''; position:absolute; left:2px; top:.1em; width:3px; height:.9em; border-radius:2px; background:var(--brand); animation:caretBlink 1s steps(1) infinite;}
+  .caret.done{opacity:0; transition:opacity .6s ease;}
+  @keyframes caretBlink{0%,100%{opacity:1;} 50%{opacity:0;}}
+  .motion .hero .lead{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .24s both;}
+  .motion .hero-ctas{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .34s both;}
+  .motion .standards{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .44s both;}
+  .motion .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1);}
+  .motion .reveal.in{opacity:1; transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    .hero::before, .hero-scene{animation:none;}
+    .hero-scene > img:not(.hero-static), .papers{display:none;}
+    .hero-static{display:block;}
+    *{transition:none !important;}
+  }
+</style>
+<script>
+  if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('motion');
+  }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="/landing.html" class="logo" aria-label="TMF360 home"><img class="logo-mark" src="/images/home/logo-mark.png" width="157" height="139" alt=""><span class="logo-word">TMF<span>360</span></span></a>
+      <div class="nav-links">
+        <a href="#assistant">AI Copilot</a>
+        <a href="#capabilities">Platform</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#who">Who It's For</a>
+      </div>
+      <div class="nav-actions">
+        <a href="/platform" class="pill-btn line">Sign in</a>
+        <a href="/book-demo" class="pill-btn solid">Book a demo</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">TMF360 · Trial master file</p>
+      <h1><span class="h1-line">Real-time TMF oversight.</span> <span class="h1-line">Confidence at every milestone.</span></h1>
+      <p class="lead">TMF360 brings document management, gap detection and inspection readiness into one live view, so your team always knows what's complete, what's missing and what needs attention next.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/book-demo">Book a demo</a>
+        <a class="btn btn-outline" href="#capabilities">See how it works</a>
+      </div>
+      <p class="standards"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z"/></svg><span>21 CFR Part 11</span><span>ICH E6(R3)</span></p>
+    </div>
+    <div class="hero-art">
+      <div class="hero-scene">
+        <img src="/tmf360-folder.webp" width="1040" height="1040" alt="Documents filing into a TMF360 folder">
+        <div class="papers" aria-hidden="true">
+          <div class="paper"><div class="col"><i class="acc"></i><i></i><i class="m"></i><i></i><i class="s"></i></div></div>
+          <div class="paper"><span class="img"></span><div class="col"><i></i><i class="m"></i><i></i><i class="s"></i></div></div>
+          <div class="paper"><div class="col"><span class="dots"><b></b><b></b><b></b></span><i></i><i class="m"></i><i class="s"></i></div></div>
+          <div class="paper"><div class="col"><i></i><i class="m"></i><i></i><i class="s"></i></div><span class="bars"></span></div>
+          <div class="paper"><span class="pie"></span><div class="col"><i></i><i class="m"></i><i class="s"></i></div></div>
+        </div>
+        <img class="hero-static" src="/tmf360-hero.webp" width="1040" height="1040" alt="">
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="assistant">
+  <div class="wrap">
+    <div class="assist">
+      <div class="assist-text reveal">
+        <p class="eyebrow">AI Copilot</p>
+        <h2>Ask about your TMF. Get answers you can check.</h2>
+        <p>Ask in plain English and the assistant looks it up in your study's records, then shows where each answer came from.</p>
+        <ul class="checks">
+          <li><strong>Every answer cites its records</strong>, so you can open and check them</li>
+          <li><strong>Sees only what you can see</strong>, under the same access rules as you</li>
+          <li><strong>Read-only:</strong> it never files, approves or deletes anything</li>
+        </ul>
+      </div>
+      <div class="term glass reveal">
+        <div class="term-bar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i><span class="title">TMF360 · AI assistant · STUDY-2024-001</span></div><span class="demo">Demo</span></div>
+        <div class="term-body">
+          <div class="term-messages" id="term-messages" aria-live="polite">
+            <div class="msg-user">Identify high-risk sites.</div>
+            <div class="site-table">
+              <div class="site-row"><span class="name">Site 102</span><span class="health">TMF health 71%</span><span class="tag missing">Missing</span></div>
+              <div class="site-row"><span class="name">Site 108</span><span class="health">TMF health 74%</span><span class="tag expiring">Expiring</span></div>
+              <div class="site-row"><span class="name">Site 115</span><span class="health">TMF health 76%</span><span class="tag expiring">Expiring</span></div>
+              <div class="site-row"><span class="name">Site 107</span><span class="health">TMF health 82%</span><span class="tag pending">Pending</span></div>
+              <div class="site-row"><span class="name">Site 119</span><span class="health">TMF health 85%</span><span class="tag filed">Filed</span></div>
+            </div>
+          </div>
+          <div class="term-input">
+            <input type="text" placeholder="Ask anything about your TMF…" aria-label="Example question box (demo)">
+            <a href="/book-demo" class="pill-btn solid">Send</a>
+          </div>
+        </div>
+      </div>
+      <div class="examples glass reveal">
+        <p class="label">Try these examples</p>
+        <a href="#" class="example-btn" data-i="0">What docs expire in 30 days? <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#" class="example-btn" data-i="1">Show missing docs for Site 102. <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#" class="example-btn" data-i="2">Where should I file this document? <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#" class="example-btn" data-i="3">Is the protocol amendment Final? <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#" class="example-btn active-example" data-i="4">Identify high-risk sites. <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="insight">
+          <p class="label">Insight</p>
+          <p>Site 102 is missing <b>12 essential documents</b> and 2 are overdue. Inspection readiness risk is <b>Medium</b>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="strip glass reveal">
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg><div><h3>Answers with sources</h3><p>Each fact links to the record it came from.</p></div></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><path d="M18 4l.9 2.1L21 7l-2.1.9L18 10l-.9-2.1L15 7l2.1-.9z"/></svg><div><h3>AI suggests, people decide</h3><p>Filing, QC and approval stay with your team.</p></div></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><div><h3>Inspection-ready</h3><p>Spot gaps and expiring documents early.</p></div></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="7" cy="12" r="3"/></svg><div><h3>Your choice</h3><p>AI can be switched off for your organisation.</p></div></div>
+    </div>
+    <p class="demo-note">Demo study. Sites, people and numbers are fictional.</p>
+  </div>
+</section>
+
+<section id="capabilities">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">The platform</p>
+      <h2>From first upload to inspection day.</h2>
+      <p>Six things TMF360 does for your team, all live in the platform today.</p>
+    </div>
+    <div class="cap-grid">
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M8.5 13l2 2 4.5-4.5"/></svg>
+        <h3>Knows what should be there</h3>
+        <p>Set your study's milestones and TMF360 builds the list of documents each one needs. Completeness is measured against expected, so gaps show up before an inspector finds them.</p>
+        <div class="proof">
+          <div class="row"><span>Site 102 · Initiation visit</span><span><b>14 of 18</b> filed</span></div>
+          <div class="bar"><span style="width:78%"></span></div>
+          <div class="row"><span>4 expected, not yet filed</span><span class="tag missing">Missing</span></div>
+        </div>
+      </div>
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.7 4H7.3a2 2 0 0 0-1.8 1.1z"/></svg>
+        <h3>Nothing files itself unchecked</h3>
+        <p>Every upload lands in Document Intake first. It's re-hashed, checked for duplicates and missing fields, then reviewed in QC by a person who signs the decision.</p>
+        <div class="proof">
+          <div class="row"><span><b>CV_Investigator_2026.pdf</b></span><span class="tag expiring">Duplicate</span></div>
+          <div class="row"><span>Same file as an existing record · held in Intake</span></div>
+        </div>
+      </div>
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-9 4 18 3-9h6"/></svg>
+        <h3>Readiness you can explain</h3>
+        <p>A rules engine scores TMF health and ranks every finding by risk, with the reasons behind it. Studies are re-checked as documents change and snapshotted daily.</p>
+        <div class="proof">
+          <div class="row"><span><b>Expired:</b> GCP certificate, Site 108</span><span class="tag missing">High</span></div>
+          <div class="row"><span><b>Overdue QC:</b> 3 documents</span><span class="tag pending">Medium</span></div>
+        </div>
+      </div>
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M8.5 11l1.8 1.8L14 9.2"/></svg>
+        <h3>Inspectors in, no account needed</h3>
+        <p>Give an inspector a time-limited link and access code. They see only the documents in scope, read-only, and every view is logged.</p>
+        <div class="proof">
+          <div class="row"><span><b>Inspection session</b> · Sites 102, 108</span><span class="tag filed">Active</span></div>
+          <div class="row"><span>Read-only · every view logged</span><span>Expires in 5 days</span></div>
+        </div>
+      </div>
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><path d="M18 4l.9 2.1L21 7l-2.1.9L18 10l-.9-2.1L15 7l2.1-.9z"/></svg>
+        <h3>AI suggests. People decide.</h3>
+        <p>AI proposes where a document belongs and flags issues before QC. Each suggestion is stored with what the reviewer chose, and AI can be switched off for your organisation.</p>
+        <div class="proof">
+          <div class="row"><span>Suggested: <b>02.01.02 Trial Protocol</b></span><span class="tag filed">Accepted</span></div>
+          <div class="row"><span>Reviewer's choice recorded with the suggestion</span></div>
+        </div>
+      </div>
+      <div class="cap glass reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg>
+        <h3>Part 11 controls, built in</h3>
+        <p>A hash-chained audit trail, e-signatures with a password re-check, and server-set timestamps. Deletes are soft, with a 180-day restore, so nothing is ever hard-deleted.</p>
+        <div class="proof">
+          <div class="row"><span><b>QC approved</b> · e-signed</span><span>Server time</span></div>
+          <div class="row"><span>Audit entry linked to the one before</span><span class="tag filed">Chain intact</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="compliance">
+  <div class="wrap">
+    <div class="head center reveal">
+      <p class="eyebrow">Compliance</p>
+      <h2>Designed to support the standards inspectors check.</h2>
+      <p>The evidence for each control is on our <a href="/trust">Trust page</a>.</p>
+    </div>
+    <div class="pills reveal">
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9.5 12l2 2 4-4"/></svg>ICH E6(R3) aligned</span>
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8.5 12l2.3 2.3L16 9.5"/></svg>21 CFR Part 11 ready</span>
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><circle cx="17" cy="9" r="2.3"/><path d="M15.3 13.2c2.2.3 4 2.3 4 5"/></svg>Role-based access</span>
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8.5 14l2 2 4-4"/></svg>Full audit trail</span>
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Data security</span>
+      <span class="pill glass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg>Inspection-ready exports</span>
+    </div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <div class="head center reveal">
+      <p class="eyebrow">Who it's for</p>
+      <h2>Every role that touches the TMF.</h2>
+    </div>
+    <div class="who">
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></svg><h3>Sponsors</h3><p>Oversight across every study.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><h3>CROs</h3><p>Many studies, one clear view.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V6a2 2 0 0 1 2-2h7l6 6v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></svg><h3>TMF Leads</h3><p>Control of filing and quality.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.6 3-6.5 7-6.5s7 2.9 7 6.5"/></svg><h3>CRAs</h3><p>Visit preparation and site documents.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg><h3>CTAs</h3><p>Faster filing, fewer QC returns.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M8.5 12.3l2 2 5-5"/></svg><h3>QA Teams</h3><p>Structured QC and compliance checks.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 6h6v6"/></svg><h3>Trial Managers</h3><p>Live study status at a glance.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M6 21V9l6-5 6 5v12"/><path d="M10 21v-6h4v6"/></svg><h3>Regulatory</h3><p>Documents ready for submission.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><h3>Site Teams</h3><p>Simple document submission.</p></div>
+      <div class="role glass reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><h3>Auditors</h3><p>Read-only access with full traceability.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-sec">
+  <div class="wrap">
+    <div class="stats glass reveal" id="stats-bar">
+      <div class="stat"><div class="num" data-target="11" data-dur="1400">11</div><div class="lbl">TMF zones mapped</div></div>
+      <div class="stat"><div class="num" data-target="250" data-dur="1600">250</div><div class="lbl">Artifacts mapped</div></div>
+      <div class="stat"><div class="num" data-target="3" data-dur="1000">3</div><div class="lbl">Gap severity tiers</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-sec">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>Turn your TMF into actionable intelligence.</h2>
+        <p>Move beyond document storage. See how TMF360 keeps your study inspection-ready at every stage, with a study like yours.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/book-demo">Book a demo</a>
+        <a class="btn btn-outline" href="/trial360.html">Explore the platform</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="/" class="logo"><img class="logo-mark" src="/images/home/logo-mark.png" width="157" height="139" alt=""><span class="logo-word">Trial360 <span>OS</span></span></a>
+        <p>Clinical trial software for sponsors, CROs and sites.</p>
+      </div>
+      <div class="foot-col">
+        <h5>TMF360</h5>
+        <a href="#assistant">AI Copilot</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#who">Who it's for</a>
+      </div>
+      <div class="foot-col">
+        <h5>Modules</h5>
+        <a href="/landing.html">TMF360</a>
+        <a href="/site360/home">Site360</a>
+        <a href="/participant360">Participant360</a>
+        <a href="/trialfinder360.html">Find a Clinical Trial</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="/contact.html">Talk to sales</a>
+        <a href="/trust">Trust Center</a>
+        <a href="/blog">Blog</a>
+        <a href="/platform">Sign in</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-mark">
+    <div class="wrap">
+      <div class="foot-mark-word" aria-hidden="true"><img src="/images/home/logo-mark-light.png" width="157" height="139" alt="" loading="lazy">Trial360&nbsp;<span>OS</span></div>
+      <div class="foot-mark-rule"></div>
+      <p class="foot-copy">&copy; 2026 Trial360 OS. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ================= platform dropdown + scroll reveal ================= */
+(function(){
+  var drop = document.querySelector('.nav-drop'), b = drop && drop.querySelector('button');
+  if (drop) {
+    function close(){ drop.classList.remove('open'); b.setAttribute('aria-expanded','false'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); var open = drop.classList.toggle('open'); b.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+    drop.querySelector('.nav-menu').addEventListener('click', close);
+    document.addEventListener('click', close);
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && drop.classList.contains('open')) { close(); b.focus(); } });
+  }
+  if (document.documentElement.classList.contains('motion')) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }
+})();
+
+/* ================= hero heading types itself, slowly (same as trial360.html) ================= */
+/* Every letter is laid out from the start (only hidden), so nothing moves while it types.
+   Screen readers get the plain text; reduced motion / no JS shows the heading as normal. */
+(function(){
+  if (!document.documentElement.classList.contains('motion')) return;
+  var h1 = document.querySelector('.hero h1');
+  if (!h1) return;
+  var chars = [];
+  h1.querySelectorAll('.h1-line').forEach(function(line){
+    var text = line.textContent;
+    line.textContent = '';
+    var sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = text; line.appendChild(sr);
+    var vis = document.createElement('span'); vis.setAttribute('aria-hidden', 'true'); line.appendChild(vis);
+    for (var i = 0; i < text.length; i++) {
+      var c = document.createElement('span'); c.className = 'ch'; c.textContent = text[i];
+      vis.appendChild(c); chars.push({ el:c, lineEnd: i === text.length - 1 });
+    }
+  });
+  var caret = document.createElement('span'); caret.className = 'caret'; caret.setAttribute('aria-hidden', 'true');
+  h1.classList.add('typing');
+  var first = h1.querySelector('.h1-line [aria-hidden]');
+  first.insertBefore(caret, first.firstChild);
+  var n = 0;
+  function step(){
+    if (n >= chars.length) { setTimeout(function(){ caret.classList.add('done'); }, 2600); return; }
+    var c = chars[n++];
+    c.el.classList.add('on');
+    c.el.parentNode.insertBefore(caret, c.el.nextSibling);
+    var delay = c.lineEnd ? 520 : (c.el.textContent === ' ' ? 120 : 75 + Math.random() * 45);
+    setTimeout(step, delay);
+  }
+  setTimeout(step, 500);
+})();
+
+/* ================= AI assistant demo: cycles through example questions ================= */
+(function(){
+  var PDATA = [
+    { q:'What docs expire in 30 days?', type:'table', rows:[['Investigator CV · Site 107','Zone 05','expiring'],['GCP certificate · Dr. Chen','Zone 05','expiring'],['IRB approval · Site 112','Zone 02','expiring'],['Ethics letter · Site 115','Zone 02','expiring']]},
+    { q:'Show missing docs for Site 102.', type:'table', rows:[['Investigator CV','Zone 05','missing'],['Financial disclosure form','Zone 05','missing'],['Ethics approval (current)','Zone 02','expiring'],['Delegation of authority log','Zone 05','missing'],['Site initiation visit report','Zone 07','missing']]},
+    { q:'Where should I file this document?', type:'text', text:'This looks like a <b>Protocol Amendment</b>. It belongs in <b>Zone 02 · Central Trial Documents</b>, artifact <b>02.01.02 Trial Protocol</b>, as a new version.<br><br>Upload it through Document Intake; a reviewer confirms the filing in QC.' },
+    { q:'Is the protocol amendment Final?', type:'text', text:'Not yet. <b>Protocol Amendment 2</b> is <b>In QC review</b>, uploaded 3 days ago <span class="ref">R1</span>. The current Final version is <b>Amendment 1</b> <span class="ref">R2</span>.' },
+    { q:'Identify high-risk sites.', type:'table', rows:[['Site 102','TMF health 71%','missing'],['Site 108','TMF health 74%','expiring'],['Site 115','TMF health 76%','expiring'],['Site 107','TMF health 82%','pending'],['Site 119','TMF health 85%','filed']]}
+  ];
+  var TAG_LABEL = { missing:'Missing', expiring:'Expiring', pending:'Pending', filed:'Filed' };
+  var messages = document.getElementById('term-messages');
+  var exampleBtns = document.querySelectorAll('.example-btn');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cycleTimer = null, current = 4;
+  function el(tag, cls, html){ var e = document.createElement(tag); e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function renderResponse(d){
+    if (d.type === 'table') {
+      var table = el('div', 'site-table fade-in');
+      d.rows.forEach(function(r){ table.appendChild(el('div', 'site-row', '<span class="name">'+r[0]+'</span><span class="health">'+r[1]+'</span><span class="tag '+r[2]+'">'+TAG_LABEL[r[2]]+'</span>')); });
+      messages.appendChild(table);
+    } else {
+      messages.appendChild(el('div', 'msg-ai-text fade-in', d.text));
+    }
+  }
+  function renderP(idx){
+    current = idx; var d = PDATA[idx]; messages.innerHTML = '';
+    var u = el('div', 'msg-user fade-in'); u.textContent = d.q; messages.appendChild(u);
+    exampleBtns.forEach(function(b){ b.classList.toggle('active-example', parseInt(b.getAttribute('data-i'),10) === idx); });
+    setTimeout(function(){ renderResponse(d); }, 380);
+  }
+  function startCycle(){ if (!reduce) cycleTimer = setInterval(function(){ renderP((current + 1) % PDATA.length); }, 5200); }
+  function stopCycle(){ if (cycleTimer) { clearInterval(cycleTimer); cycleTimer = null; } }
+  exampleBtns.forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); stopCycle(); renderP(parseInt(b.getAttribute('data-i'),10)); startCycle(); }); });
+  startCycle();
+})();
+
+/* ================= stats count up once when seen ================= */
+(function(){
+  var bar = document.getElementById('stats-bar');
+  if (!bar || !document.documentElement.classList.contains('motion')) return;
+  var nums = bar.querySelectorAll('.num');
+  nums.forEach(function(n){ n.textContent = '0'; });
+  function countTo(n, target, dur){
+    var start = performance.now();
+    function step(now){ var p = Math.min((now - start) / dur, 1); n.textContent = Math.round((1 - Math.pow(1 - p, 3)) * target); if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(entries){
+    if (entries[0].isIntersecting) { nums.forEach(function(n){ countTo(n, parseInt(n.getAttribute('data-target'),10) || 0, parseInt(n.getAttribute('data-dur'),10) || 1200); }); io.disconnect(); }
+  }, {threshold:.3});
+  io.observe(bar);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign360: Electronic signatures built for clinical trials | Trial360 OS</title>
+<meta name="description" content="Sign360 is a Trial360 OS module in development: electronic signatures for 1572s, protocol signature pages, delegation logs and site agreements, designed for 21 CFR Part 11 and eIDAS, filed straight into the TMF or ISF.">
+<link rel="canonical" href="https://www.trial360os.com/sign360.html">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trial360 OS">
+<meta property="og:title" content="Sign360: Electronic signatures built for clinical trials">
+<meta property="og:description" content="Early access: Part 11 electronic signatures for trial documents, for your team and for sites outside your organisation, filed straight into the TMF.">
+<meta property="og:url" content="https://www.trial360os.com/sign360.html">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Self-hosted fonts (SIL Open Font License 1.1). Same set and tokens as /trial360.html. */
+  @font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');}
+  @font-face{font-family:'Space Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format('woff2');}
+  @font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');}
+  @font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');}
+
+  :root{
+    --ink:#0f1b2d; --body:#475467; --soft:#667085; --line:#e4e7ec; --line-2:#d0d5dd;
+    --bg:#ffffff; --bg-alt:#f7f9fc; --navy:#0b1f3a;
+    --link:#1d4ed8; --brand:#f26a1b; --brand-hover:#dd5c10; --ok:#067647;
+    --plan:#b54708; --plan-bg:#fffaeb; --plan-line:#fedf89;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  h1,h2,h3,h4{font-family:inherit;color:var(--ink);margin:0;font-weight:600;letter-spacing:-0.02em;}
+  h1,h2{text-wrap:balance;}
+  p{margin:0;}
+  a{color:inherit;text-decoration:none;}
+  :focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px;}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px;}
+  @media (max-width:600px){ .wrap{padding:0 20px;} }
+
+  /* header */
+  header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);}
+  nav{max-width:1200px;margin:0 auto;padding:0 32px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',system-ui,sans-serif;font-weight:600;font-size:19px;letter-spacing:-0.01em;}
+  .logo img{width:26px;height:26px;display:block;}
+  .logo .os{color:var(--brand);font-weight:700;}
+  .nav-links{display:flex;gap:30px;font-size:15px;color:var(--body);font-weight:500;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-right{display:flex;align-items:center;gap:12px;}
+  .sign-in{font-size:15px;font-weight:500;color:var(--body);padding:8px 6px;}
+  .sign-in:hover{color:var(--ink);}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;border-radius:8px;padding:11px 18px;line-height:1.2;transition:background .15s, border-color .15s, color .15s;}
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--brand-hover);}
+  .btn-outline{border:1px solid var(--line-2);color:var(--ink);background:#fff;}
+  .btn-outline:hover{border-color:var(--ink);}
+  .menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line-2);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer;align-items:center;justify-content:center;padding:0;}
+  .menu-btn svg{width:20px;height:20px;}
+  .mobile-menu{border-top:1px solid var(--line);background:#fff;padding:8px 20px 16px;}
+  .mobile-menu a{display:block;padding:12px 0;font-weight:500;border-bottom:1px solid var(--line);}
+  .mobile-menu a:last-child{border-bottom:none;}
+  @media (max-width:900px){ .nav-links,.sign-in{display:none;} .menu-btn{display:inline-flex;} nav{padding:0 20px;} }
+  @media (max-width:420px){ .nav-right .btn{padding:10px 14px;font-size:14px;} }
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,#f4f7fc 0%,#ffffff 100%);border-bottom:1px solid var(--line);}
+  .hero-inner{max-width:1200px;margin:0 auto;padding:72px 32px 72px;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;}
+  .kicker{font-size:14px;font-weight:600;color:var(--link);margin-bottom:16px;}
+  .status{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--plan);background:var(--plan-bg);border:1px solid var(--plan-line);border-radius:999px;padding:4px 12px;margin-bottom:20px;}
+  .status i{width:7px;height:7px;border-radius:50%;background:#f79009;display:block;}
+  h1{font-size:clamp(32px,3.6vw,46px);line-height:1.15;letter-spacing:-0.03em;}
+  .lead{font-size:18px;line-height:1.65;color:var(--body);margin-top:20px;max-width:560px;}
+  .hero-ctas{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap;}
+  .hero-ctas .btn{padding:13px 22px;font-size:16px;}
+  .standards-line{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft);max-width:560px;}
+  .standards-line strong{color:var(--body);font-weight:600;}
+  @media (max-width:980px){ .hero-inner{grid-template-columns:1fr;padding:48px 20px 48px;gap:40px;} }
+
+  /* signature illustration */
+  .doc{position:relative;border:1px solid var(--line-2);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04),0 24px 48px -12px rgba(16,24,40,.14);overflow:hidden;}
+  .doc-bar{display:flex;align-items:center;gap:6px;height:34px;padding:0 14px;border-bottom:1px solid var(--line);background:#f9fafb;}
+  .doc-bar i{width:10px;height:10px;border-radius:50%;background:#d0d5dd;display:block;}
+  .doc-bar span{margin-left:12px;font-size:12px;color:var(--soft);}
+  .doc-body{padding:26px 28px 24px;}
+  .doc-title{font-size:15px;font-weight:600;}
+  .doc-sub{font-size:13px;color:var(--soft);margin-top:2px;}
+  .doc-lines{margin:18px 0 22px;display:grid;gap:8px;}
+  .doc-lines span{display:block;height:8px;border-radius:4px;background:#eef1f5;}
+  .sigblock{border:1px solid #abefc6;background:#f6fef9;border-radius:10px;padding:16px 18px;}
+  .sigblock-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;font-weight:600;color:var(--ok);}
+  .sigblock svg.scrawl{display:block;width:180px;height:44px;margin:10px 0 6px;}
+  .sigrow{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:13px;margin-top:8px;}
+  .sigrow dt{color:var(--soft);}
+  .sigrow dd{margin:0;color:var(--ink);font-weight:500;overflow-wrap:anywhere;}
+  .sigrow dd.mono{font-size:12px;font-weight:400;color:var(--body);}
+  .doc-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;}
+  .chip{font-size:12px;font-weight:600;color:var(--body);background:#f2f4f7;border:1px solid var(--line);border-radius:999px;padding:3px 10px;}
+  .doc-note{font-size:13px;color:var(--soft);margin-top:14px;}
+
+  /* sections */
+  section{padding:96px 0;}
+  section.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .head{max-width:760px;margin-bottom:48px;}
+  .head p.kicker{margin:0 0 12px;}
+  h2{font-size:clamp(28px,3vw,38px);line-height:1.2;}
+  .head p{font-size:18px;color:var(--body);margin-top:16px;line-height:1.65;}
+  @media (max-width:700px){ section{padding:64px 0;} .head{margin-bottom:32px;} }
+
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;}
+  .facts h3{font-size:17px;margin-bottom:8px;}
+  .facts p{font-size:15.5px;color:var(--body);}
+  @media (max-width:800px){ .facts{grid-template-columns:1fr;gap:28px;} }
+
+  /* steps */
+  .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:step;}
+  .steps li{border:1px solid var(--line);border-radius:12px;background:#fff;padding:22px 20px;counter-increment:step;}
+  .steps li::before{content:counter(step,decimal-leading-zero);display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:500;color:var(--brand);margin-bottom:10px;}
+  .steps h3{font-size:16px;margin-bottom:8px;}
+  .steps p{font-size:14.5px;color:var(--body);}
+  @media (max-width:1100px){ .steps{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .steps{grid-template-columns:1fr;} }
+
+  /* controls table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;}
+  table{border-collapse:collapse;width:100%;min-width:760px;}
+  th,td{text-align:left;padding:18px 22px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px;}
+  tr:last-child td{border-bottom:none;}
+  th{font-size:13px;font-weight:600;color:var(--soft);background:#f9fafb;}
+  td{color:var(--body);}
+  td.req{font-weight:600;color:var(--ink);width:24%;}
+  td.req span{display:block;font-weight:400;font-size:13.5px;color:var(--soft);margin-top:2px;}
+  td.st{width:150px;white-space:nowrap;}
+  .badge{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;border:1px solid;}
+  .badge.built{color:var(--ok);background:#ecfdf3;border-color:#abefc6;}
+  .badge.planned{color:var(--plan);background:var(--plan-bg);border-color:var(--plan-line);}
+  .badge.customer{color:#344054;background:#f2f4f7;border-color:var(--line-2);}
+  .badge.partial{color:#1e40af;background:#eff6ff;border-color:#bfdbfe;}
+  .legend{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--soft);}
+  .legend span{display:inline-flex;align-items:center;gap:8px;}
+
+  /* documents */
+  .docs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .card{border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff;}
+  .card h3{font-size:17px;}
+  .card .who{font-size:14px;color:var(--soft);margin-top:2px;}
+  .card p{font-size:15px;color:var(--body);margin-top:12px;}
+  @media (max-width:1000px){ .docs{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .docs{grid-template-columns:1fr;} }
+
+  /* boundaries */
+  .bounds{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .bounds .card ul{margin:14px 0 0;padding-left:20px;color:var(--body);font-size:15px;display:grid;gap:8px;}
+  @media (max-width:800px){ .bounds{grid-template-columns:1fr;} }
+
+  /* closing band */
+  .cta{background:var(--navy);color:#fff;padding:80px 0;}
+  .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;}
+  .cta h2{color:#fff;max-width:620px;}
+  .cta p{color:#c7d2e3;font-size:17px;margin-top:12px;max-width:620px;}
+  .cta .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.35);}
+  .cta .btn-outline:hover{border-color:#fff;}
+  .cta-actions{display:flex;gap:12px;flex-wrap:wrap;}
+
+  footer{padding:56px 0 40px;border-top:1px solid var(--line);}
+  .footer-grid{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;}
+  .footer-grid > div:first-child p{font-size:14.5px;color:var(--soft);margin-top:12px;max-width:300px;}
+  .footer-cols{display:flex;gap:72px;flex-wrap:wrap;}
+  .footer-col h4{font-size:14px;font-weight:600;letter-spacing:0;margin:0 0 14px;}
+  .footer-col a{display:block;font-size:14.5px;color:var(--body);margin-bottom:10px;}
+  .footer-col a:hover{color:var(--ink);}
+  .footer-bottom{font-size:13.5px;color:var(--soft);margin-top:48px;padding-top:24px;border-top:1px solid var(--line);}
+  @media (max-width:600px){ .footer-cols{gap:32px 48px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a class="logo" href="/trial360.html" aria-label="Trial360 OS home"><img src="/favicon.ico" alt=""><span>Trial360 <span class="os">OS</span></span></a>
+    <div class="nav-links"><a href="#how">How it works</a><a href="#regulations">Regulations</a><a href="#documents">Documents</a><a href="/trust">Trust</a></div>
+    <div class="nav-right">
+      <a class="sign-in" href="/sign360/login">Sign in</a>
+      <a class="btn btn-primary" href="/book-demo">Talk to us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#how">How it works</a><a href="#regulations">Regulations</a><a href="#documents">Documents</a><a href="/trust">Trust</a><a href="/sign360/login">Sign in</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <p class="status"><i aria-hidden="true"></i>Early access · digital seal coming</p>
+      <p class="kicker">Sign360 · a Trial360 OS module</p>
+      <h1>Electronic signatures built for clinical trials.</h1>
+      <p class="lead">Sign 1572s, protocol signature pages, delegation logs and site agreements with signatures designed for 21&nbsp;CFR Part&nbsp;11 and eIDAS. Invite your own team or people at sites outside your organisation. When a request is linked to a study, the signed copy is filed straight into the trial master file with its audit trail.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/book-demo">Talk to us about Sign360</a>
+        <a class="btn btn-outline" href="/sign360/login">Sign in</a>
+        <a class="btn btn-outline" href="#regulations">See the regulatory controls</a>
+      </div>
+      <p class="standards-line"><strong>Designed for</strong> 21 CFR Part 11 · eIDAS advanced signatures · EMA computerised systems guideline (2023) · ICH E6(R3)</p>
+    </div>
+
+    <figure class="doc" style="margin:0;" aria-label="Illustration of a signed protocol signature page">
+      <div class="doc-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sign360 · design preview</span></div>
+      <div class="doc-body">
+        <p class="doc-title">Protocol signature page · Amendment 2</p>
+        <p class="doc-sub">Study EXP-301 · Site 104</p>
+        <div class="doc-lines" aria-hidden="true"><span style="width:96%"></span><span style="width:88%"></span><span style="width:92%"></span><span style="width:60%"></span></div>
+        <div class="sigblock">
+          <div class="sigblock-head"><span>Electronically signed</span><span>Step 1 of 2</span></div>
+          <svg class="scrawl" viewBox="0 0 180 44" fill="none" aria-hidden="true"><path d="M4 32c10-22 18-24 22-8s10 14 16-4 12-16 16 2 8 16 16-2 10-18 18 0 12 14 22-6 16-12 22 4 10 10 18 4" stroke="#0f1b2d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <dl class="sigrow">
+            <dt>Signed by</dt><dd>Dr. A. Example, Principal Investigator</dd>
+            <dt>Meaning</dt><dd>I approve this protocol amendment</dd>
+            <dt>Date and time</dt><dd>2026-11-04 14:32:08 UTC (server)</dd>
+            <dt>Document hash</dt><dd class="mono">SHA-256 9c41…e07b</dd>
+          </dl>
+        </div>
+        <div class="doc-foot"><span class="chip">PAdES seal</span><span class="chip">Trusted timestamp</span><span class="chip">Filed to ISF</span></div>
+        <figcaption class="doc-note">Illustration of the planned signature manifestation. The study, site and person are fictional.</figcaption>
+      </div>
+    </figure>
+  </div>
+</div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Why a trial-specific signing module</p>
+      <h2>General e-signature tools leave the regulated part to you.</h2>
+    </div>
+    <div class="facts">
+      <div>
+        <h3>An e-mail link is not enough</h3>
+        <p>21 CFR Part 11 requires each signer's identity to be verified and two credentials at signing. Sign360 never signs from a link alone: every signer has their own account and password.</p>
+      </div>
+      <div>
+        <h3>The meaning has to be recorded</h3>
+        <p>An inspector needs to know whether a signature means "approved", "reviewed" or "authored". Sign360 records the meaning, name and server time on the document itself.</p>
+      </div>
+      <div>
+        <h3>The signed copy belongs in the file</h3>
+        <p>With a separate tool, someone downloads the PDF and files it by hand. Sign360 hands the signed document and its certificate to TMF360 or the Site360 ISF directly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">How it works</p>
+      <h2>From draft to filed record, every step on the audit trail.</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Prepare</h3><p>Upload the PDF, add signers from your organisation or outside it, click where each signature goes, and set the signing order and the meaning of each signature.</p></li>
+      <li><h3>Verify the signer</h3><p>An invited signer opens a single-use link and chooses their own password. Before signing they accept the e-signature statement and enter user ID and password; later signatures need the password again.</p></li>
+      <li><h3>Sign</h3><p>Name, meaning and server date and time are stamped onto the page. The signing order is enforced by the database, not the browser.</p></li>
+      <li><h3>Seal</h3><p>The signed PDF and its certificate of completion are fingerprinted with SHA-256 and kept by hash. A PAdES digital seal and trusted timestamp are being added.</p></li>
+      <li><h3>File</h3><p>Every signed copy stays in Sign360. Linked to a study, it also goes to TMF360 Document Intake for filing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="regulations">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Regulatory controls</p>
+      <h2>What the regulations require, and where Sign360 stands.</h2>
+      <p>Every control marked Built runs today and is traced to automated tests. The rest is being built. Evidence for what is built is on our <a href="/trust" style="color:var(--link);font-weight:500;">Trust page</a>.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Requirement</th><th scope="col">How Sign360 meets it</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td class="req">Unique signers, identity verified<span>21 CFR 11.100(a), (b)</span></td><td>One personal account per person, never shared or reassigned. Trial360 users sign with the account they already have.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Signers outside your organisation<span>21 CFR 11.100(b), 11.30</span></td><td>The sender records how they know the person. The signer gets a single-use link, chooses their own password and signs with it; they see only that request. Never a link alone.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Two credentials at signing<span>21 CFR 11.200</span></td><td>User ID and password at the first signature of a session; the password again at every later signature.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Password controls<span>21 CFR 11.300</span></td><td>Lockout after failed attempts, password expiry, and administrators can never set a user's password.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Signer accountability<span>21 CFR 11.10(j)</span></td><td>Each signer accepts that their electronic signature is the legal equivalent of their handwritten one, once per statement version.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Signature manifestation<span>21 CFR 11.50</span></td><td>Printed name, date and time, and meaning appear on the signed page, in the certificate of completion and on every printout.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Signature linked to the record<span>21 CFR 11.70</span></td><td>Each signature stores a hash binding the signer, meaning and time to the SHA-256 of the exact file reviewed. The PAdES digital seal on the signed PDF is being added.</td><td class="st"><span class="badge partial">Partial</span></td></tr>
+          <tr><td class="req">Audit trail<span>21 CFR 11.10(e)</span></td><td>Append-only, hash-chained log of created, sent, invited, viewed, signed, declined, voided and completed events, with server timestamps only.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Enforced sequence and authority<span>21 CFR 11.10(d), (f), (g)</span></td><td>Only the named signer can sign their step, and steps unlock in the order the sender set.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Advanced electronic signature<span>eIDAS Art. 26</span></td><td>Uniquely linked to and identifying the signer, under their sole control, and any later change detectable through the PAdES seal and RFC 3161 timestamp.</td><td class="st"><span class="badge planned">Planned</span></td></tr>
+          <tr><td class="req">25-year retention, verifiable<span>EU CTR 536/2014 Art. 58</span></td><td>Signed copies are never deleted. Long-term validation data, so signatures still verify after the signing certificate expires, comes with the digital seal.</td><td class="st"><span class="badge partial">Partial</span></td></tr>
+          <tr><td class="req">Validation<span>11.10(a), GAMP 5, EMA guideline (2023)</span></td><td>Each control has a requirement ID traced to automated tests, inside the Trial360 validation package.</td><td class="st"><span class="badge built">Built</span></td></tr>
+          <tr><td class="req">Personal data of signers<span>GDPR</span></td><td>Signer name, e-mail, signatures and events are processed only to evidence the signature, under the customer's data processing agreement.</td><td class="st"><span class="badge planned">Planned</span></td></tr>
+          <tr><td class="req">Certification to FDA<span>21 CFR 11.100(c)</span></td><td>A one-time letter from the sponsor or site stating that its electronic signatures are legally binding. We provide the system description to support it.</td><td class="st"><span class="badge customer">Customer</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="legend">
+      <span><span class="badge built">Built</span> running today, traced to tests</span>
+      <span><span class="badge partial">Partial</span> part running, the rest coming with the digital seal</span>
+      <span><span class="badge planned">Planned</span> being built</span>
+      <span><span class="badge customer">Customer</span> met by your own procedures</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="documents">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Documents</p>
+      <h2>The signatures a trial actually runs on.</h2>
+    </div>
+    <div class="docs">
+      <div class="card"><h3>Form FDA 1572</h3><p class="who">Investigator</p><p>Signed at start-up, signed again whenever its information changes, and needed in both the TMF and the ISF.</p></div>
+      <div class="card"><h3>Protocol signature pages</h3><p class="who">Principal investigator, sponsor</p><p>For the protocol and each amendment, in a set signing order.</p></div>
+      <div class="card"><h3>Delegation of authority log</h3><p class="who">Principal investigator, site staff</p><p>Each delegated task signed by the person taking it and the PI.</p></div>
+      <div class="card"><h3>Financial disclosure</h3><p class="who">Investigators and sub-investigators</p><p>Collected at start-up and updated during the study.</p></div>
+      <div class="card"><h3>CV and GCP training attestations</h3><p class="who">Site staff</p><p>Signed and dated, filed with the person's qualification record.</p></div>
+      <div class="card"><h3>Site agreements</h3><p class="who">Site, sponsor or CRO</p><p>Clinical trial agreements, confidentiality agreements and budgets.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="boundaries">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Boundaries</p>
+      <h2>What Sign360 will not do.</h2>
+      <p>Stated up front, so your QA team can plan around it.</p>
+    </div>
+    <div class="bounds">
+      <div class="card">
+        <h3>Not in the first release</h3>
+        <ul>
+          <li><strong>No link-only signing.</strong> Every signer has an account and a password, always.</li>
+          <li><strong>No participant consent.</strong> eConsent needs ethics committee approval and its own controls; it belongs in Consent360.</li>
+          <li><strong>No digital seal yet.</strong> Signed copies are hashed and kept unchanged; the PAdES seal that lets Adobe show them as certified is being added.</li>
+          <li><strong>No qualified signatures (QES) yet.</strong> Where a country or contract requires them, they will come through a qualified trust service provider.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What stays with your organisation</h3>
+        <ul>
+          <li>The certification letter to FDA (21 CFR 11.100(c)).</li>
+          <li>SOPs for using electronic signatures and reviewing audit trails.</li>
+          <li>Training records for your users.</li>
+          <li>Deciding which documents may be signed electronically in each country.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Signing 1572s and site agreements this year?</h2>
+      <p>Tell us which documents you sign and in which countries. It shapes what we build first, and we can show you the signing controls already running in TMF360.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="/book-demo">Talk to us</a>
+      <a class="btn btn-outline" href="/trust">Read the trust documentation</a>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="/trial360.html" aria-label="Trial360 OS home"><img src="/favicon.ico" alt=""><span>Trial360 <span class="os">OS</span></span></a>
+        <p>Clinical trial software for sponsors, CROs and sites.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Sign360</h4><a href="#how">How it works</a><a href="#regulations">Regulations</a><a href="#documents">Documents</a><a href="#boundaries">Boundaries</a></div>
+        <div class="footer-col"><h4>Modules</h4><a href="/landing.html">TMF360</a><a href="/site360/home">Site360</a><a href="/participant360">Participant360</a><a href="/trialfinder360.html">Find a trial</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="/trust">Trust</a><a href="/book-demo">Contact</a><a href="/platform">Sign in</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Trial360 OS. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+  function setOpen(open){
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  btn.addEventListener('click', ()=> setOpen(menu.hidden));
+  menu.addEventListener('click', e=>{ if(e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !menu.hidden){ setOpen(false); btn.focus(); } });
+  window.addEventListener('resize', ()=>{ if(window.innerWidth > 900) setOpen(false); });
+})();
+</script>
+</body>
+</html>

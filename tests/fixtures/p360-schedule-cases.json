@@ -1,0 +1,137 @@
+{
+  "_about": "Part 47: window times. expect = UTC ISO starts of the first windows, taken from Postgres p360_window. Run against lib/p360/schedule.ts (unit) and the database (integration, DEV).",
+  "cases": [
+    {
+      "name": "daily 18:00 New York across spring daylight saving",
+      "enrolled_at": "2027-03-11T15:00:00Z",
+      "tz": "America/New_York",
+      "schedule": {
+        "frequency": "daily",
+        "repeat_every_days": 1,
+        "occurrences": 5,
+        "start_day": 1,
+        "open_time": "18:00",
+        "window_hours": 6,
+        "default_timezone": "America/New_York"
+      },
+      "expect": [
+        "2027-03-12T23:00:00Z",
+        "2027-03-13T23:00:00Z",
+        "2027-03-14T22:00:00Z",
+        "2027-03-15T22:00:00Z",
+        "2027-03-16T22:00:00Z"
+      ]
+    },
+    {
+      "name": "daily 20:00 Madrid across spring daylight saving",
+      "enrolled_at": "2027-03-26T09:00:00Z",
+      "tz": "Europe/Madrid",
+      "schedule": {
+        "frequency": "daily",
+        "repeat_every_days": 1,
+        "occurrences": 4,
+        "start_day": 0,
+        "open_time": "20:00",
+        "window_hours": 4,
+        "default_timezone": "Europe/Madrid"
+      },
+      "expect": [
+        "2027-03-26T19:00:00Z",
+        "2027-03-27T19:00:00Z",
+        "2027-03-28T18:00:00Z",
+        "2027-03-29T18:00:00Z"
+      ]
+    },
+    {
+      "name": "weekly 09:00 New York across autumn daylight saving",
+      "enrolled_at": "2026-10-20T14:00:00Z",
+      "tz": "America/New_York",
+      "schedule": {
+        "frequency": "weekly",
+        "repeat_every_days": 7,
+        "occurrences": 3,
+        "start_day": 7,
+        "open_time": "09:00",
+        "window_hours": 48,
+        "default_timezone": "America/New_York"
+      },
+      "expect": [
+        "2026-10-27T13:00:00Z",
+        "2026-11-03T14:00:00Z",
+        "2026-11-10T14:00:00Z"
+      ]
+    },
+    {
+      "name": "every 3 days in Kolkata (no daylight saving)",
+      "enrolled_at": "2026-12-01T20:00:00Z",
+      "tz": "Asia/Kolkata",
+      "schedule": {
+        "frequency": "every_n_days",
+        "repeat_every_days": 3,
+        "occurrences": 3,
+        "start_day": 1,
+        "open_time": "07:30",
+        "window_hours": 3,
+        "default_timezone": "Asia/Kolkata"
+      },
+      "expect": [
+        "2026-12-03T02:00:00Z",
+        "2026-12-06T02:00:00Z",
+        "2026-12-09T02:00:00Z"
+      ]
+    },
+    {
+      "name": "enrolled late evening UTC is already the next day in Tokyo",
+      "enrolled_at": "2026-12-01T23:30:00Z",
+      "tz": "Asia/Tokyo",
+      "schedule": {
+        "frequency": "once",
+        "repeat_every_days": null,
+        "occurrences": 1,
+        "start_day": 0,
+        "open_time": "12:00",
+        "window_hours": 6,
+        "default_timezone": "Asia/Tokyo"
+      },
+      "expect": [
+        "2026-12-02T03:00:00Z"
+      ]
+    },
+    {
+      "name": "opening time inside the spring-forward gap",
+      "enrolled_at": "2027-03-13T12:00:00Z",
+      "tz": "America/New_York",
+      "schedule": {
+        "frequency": "daily",
+        "repeat_every_days": 1,
+        "occurrences": 2,
+        "start_day": 1,
+        "open_time": "02:30",
+        "window_hours": 2,
+        "default_timezone": "America/New_York"
+      },
+      "expect": [
+        "2027-03-14T07:30:00Z",
+        "2027-03-15T06:30:00Z"
+      ]
+    },
+    {
+      "name": "opening time inside the repeated autumn hour",
+      "enrolled_at": "2026-10-31T12:00:00Z",
+      "tz": "America/New_York",
+      "schedule": {
+        "frequency": "daily",
+        "repeat_every_days": 1,
+        "occurrences": 2,
+        "start_day": 1,
+        "open_time": "01:30",
+        "window_hours": 2,
+        "default_timezone": "America/New_York"
+      },
+      "expect": [
+        "2026-11-01T06:30:00Z",
+        "2026-11-02T06:30:00Z"
+      ]
+    }
+  ]
+}

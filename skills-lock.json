@@ -1,0 +1,46 @@
+{
+  "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "c668809f5df57feb87cc06f1bc37fb340d1d92e26bacb6edbeab9258d22e76a5",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "fhir-developer-skill": {
+      "commit": "8cefe4cc729cf388ba3591510faa080df89ede4f",
+      "computedHash": "32a2a3e30b89af25c2d21c807d0f69ca1d78b7e4e47c646d2ed1491e7ef356d7",
+      "skillPath": "plugins/healthcare/skills/fhir-developer/SKILL.md",
+      "source": "anthropics/healthcare",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "computedHash": "",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "screenshot-to-code": {
+      "commit": "b2267d9171af4f56848d82992381b20b89b44056",
+      "computedHash": "7486f28bab78f996287f422eb2516820500592ce6ec4bd37edcd1acb8792b2ad",
+      "skillPath": "screenshot-to-code/SKILL.md",
+      "source": "OneWave-AI/claude-skills",
+      "sourceType": "github"
+    },
+    "supabase-postgres-best-practices": {
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
+    },
+    "verification-before-completion": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

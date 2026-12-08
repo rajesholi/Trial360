@@ -1,0 +1,97 @@
+{
+  "run_at": "2026-11-04T06:24:33.386Z",
+  "environment": "DEV",
+  "documents": 240,
+  "file_kb": 150,
+  "seed_seconds": 14.895,
+  "zones_used": 11,
+  "artifacts_used": 194,
+  "ko1": {
+    "model": "TMF Reference Model",
+    "version": "3.3.1",
+    "zones": 11,
+    "sections": 48,
+    "artifacts": 250,
+    "zones_in_demo_study": 11,
+    "artifacts_in_demo_study": 194
+  },
+  "ko4_zip": {
+    "files": 240,
+    "expected": 240,
+    "missing": 0,
+    "bytes_identical": true,
+    "folders_not_in_rm_structure": 0,
+    "has_metadata_xlsx": true,
+    "zip_mb": 27.4,
+    "server_seconds": 29.205,
+    "wall_seconds": 31.659,
+    "docs_per_second": 8.22,
+    "mb_per_second": 1.2
+  },
+  "ko4_transfer": {
+    "files": 240,
+    "manifest_mismatches": 0,
+    "audit_entries": 6,
+    "signed_approval": true,
+    "contents": [
+      "metadata.xlsx",
+      "audit-trail.xlsx",
+      "signatures.xlsx",
+      "manifest.json",
+      "TRANSFER-RECORD.txt"
+    ],
+    "zip_mb": 27.4,
+    "server_seconds": 19.39,
+    "wall_seconds": 26.204
+  },
+  "ko6_request_seconds": {
+    "load package": [
+      22.083
+    ],
+    "verify": [
+      42.109,
+      49.639,
+      18.98
+    ],
+    "dry run": [
+      1.433
+    ],
+    "reconcile": [
+      0.57
+    ],
+    "signed acceptance": [
+      136.302
+    ]
+  },
+  "ko6_dry_run_exceptions": {},
+  "ko6_ems": {
+    "objects_exported": 240,
+    "xsd_errors": 0,
+    "rule_errors": 0,
+    "export_server_seconds": 15.589,
+    "import_to_filed_seconds": 276.884,
+    "total_seconds": 297.942,
+    "records_filed": 240,
+    "skipped_on_import": 0,
+    "fields_lost": {
+      "record": 0,
+      "file bytes (SHA-256)": 0,
+      "status Final": 0,
+      "artifact": 0,
+      "title": 0,
+      "version": 0,
+      "effective date": 0,
+      "expiry date": 0,
+      "site": 0,
+      "country": 0,
+      "provenance": 0
+    },
+    "examples": {}
+  },
+  "audit_chain": {
+    "sponsor_rows": 12,
+    "sponsor_broken": 0,
+    "receiver_rows": 12,
+    "receiver_broken": 0
+  }
+}

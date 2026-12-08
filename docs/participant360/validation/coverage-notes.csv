@@ -1,0 +1,49 @@
+id,coverage,note,evidence
+PTP-01,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-02,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-03,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-04,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-05,Built,"Built and live 2026-11-26",docs/participant360/plan.md supabase/migrations/20261224000001_fix19_participant_status.sql
+PTP-06,Built,"Built and live 2026-11-26",docs/part46-plan.md supabase/migrations/20261222000001_part46_p360_library.sql lib/p360/questionnaire.ts
+PTP-07,Built,"Built and live 2026-11-26",docs/part46-plan.md supabase/migrations/20261222000001_part46_p360_library.sql lib/p360/questionnaire.ts
+PTP-08,Built,"Built and live 2026-11-26",docs/part46-plan.md supabase/migrations/20261222000001_part46_p360_library.sql lib/p360/questionnaire.ts
+PTP-09,Built,"Built and live 2026-11-26",docs/part46-plan.md supabase/migrations/20261222000001_part46_p360_library.sql lib/p360/questionnaire.ts
+PTP-10,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-11,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-12,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-13,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-14,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-15,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-16,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-17,Built,"Built and live 2026-11-26",docs/part47-plan.md supabase/migrations/20261223000001_part47_p360_schedules.sql lib/p360/schedule.ts
+PTP-18,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-19,Built,"Built and live 2026-11-26",docs/part48-plan.md supabase/migrations/20261225000001_part48_p360_followup.sql app/site360/participant360/follow-up/page.tsx
+PTP-20,Built,"Built and live 2026-11-26",docs/part48-plan.md supabase/migrations/20261225000001_part48_p360_followup.sql app/site360/participant360/follow-up/page.tsx
+PTP-21,Built,"Built and live 2026-11-26",docs/part48-plan.md supabase/migrations/20261225000001_part48_p360_followup.sql app/site360/participant360/follow-up/page.tsx
+PTP-22,Built,"Built and live 2026-11-26",docs/part48-plan.md supabase/migrations/20261225000001_part48_p360_followup.sql app/site360/participant360/follow-up/page.tsx
+PTP-23,Built,"Built and live 2026-11-26",docs/part49-plan.md supabase/migrations/20261226000001_part49_p360_site_entry.sql
+PTP-24,Built,"Built and live 2026-11-26",docs/part49-plan.md supabase/migrations/20261226000001_part49_p360_site_entry.sql
+PTP-25,Built,"Built and live 2026-11-26",docs/part50-plan.md supabase/migrations/20261227000001_part50_p360_alerts.sql app/site360/participant360/alerts/page.tsx
+PTP-26,Built,"Built and live 2026-11-26",docs/part50-plan.md supabase/migrations/20261227000001_part50_p360_alerts.sql app/site360/participant360/alerts/page.tsx
+PTP-27,Built,"Built and live 2026-11-26",docs/part50-plan.md supabase/migrations/20261227000001_part50_p360_alerts.sql app/site360/participant360/alerts/page.tsx
+PTP-28,Built,"Built and live 2026-11-26",docs/part50-plan.md supabase/migrations/20261227000001_part50_p360_alerts.sql app/site360/participant360/alerts/page.tsx
+PTP-29,Built,"Safety message on the participant's alert screen; checked in the browser",tests/e2e/p360-alerts.mjs docs/part50-plan.md supabase/migrations/20261227000001_part50_p360_alerts.sql app/site360/participant360/alerts/page.tsx
+PTP-30,Built,"Built and live 2026-11-26",docs/part51-plan.md supabase/migrations/20261228000001_part51_p360_corrections.sql app/api/v1/p360/corrections/route.ts
+PTP-31,Built,"Built and live 2026-11-26",docs/part51-plan.md supabase/migrations/20261228000001_part51_p360_corrections.sql app/api/v1/p360/corrections/route.ts
+PTP-32,Built,"Built and live 2026-11-26",docs/part51-plan.md supabase/migrations/20261228000001_part51_p360_corrections.sql app/api/v1/p360/corrections/route.ts
+PTP-33,Built,"Built and live 2026-11-26",docs/part52-plan.md supabase/migrations/20261229000001_part52_p360_reminders.sql lib/p360/reminderMail.ts
+PTP-34,Built,"Built and live 2026-11-26",docs/part52-plan.md supabase/migrations/20261229000001_part52_p360_reminders.sql lib/p360/reminderMail.ts
+PTP-35,Built,"Built and live 2026-11-26",docs/part52-plan.md supabase/migrations/20261229000001_part52_p360_reminders.sql lib/p360/reminderMail.ts
+PTP-36,Built,"Built and live 2026-11-26",docs/part52-plan.md supabase/migrations/20261229000001_part52_p360_reminders.sql lib/p360/reminderMail.ts
+PTP-37,Built,"Built and live 2026-11-26",docs/part53-plan.md supabase/migrations/20261230000001_part53_p360_exports.sql lib/p360/exports.ts
+PTP-38,Built,"Built and live 2026-11-26",docs/part53-plan.md supabase/migrations/20261230000001_part53_p360_exports.sql lib/p360/exports.ts
+PTP-39,Built,"Built and live 2026-11-26",docs/part53-plan.md supabase/migrations/20261230000001_part53_p360_exports.sql lib/p360/exports.ts
+PTP-40,Built,"Built and live 2026-11-26",docs/part53b-plan.md supabase/migrations/20261231000001_part53b_p360_isf_filing.sql app/api/v1/p360/exports/participant/[id]/isf/route.ts
+PTP-41,Built,"Built and live 2026-11-26",docs/part45-plan.md supabase/migrations/20261221000001_part45_p360_accounts.sql supabase/migrations/20261221000002_part45_p360_login_lookup.sql supabase/migrations/20261221000003_part45_p360_questions_read.sql app/api/v1/p360
+PTP-42,Built,"Per-questionnaire view period (0 to 90 days, default 7), frozen on publish; My answers shows only entries inside it (Part 57, built on DEV 2026-11-26)",tests/integration/p360-guide-view.test.ts
+PTP-43,Not built,"Device policy and per-entry device identifier: later, or when a client asks",
+PTP-44,Built,"English and Spanish built and checked; working text size; WCAG 2.2 AA review passed 2026-11-26 (G5, 0 findings on 34 screens). Separate high contrast mode not built: all colours meet AA and the phone's own settings apply",tests/e2e/p360-irb-pack.mjs docs/participant360/validation/accessibility-review-2026-11-26.md
+PTP-45,Not built,"Later (D25)",
+PTP-46,Not built,"Waits for owner decision O3",
+PTP-47,Built,"Rules-first at-risk flag with reasons (Part 55); AI pre-visit brief off by default, codes only, every brief stored with input and model, lines must cite sources (Part 56). Built on DEV 2026-11-26. Real-participant use waits for gate G12 (AI terms)",tests/integration/p360-risk.test.ts tests/integration/p360-brief.test.ts
+PTP-48,Built,"Personal reminder timing with before/after check (Part 58); read aloud and fixed text size per questionnaire, first sign-in guide, trend (Parts 57, 59); adaptive questionnaires with a CAT engine checked against independent calculations (Part 60). Built on DEV 2026-11-26. No PROMIS bank shipped until its licence is confirmed (O8)",tests/integration/p360-personal-timing.test.ts tests/unit/p360-cat.test.ts tests/integration/p360-adaptive.test.ts tests/e2e/p360-irb-pack.mjs

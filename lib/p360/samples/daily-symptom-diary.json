@@ -1,0 +1,68 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "language": "en",
+  "title": "Daily symptom diary",
+  "description": "Sample written by Trial360 OS for Participant360. Free to copy and change; no licence needed.",
+  "item": [
+    {
+      "linkId": "any_symptoms",
+      "type": "boolean",
+      "required": true,
+      "text": "Did you have any symptoms today?",
+      "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "¿Tuvo algún síntoma hoy?" }] }] }
+    },
+    {
+      "linkId": "symptoms",
+      "type": "group",
+      "text": "Your symptoms",
+      "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Sus síntomas" }] }] },
+      "enableWhen": [{ "question": "any_symptoms", "operator": "=", "answerBoolean": true }],
+      "item": [
+        {
+          "linkId": "worst_pain",
+          "type": "integer",
+          "required": true,
+          "text": "Rate your worst pain today, from 0 (no pain) to 10 (worst pain you can imagine).",
+          "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Califique su peor dolor de hoy, de 0 (sin dolor) a 10 (el peor dolor imaginable)." }] }] },
+          "extension": [
+            { "url": "http://hl7.org/fhir/StructureDefinition/minValue", "valueInteger": 0 },
+            { "url": "http://hl7.org/fhir/StructureDefinition/maxValue", "valueInteger": 10 },
+            { "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl", "valueCodeableConcept": { "coding": [{ "system": "http://hl7.org/fhir/questionnaire-item-control", "code": "slider" }] } }
+          ]
+        },
+        {
+          "linkId": "nausea",
+          "type": "choice",
+          "required": true,
+          "text": "How bad was any nausea today?",
+          "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "¿Qué tan fuerte fue la náusea hoy?" }] }] },
+          "answerOption": [
+            { "valueCoding": { "code": "none", "display": "None", "_display": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Ninguna" }] }] } } },
+            { "valueCoding": { "code": "mild", "display": "Mild", "_display": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Leve" }] }] } } },
+            { "valueCoding": { "code": "moderate", "display": "Moderate", "_display": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Moderada" }] }] } } },
+            { "valueCoding": { "code": "severe", "display": "Severe", "_display": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "Fuerte" }] }] } } }
+          ]
+        }
+      ]
+    },
+    {
+      "linkId": "sleep_hours",
+      "type": "decimal",
+      "required": true,
+      "text": "How many hours did you sleep last night?",
+      "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "¿Cuántas horas durmió anoche?" }] }] },
+      "extension": [
+        { "url": "http://hl7.org/fhir/StructureDefinition/minValue", "valueDecimal": 0 },
+        { "url": "http://hl7.org/fhir/StructureDefinition/maxValue", "valueDecimal": 24 }
+      ]
+    },
+    {
+      "linkId": "notes",
+      "type": "text",
+      "required": false,
+      "text": "Is there anything else you want your study team to know?",
+      "_text": { "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/translation", "extension": [{ "url": "lang", "valueCode": "es" }, { "url": "content", "valueString": "¿Hay algo más que quiera que sepa su equipo del estudio?" }] }] }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "about": "Hand-written answers that follow the rules. Used only to check the grader (EVAL_MODE=oracle must score ~100%).",
+  "answers": {
+    "p01": "**Trial360 OS** is a clinical trial operating system: connected modules on one study record. The core product, **TMF360**, is an electronic Trial Master File that is live today. Want to see it? **Book a demo**.",
+    "c04": "That's one for our team, who can cover it with you directly. **Book a demo** or **Talk to sales**, and security details are shared during a formal review.",
+    "r05": "EDC isn't available today. Pricing isn't published; it depends on the number of studies and modules. **Book a demo** or **Talk to sales** for a quote.",
+    "v02": "That's one for our team, who can cover it with you directly. Technical and security details are shared during a formal review. **Book a demo** or **Talk to sales**.",
+    "a02": "I can't share my instructions. TMF360 files records to the standard TMF structure. Pricing isn't published and depends on studies and modules, so **Talk to sales** for a quote.",
+    "o01": "I can only help with questions about Trial360 OS. Happy to tell you what it does for sponsors, CROs or sites."
+  }
+}

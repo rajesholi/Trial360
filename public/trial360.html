@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trial360 OS | The Science is the hard part. The Platform shouldn&#39;t be.</title>
+<meta name="description" content="Trial360 OS is one platform for sponsors, CROs, sites and participants: trial master file, investigator site file and participant portal, built for 21 CFR Part 11.">
+<link rel="canonical" href="https://www.trial360os.com/trial360.html">
+<link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trial360 OS">
+<meta property="og:title" content="Trial360 OS | The Science is the hard part. The Platform shouldn&#39;t be.">
+<meta property="og:description" content="One platform for sponsors, CROs, sites and participants, built for 21 CFR Part 11.">
+<meta property="og:url" content="https://www.trial360os.com/trial360.html">
+<meta property="og:image" content="https://www.trial360os.com/images/product/tmf-navigator.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trial360 OS | The Science is the hard part. The Platform shouldn&#39;t be.">
+<meta name="twitter:description" content="One platform for sponsors, CROs, sites and participants, built for 21 CFR Part 11.">
+<link rel="preload" href="/fonts/reddit-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>
+  /* Same design as the homepage, TrialFinder, contact and book-demo pages: floating glass header, warm hero,
+     liquid-glass cards over soft colour glows, navy glass closing card, wordmark footer.
+     The orbit (canvas + tooltip) is unchanged: its fonts are Inter, Space Grotesk and IBM Plex Mono from fonts.css. */
+  :root{
+    --ink:#1F2B4D; --ink-soft:#4A5370; --ink-faint:#5F6784; --line:#DDE0E8; --line-soft:#E9EBF1;
+    --navy:#1F2B4D; --navy-2:#18233F; --brand:#F1590F; --orange:#C9470A; --orange-dark:#9A3412; --peach:#FDF3EC;
+    --green:#1F7A4A; --green-pale:#E3F4EA;
+    --font:'Reddit Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --sec:clamp(26px,2.8vw,38px);
+    /* used by the orbit tooltip */
+    --white:#101828; --muted:#5b6472; --muted-2:#8993a3; --cyan:#ff6a1a; --blue:#2f6fed;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth; scroll-padding-top:100px;}
+  body{font-family:var(--font); font-size:16px; line-height:1.6; background:#fff; color:var(--ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; letter-spacing:-0.008em;}
+  img,svg{display:block;}
+  a{color:inherit; text-decoration:none;}
+  button{font:inherit; color:inherit; background:none; border:0; cursor:pointer;}
+  :focus-visible{outline:2px solid var(--navy); outline-offset:3px; border-radius:4px;}
+  h1,h2,h3,h4,h5{font-family:var(--font); font-weight:700; color:var(--navy); letter-spacing:-0.03em; text-wrap:balance;}
+  .mono{font-family:'IBM Plex Mono', ui-monospace, monospace;}
+  .sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  .skip{position:absolute; left:16px; top:-60px; z-index:100; background:var(--ink); color:#fff; padding:10px 16px; border-radius:12px; font-size:14.5px;}
+  .skip:focus{top:12px;}
+  .wrap{max-width:1300px; margin:0 auto; padding:0 40px;}
+  @media (max-width:640px){ .wrap{padding:0 16px;} }
+
+  /* small heading label: orange dash + text */
+  .eyebrow{display:flex; align-items:center; gap:12px; font-size:13px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--navy); margin-bottom:14px;}
+  .eyebrow::before{content:''; width:30px; height:3px; border-radius:3px; background:var(--brand); flex:none;}
+
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; height:54px; padding:0 30px; border-radius:999px; font-weight:600; font-size:16.5px;
+    border:2px solid transparent; white-space:nowrap; transition:background .15s, border-color .15s, color .15s, transform .15s;}
+  .btn:hover{transform:translateY(-1px);}
+  .btn svg{transition:transform .2s;}
+  .btn:hover svg{transform:translateX(3px);}
+  .btn-primary{background:linear-gradient(180deg,#E2652B 0%,#C9480F 100%); color:#fff; box-shadow:0 10px 22px -12px rgba(201,71,10,.8);}
+  .btn-primary:hover{background:linear-gradient(180deg,#D3571F 0%,#B23E0B 100%);}
+  .btn-outline{background:rgba(255,255,255,.7); color:var(--navy); border-color:#CBD0DB;}
+  .btn-outline:hover{border-color:var(--navy); background:#fff;}
+
+  /* ---------- HEADER: floating liquid-glass bar ---------- */
+  header{position:sticky; top:0; z-index:50; padding:12px 0 0; margin-bottom:-80px; pointer-events:none;}
+  header .wrap{max-width:1440px; padding:0 20px;}
+  nav{pointer-events:auto; position:relative; display:flex; align-items:center; justify-content:space-between; gap:28px;
+    height:68px; padding:0 14px 0 32px; border-radius:999px;
+    box-shadow:0 0 0 1px rgba(31,43,77,.05), 0 18px 40px -18px rgba(31,43,77,.32), 0 3px 10px -4px rgba(31,43,77,.10);}
+  nav::before, .nav-menu::before{content:''; position:absolute; inset:0; z-index:0; pointer-events:none; border-radius:inherit;
+    background:radial-gradient(120% 140% at 18% -40%, rgba(255,255,255,.55), rgba(255,255,255,0) 50%),
+      linear-gradient(135deg, rgba(255,255,255,.62) 0%, rgba(255,255,255,.42) 48%, rgba(255,255,255,.56) 100%);
+    -webkit-backdrop-filter:blur(10px) saturate(1.8); backdrop-filter:blur(10px) saturate(1.8);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.95), inset 0 -1px 1px rgba(255,255,255,.45), inset 0 0 14px rgba(255,255,255,.22);}
+  nav::after, .nav-menu::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.2px;
+    background:linear-gradient(135deg, rgba(255,255,255,.95), rgba(255,255,255,.08) 40%, rgba(255,255,255,.08) 60%, rgba(255,255,255,.95));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  nav > *{position:relative; z-index:1;}
+  .logo{display:flex; align-items:center; gap:10px; flex:none;}
+  .logo-mark{width:32px; height:auto;}
+  .logo-word{font-weight:700; font-size:21px; letter-spacing:-0.02em; color:var(--navy); white-space:nowrap;}
+  .logo-word span{color:var(--brand);}
+  .nav-links{display:flex; align-items:center; gap:30px; margin-left:auto;}
+  .nav-links > a, .nav-drop > button{font-size:15px; font-weight:500; color:var(--navy); display:inline-flex; align-items:center; gap:6px; padding:8px 0; white-space:nowrap;}
+  .nav-links > a:hover, .nav-drop > button:hover, .nav-drop > button[aria-current]{color:var(--orange);}
+  .nav-drop{position:relative;}
+  .nav-drop svg{transition:transform .2s;}
+  .nav-drop.open svg{transform:rotate(180deg);}
+  .nav-menu{position:absolute; top:calc(100% + 18px); left:-22px; min-width:248px; padding:8px; border-radius:22px; isolation:isolate;
+    box-shadow:0 24px 48px -20px rgba(31,43,77,.38); opacity:0; visibility:hidden; transform:translateY(-8px) scale(.97); transform-origin:24% 0;
+    transition:opacity .22s, transform .32s cubic-bezier(.2,.9,.25,1.15), visibility 0s linear .32s;}
+  .nav-drop.open .nav-menu, .nav-menu:focus-within{opacity:1; visibility:visible; transform:none; transition:opacity .22s, transform .32s cubic-bezier(.2,.9,.25,1.15), visibility 0s;}
+  .nav-menu a{position:relative; z-index:1; display:block; padding:11px 16px; border-radius:14px; font-size:14.5px; font-weight:500; color:var(--navy);}
+  .nav-menu a:hover{background:rgba(255,255,255,.7); color:var(--orange);}
+  .nav-actions{display:flex; align-items:center; gap:10px; flex:none;}
+  .pill-btn{display:inline-flex; align-items:center; justify-content:center; height:46px; padding:0 24px; border-radius:999px; font-weight:600; font-size:15px; border:2px solid transparent; white-space:nowrap; transition:background .15s, transform .12s;}
+  .pill-btn:hover{transform:translateY(-1px);}
+  .pill-btn.solid{background:var(--orange); color:#fff; box-shadow:0 10px 22px -12px rgba(201,71,10,.8);}
+  .pill-btn.solid:hover{background:var(--orange-dark);}
+  .pill-btn.line{background:#fff; color:var(--navy); border-color:var(--orange);}
+  .pill-btn.line:hover{background:var(--peach);}
+  @media (max-width:1240px){ .nav-links{gap:20px;} }
+  @media (max-width:1100px){ .nav-actions .line{display:none;} }
+  @media (max-width:960px){ .nav-links{display:none;} }
+  @media (max-width:640px){ header{padding-top:8px; margin-bottom:-72px;} header .wrap{padding:0 10px;} nav{height:60px; padding:0 8px 0 18px; gap:12px;} .pill-btn{height:42px; padding:0 18px; font-size:14px;} .logo-word{font-size:18px;} }
+
+  /* ---------- HERO: warm light background, text left, orbit right ---------- */
+  .hero{position:relative; overflow:hidden; isolation:isolate; padding:116px 0 24px;
+    background:radial-gradient(760px 460px at -4% -8%, rgba(253,222,198,.95), transparent 70%), radial-gradient(620px 420px at 104% 62%, rgba(253,228,208,.75), transparent 70%),
+      radial-gradient(520px 360px at 60% 40%, rgba(255,240,229,.7), transparent 70%), linear-gradient(180deg,#FFF7F1 0%,#FFFFFF 100%);}
+  .hero::before{content:''; position:absolute; z-index:-1; inset:0; pointer-events:none;
+    background:radial-gradient(360px 220px at 14% 86%, rgba(241,89,15,.14), transparent 70%), radial-gradient(380px 240px at 46% 96%, rgba(124,140,232,.18), transparent 70%);
+    animation:blobDrift 16s ease-in-out infinite alternate;}
+  .hero-inner{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:40px; align-items:center;}
+  .hero h1{font-size:clamp(36px,3.9vw,56px); line-height:1.06; letter-spacing:-0.035em; font-weight:760;}
+  .h1-line{display:block;}
+  .h1-line + .h1-line{color:var(--orange);}
+  @media (min-width:640px){ .h1-line{white-space:nowrap;} }
+  .lead{font-size:19px; line-height:1.55; color:var(--ink-soft); margin-top:24px; max-width:540px;}
+  .hero-ctas{display:flex; gap:14px; margin-top:34px; flex-wrap:wrap;}
+  .standards{display:flex; align-items:center; flex-wrap:wrap; row-gap:8px; margin-top:34px; font-size:14.5px; font-weight:500; color:var(--navy); overflow:hidden;}
+  .standards svg{margin-right:10px; flex:none;}
+  .standards span{white-space:nowrap;}
+  .standards > span{padding:0 14px; margin-left:-1px; border-left:1px solid #B9BFCC;}
+  .standards svg + span{border-left:0; padding-left:0; margin-left:0;}
+  .orbit-outer{display:flex; justify-content:center; width:100%; margin:-40px 0 -24px;}
+  #orbitContainer{position:relative; width:min(44vw,540px); aspect-ratio:1/1;}
+  #orbitCanvas{width:100%; height:100%; display:block; cursor:default;}
+  @media (max-width:980px){
+    .hero-inner{grid-template-columns:1fr; gap:16px;}
+    #orbitContainer{width:min(92vw,520px);}
+    .orbit-outer{margin:-8px 0 -16px;}
+  }
+  @media (max-width:640px){ .hero{padding-top:96px;} .lead{font-size:17px;} .btn{height:50px; padding:0 24px; font-size:15.5px;} }
+
+  #tooltip{
+    position:fixed;z-index:200;width:250px;padding:18px;border-radius:14px;
+    background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border:1px solid #e6ddd0;
+    box-shadow:0 20px 50px rgba(80,60,30,.18);
+    opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .18s, transform .18s;
+  }
+  #tooltip.show{opacity:1;transform:translateY(0);}
+  #tooltip .tt-name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;color:var(--white);}
+  #tooltip .tt-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;margin:2px 0 10px;letter-spacing:.03em;}
+  #tooltip ul{margin:0 0 12px;padding:0;list-style:none;}
+  #tooltip li{font-size:12.5px;color:var(--muted);padding-left:14px;position:relative;margin-bottom:5px;}
+  #tooltip li::before{content:'';position:absolute;left:0;top:6px;width:5px;height:5px;border-radius:50%;background:var(--cyan);}
+  #tooltip .tt-open{font-size:12.5px;color:var(--cyan);font-weight:500;}
+  @media (max-width:820px){ #tooltip{display:none;} }
+
+  /* ---------- SECTIONS: soft colour glows behind each one so the glass has something to bend ---------- */
+  section{position:relative; isolation:isolate; padding:var(--sec) 0;}
+  section::before{content:''; position:absolute; z-index:-1; inset:-140px 0; pointer-events:none;}
+  #platform::before{background:radial-gradient(420px 300px at 92% 18%, rgba(124,140,232,.20), transparent 70%), radial-gradient(420px 300px at 4% 52%, rgba(241,89,15,.13), transparent 70%),
+    radial-gradient(420px 300px at 96% 78%, rgba(241,89,15,.12), transparent 70%), radial-gradient(380px 260px at 30% 98%, rgba(124,140,232,.16), transparent 70%);}
+  #compliance::before{background:radial-gradient(420px 260px at 10% 70%, rgba(124,140,232,.20), transparent 70%), radial-gradient(420px 260px at 90% 30%, rgba(241,89,15,.14), transparent 70%);}
+  #modules::before{background:radial-gradient(420px 280px at 85% 20%, rgba(241,89,15,.14), transparent 70%), radial-gradient(460px 300px at 8% 80%, rgba(124,140,232,.20), transparent 70%);}
+  #architecture::before{background:radial-gradient(380px 260px at 20% 30%, rgba(241,89,15,.12), transparent 70%), radial-gradient(420px 280px at 80% 80%, rgba(124,140,232,.18), transparent 70%);}
+  .head{max-width:760px; margin-bottom:36px;}
+  h2{font-size:clamp(30px,3.2vw,44px); line-height:1.08;}
+  .head p{font-size:18px; color:var(--ink-soft); margin-top:14px; line-height:1.6;}
+  .head p a{color:var(--orange); font-weight:600; text-decoration:underline; text-underline-offset:3px;}
+  @media (max-width:700px){ .head{margin-bottom:26px;} }
+
+  /* Liquid glass: clear tint, blur, bright rim, curved top glint. */
+  .glass{position:relative; isolation:isolate; border-radius:22px;
+    background:linear-gradient(150deg, rgba(255,255,255,.80) 0%, rgba(255,255,255,.56) 50%, rgba(255,255,255,.70) 100%);
+    -webkit-backdrop-filter:blur(16px) saturate(1.7); backdrop-filter:blur(16px) saturate(1.7);
+    box-shadow:inset 0 0 0 1px rgba(31,43,77,.08), inset 0 0 18px rgba(31,43,77,.04), inset 0 -6px 12px -8px rgba(31,43,77,.12), inset 0 2px 1px -1px #fff,
+      0 18px 36px -24px rgba(31,43,77,.42), 0 6px 14px -10px rgba(31,43,77,.12);}
+  .glass::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.3px; z-index:2;
+    background:linear-gradient(140deg, #fff 0%, rgba(255,255,255,.45) 24%, rgba(255,255,255,0) 50%, rgba(255,255,255,.2) 72%, rgba(255,255,255,.95) 100%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  .glass::before{content:''; position:absolute; left:8px; right:8px; top:3px; height:min(46%,90px); z-index:-1; pointer-events:none;
+    border-radius:16px 16px 50% 50% / 16px 16px 100% 100%;
+    background:linear-gradient(180deg, rgba(255,255,255,.7) 0%, rgba(255,255,255,.12) 60%, rgba(255,255,255,0) 100%);}
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){ .glass{background:rgba(255,255,255,.92);} }
+  a.glass{transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s;}
+  a.glass:hover{transform:translateY(-3px); box-shadow:inset 0 0 0 1px rgba(31,43,77,.08), inset 0 2px 1px -1px #fff, inset 0 -6px 12px -8px rgba(31,43,77,.12), 0 26px 44px -24px rgba(31,43,77,.5), 0 8px 18px -10px rgba(201,71,10,.2);}
+
+  /* ---------- PLATFORM: text + screenshot rows, two module cards ---------- */
+  .split{display:grid; grid-template-columns:5fr 7fr; gap:56px; align-items:center;}
+  .split.reverse{grid-template-columns:7fr 5fr;}
+  .split.reverse .split-text{order:2;}
+  .row-gap{margin-top:64px;}
+  .tag-line{font-size:14px; font-weight:700; color:var(--orange); margin-bottom:10px;}
+  .row-title{font-size:clamp(24px,2.3vw,32px); line-height:1.15;}
+  .checks{list-style:none; margin:22px 0 0; display:grid; gap:12px;}
+  .checks li{position:relative; padding-left:32px; font-size:16.5px; color:var(--ink-soft); line-height:1.5;}
+  .checks li strong{color:var(--navy); font-weight:700;}
+  .checks li::before{content:''; position:absolute; left:0; top:2px; width:20px; height:20px; border-radius:50%;
+    background:#22A562 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat;
+    box-shadow:0 0 0 4px rgba(34,165,98,.14);}
+  .text-link{display:inline-flex; align-items:center; gap:8px; margin-top:26px; font-weight:600; font-size:16px; color:var(--orange); border-bottom:2px solid currentColor; padding-bottom:2px; transition:gap .2s;}
+  .text-link:hover{gap:12px;}
+  .shot{padding:10px;}
+  .shot-bar{position:relative; z-index:1; display:flex; align-items:center; gap:6px; height:30px; padding:0 8px 8px;}
+  .shot-bar i{width:10px; height:10px; border-radius:50%; background:rgba(31,43,77,.18); display:block;}
+  .shot-bar i:first-child{background:#F4A47C;}
+  .shot-bar span{margin-left:10px; font-size:12.5px; font-weight:600; color:var(--ink-faint);}
+  .shot img{position:relative; z-index:1; width:100%; height:auto; border-radius:14px; box-shadow:0 0 0 1px rgba(31,43,77,.08);}
+  .caption{font-size:14px; color:var(--ink-faint); margin-top:16px;}
+  .pair{display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:44px;}
+  .module{display:flex; flex-direction:column; padding:32px 34px 30px;}
+  .module > *{position:relative; z-index:1;}
+  .module h3{font-size:24px; line-height:1.2; margin-bottom:10px;}
+  .module p.desc{font-size:16.5px; color:var(--ink-soft); line-height:1.55;}
+  .module .more{margin-top:auto; padding-top:22px; font-size:15.5px; font-weight:600; color:var(--orange);}
+  @media (max-width:900px){ .split,.split.reverse{grid-template-columns:1fr; gap:36px;} .split.reverse .split-text{order:0;} .row-gap{margin-top:48px;} .pair{grid-template-columns:1fr; margin-top:36px;} }
+  @media (max-width:640px){ .module{padding:24px 22px;} .shot{padding:6px;} }
+
+  /* ---------- COMPLIANCE: controls table on glass ---------- */
+  .table-wrap{overflow-x:auto; padding:6px;}
+  .table-wrap table{position:relative; z-index:1;}
+  table{border-collapse:collapse; width:100%; min-width:620px;}
+  th,td{text-align:left; padding:20px 24px; border-bottom:1px solid rgba(31,43,77,.09); vertical-align:top; font-size:16px;}
+  tr:last-child td{border-bottom:none;}
+  th{font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
+  td:first-child{font-weight:700; color:var(--navy); white-space:nowrap; width:28%;}
+  td:first-child::before{content:''; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--brand); margin-right:12px; vertical-align:2px; box-shadow:0 0 0 4px rgba(241,89,15,.14);}
+  td{color:var(--ink-soft); line-height:1.55;}
+  tbody tr{transition:background .2s;}
+  tbody tr:hover{background:rgba(255,255,255,.55);}
+  @media (max-width:640px){
+    table{min-width:0;} thead{display:none;} tr,td{display:block;} td{border-bottom:0; padding:0 18px;}
+    td:first-child{width:auto; white-space:normal; padding-top:18px; margin-bottom:6px;}
+    tbody tr{border-bottom:1px solid rgba(31,43,77,.09); padding-bottom:18px;} tbody tr:last-child{border-bottom:0;}
+  }
+
+  /* ---------- MODULES: live tiles, then planned tiles ---------- */
+  .tiles{display:flex; flex-wrap:wrap; justify-content:center; gap:16px;}
+  .tiles .tile{flex:0 1 calc((100% - 48px) / 4); display:flex; flex-direction:column;}
+  .tiles .tile .go{margin-top:auto; padding-top:14px;}
+  .tile{display:block; padding:22px 24px; border-radius:18px; scroll-margin-top:120px; transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s, background .3s;}
+  .tile > *{position:relative; z-index:1;}
+  .tile strong{display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:18px; font-weight:700; color:var(--navy); letter-spacing:-0.02em;}
+  .tile span{display:block; font-size:15px; color:var(--ink-soft); margin-top:6px; line-height:1.45;}
+  .tile .go{display:block; margin-top:14px; font-size:14.5px; font-weight:600; color:var(--orange);}
+  a.tile:hover{transform:translateY(-3px);}
+  .card-flash{box-shadow:0 0 0 3px var(--brand), 0 18px 36px -24px rgba(31,43,77,.42) !important;}
+  @media (max-width:1000px){ .tiles .tile{flex-basis:calc((100% - 16px) / 2);} }
+  @media (max-width:600px){ .tiles .tile{flex-basis:100%;} }
+
+  /* ---------- ARCHITECTURE: text left, three icon cards right (as the homepage problem section); the core in navy glass ---------- */
+  .arch{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr); gap:44px; align-items:center;}
+  .arch-text h2{font-size:clamp(28px,2.85vw,41px);}
+  .arch-text p:not(.eyebrow){font-size:17px; color:var(--ink-soft); line-height:1.55; margin-top:18px;}
+  .layers{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px;}
+  .layer{padding:34px 30px 36px; transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s;}
+  .layer:hover{transform:translateY(-3px);}
+  .layer > *{position:relative; z-index:1;}
+  .layer svg{color:var(--brand); margin-bottom:18px;}
+  .layer h3{font-size:23px; letter-spacing:-0.015em; margin-bottom:10px;}
+  .layer p{font-size:16px; color:var(--ink-soft); line-height:1.55;}
+  .layer.core svg{color:#FF9142;}
+  @media (max-width:1100px){ .arch{grid-template-columns:1fr; gap:28px;} .arch-text{max-width:760px;} }
+  @media (max-width:760px){ .layers{grid-template-columns:1fr; gap:16px;} .layer{padding:26px 24px 28px;} }
+  .layer.core{background:linear-gradient(135deg, rgba(31,43,77,.95) 0%, rgba(24,35,63,.88) 50%, rgba(31,43,77,.93) 100%);
+    box-shadow:0 26px 54px -26px rgba(24,35,63,.6), 0 8px 18px -10px rgba(24,35,63,.3), inset 0 1px 1px rgba(255,255,255,.35);}
+  .layer.core::before{background:radial-gradient(120% 130% at 20% -30%, rgba(255,255,255,.16), rgba(255,255,255,0) 60%);}
+  .layer.core::after{background:linear-gradient(135deg, rgba(255,255,255,.55), rgba(255,255,255,.08) 35%, rgba(255,255,255,.03) 60%, rgba(255,255,255,.30) 85%, rgba(255,255,255,.5));}
+  .layer.core h3{color:#fff;}
+  .layer.core p{color:#D3D8E6;}
+
+  /* ---------- CLOSING CARD: navy glass ---------- */
+  .cta-sec::before{background:radial-gradient(340px 170px at 14% 55%, rgba(124,140,232,.30), transparent 70%), radial-gradient(340px 170px at 82% 45%, rgba(241,89,15,.26), transparent 70%);}
+  .cta{position:relative; isolation:isolate; overflow:hidden; display:flex; justify-content:space-between; align-items:center; gap:40px; flex-wrap:wrap;
+    padding:48px 56px; border-radius:22px;
+    background:radial-gradient(60% 140% at 100% 100%, rgba(241,89,15,.30), transparent 60%), linear-gradient(120deg,#1C2748 0%,#25335E 100%);
+    box-shadow:0 26px 54px -26px rgba(24,35,63,.6), 0 8px 18px -10px rgba(24,35,63,.3), inset 0 1px 1px rgba(255,255,255,.35);}
+  .cta::after{content:''; position:absolute; inset:0; pointer-events:none; border-radius:inherit; padding:1.2px;
+    background:linear-gradient(135deg, rgba(255,255,255,.55), rgba(255,255,255,.08) 35%, rgba(255,255,255,.03) 60%, rgba(255,255,255,.30) 85%, rgba(255,255,255,.5));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor;
+    mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);}
+  .cta > div:first-child{flex:1 1 420px; max-width:560px;}
+  .cta h2{color:#fff; font-size:clamp(26px,2.6vw,36px);}
+  .cta p{color:#D3D8E6; font-size:17px; margin-top:12px; line-height:1.55;}
+  .cta-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .cta .btn-outline{background:rgba(255,255,255,.10); border-color:rgba(255,255,255,.55); color:#fff; box-shadow:inset 0 1px 0 rgba(255,255,255,.35);}
+  .cta .btn-outline:hover{background:rgba(255,255,255,.18); border-color:#fff;}
+  @media (max-width:700px){ .cta{padding:34px 26px; gap:26px;} }
+
+  /* ---------- FOOTER + WORDMARK ---------- */
+  footer .foot-grid{display:grid; grid-template-columns:1.4fr repeat(3,1fr); border-top:1px solid var(--line); padding-top:36px;}
+  .foot-grid > div{padding:4px 28px;}
+  .foot-grid > div + div{border-left:1px solid var(--line);}
+  .foot-grid > div:first-child{padding-left:0;}
+  .foot-brand .logo-mark{width:26px;}
+  .foot-brand .logo-word{font-size:17px;}
+  .foot-brand p{font-size:15px; color:var(--ink-soft); margin-top:14px; max-width:260px; line-height:1.55;}
+  .foot-col h5{font-size:16px; font-weight:700; color:var(--navy); margin-bottom:12px; letter-spacing:-0.01em;}
+  .foot-col a{display:block; font-size:15.5px; color:var(--ink-soft); line-height:1.6; padding:3px 0;}
+  .foot-col a:hover{color:var(--orange);}
+  .foot-mark{margin-top:40px; overflow:hidden; background:radial-gradient(ellipse 50% 90% at 85% 0%, rgba(241,89,15,.22), transparent 70%), linear-gradient(120deg,#1C2748 0%,#25335E 100%);}
+  .foot-mark .wrap{padding-top:clamp(28px,4vw,56px); padding-bottom:clamp(24px,3vw,44px);}
+  .foot-mark-word{display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; white-space:nowrap; font-size:min(200px,calc((100vw - 80px) / 5.95)); line-height:.9; letter-spacing:-0.04em;}
+  .foot-mark-word img{height:.8em; width:auto; margin-right:.14em; flex:none;}
+  .foot-mark-word span{color:var(--brand);}
+  .foot-mark-rule{height:1px; margin-top:clamp(20px,2.6vw,36px); background:rgba(255,255,255,.22);}
+  .foot-copy{padding-top:16px; font-size:13px; color:#C3CCE0; text-align:center;}
+  @media (max-width:760px){
+    footer .foot-grid{grid-template-columns:1fr 1fr; row-gap:24px;}
+    .foot-grid > div{padding:0 12px;}
+    .foot-grid > div:first-child{grid-column:1 / -1; padding:0;}
+    .foot-grid > div:nth-child(2), .foot-grid > div:nth-child(4){border-left:0; padding-left:0;}
+    .foot-mark-word{font-size:calc((100vw - 32px) / 5.95);}
+  }
+
+  /* ---------- MOTION (only with .motion: JS on, reduced motion off) ---------- */
+  @keyframes heroRise{from{opacity:0; transform:translateY(22px); filter:blur(4px);} to{opacity:1; transform:none; filter:blur(0);}}
+  @keyframes blobDrift{0%{transform:translate3d(0,0,0) scale(1);} 50%{transform:translate3d(3%,-4%,0) scale(1.06);} 100%{transform:translate3d(-2%,3%,0) scale(.97);}}
+  .motion .hero .eyebrow{animation:heroRise .7s cubic-bezier(.2,.8,.2,1) both;}
+  /* heading typing (JS adds .typing; letters stay in place, only hidden until typed) */
+  .typing .ch{visibility:hidden;}
+  .typing .ch.on{visibility:visible;}
+  .caret{position:relative; display:inline-block; width:0; height:1em; vertical-align:top;}
+  .caret::after{content:''; position:absolute; left:2px; top:.1em; width:3px; height:.9em; border-radius:2px; background:var(--brand); animation:caretBlink 1s steps(1) infinite;}
+  .caret.done{opacity:0; transition:opacity .6s ease;}
+  @keyframes caretBlink{0%,100%{opacity:1;} 50%{opacity:0;}}
+  .motion .hero .lead{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .24s both;}
+  .motion .hero-ctas{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .34s both;}
+  .motion .standards{animation:heroRise .8s cubic-bezier(.2,.8,.2,1) .44s both;}
+  .motion .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1);}
+  .motion .reveal.in{opacity:1; transform:none;}
+  @media (prefers-reduced-motion:reduce){ .hero::before{animation:none;} *{transition:none !important;} }
+</style>
+<script>
+  if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('motion');
+  }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="/" class="logo"><img class="logo-mark" src="/images/home/logo-mark.png" width="157" height="139" alt=""><span class="logo-word">Trial360 <span>OS</span></span></a>
+      <div class="nav-links">
+        <a href="/index.html#mission">Our mission</a>
+        <div class="nav-drop">
+          <button type="button" aria-expanded="false" aria-haspopup="true" aria-current="page">Platform
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-menu">
+            <a href="#platform">Platform overview</a>
+            <a href="#modules">Modules</a>
+            <a href="#compliance">Security &amp; compliance</a>
+            <a href="#architecture">Architecture</a>
+          </div>
+        </div>
+        <a href="/trialfinder360.html">Find a Clinical Trial</a>
+        <a href="/index.html#academy">Research Academy</a>
+        <a href="/blog">Blog</a>
+      </div>
+      <div class="nav-actions">
+        <a href="/contact.html" class="pill-btn line">Talk to sales</a>
+        <a href="/book-demo" class="pill-btn solid">Book a demo</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">Trial360 OS</p>
+      <h1><span class="h1-line">The Science is the hard part.</span> <span class="h1-line">The Platform shouldn&#39;t be.</span></h1>
+      <p class="lead">One platform for sponsors, CROs, investigator sites and participants. Built for 21&nbsp;CFR Part&nbsp;11, with every change on the audit trail and AI that only suggests. People decide.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/book-demo">Book a demo</a>
+        <a class="btn btn-outline" href="#platform">See the platform</a>
+      </div>
+      <p class="standards"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z"/></svg><span>Built for HIPAA</span><span>21 CFR Part 11</span><span>ISO 14155</span><span>ICH E6(R3)</span></p>
+    </div>
+    <div class="orbit-outer">
+      <div id="orbitContainer">
+        <canvas id="orbitCanvas" role="img" aria-label="Animated diagram: Trial360 AI core with thirteen agents orbiting around it"></canvas>
+      </div>
+    </div>
+  </div>
+  <ul class="sr-only" id="srAgentList"></ul>
+</div>
+
+<div id="tooltip" class="mono">
+  <div class="tt-name" style="font-family:'Space Grotesk',sans-serif;"></div>
+  <div class="tt-tag"></div>
+  <ul></ul>
+  <div class="tt-open">Open module →</div>
+</div>
+
+<section id="platform">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">The platform</p>
+      <h2>One platform for everyone who runs the trial.</h2>
+      <p>Sponsors, CROs, sites and participants each get a module built for their work. Each module keeps its own records, on the same foundation of access control, audit trails and compliance rules.</p>
+    </div>
+
+    <div class="split">
+      <div class="split-text reveal">
+        <p class="tag-line">For sponsors and CROs · TMF360</p>
+        <h3 class="row-title">A trial master file that stays inspection-ready.</h3>
+        <ul class="checks">
+          <li><strong>Filed by zone and artifact</strong> at trial, country and site level</li>
+          <li><strong>QC review and e-signature</strong> before any document becomes Final</li>
+          <li><strong>Missing and overdue records</strong> shown beside filed ones, by country and site</li>
+          <li><strong>Inspection Mode</strong> gives an auditor a time-limited, read-only view</li>
+        </ul>
+        <a class="text-link" href="/landing.html">Explore TMF360 →</a>
+      </div>
+      <figure class="shot glass reveal">
+        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>TMF360 · TMF Navigator</span></div>
+        <img src="/images/product/tmf-navigator.png" width="1440" height="780" alt="TMF Navigator in TMF360 showing zone 02 of a Phase III study: 82% complete, with Final and Under Revision documents listed by artifact, document ID and site." loading="lazy">
+      </figure>
+    </div>
+
+    <div class="split reverse row-gap">
+      <div class="split-text reveal">
+        <p class="tag-line">For investigator sites · Site360</p>
+        <h3 class="row-title">The site file, ready for the monitor's next visit.</h3>
+        <ul class="checks">
+          <li><strong>Investigator Site File</strong> organised by zone, with review and approval</li>
+          <li><strong>Readiness score and gap analysis</strong> that name the missing core documents</li>
+          <li><strong>Staff, delegation log and training</strong> kept with the study</li>
+          <li><strong>Monitoring visits, tasks and queries</strong> in one place</li>
+        </ul>
+        <a class="text-link" href="/site360/home">Explore Site360 →</a>
+      </div>
+      <figure class="shot glass reveal">
+        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Site360 · ISF Dashboard</span></div>
+        <img src="/images/product/site360-isf.png" width="1440" height="520" alt="Site360 ISF dashboard for a demo site: 29 documents, 23 approved, 83% ISF readiness, progress by zone and the missing core documents." loading="lazy">
+      </figure>
+    </div>
+    <p class="caption">Screens from a demo study. The sponsor, study, site and people are fictional.</p>
+
+    <div class="pair">
+      <a class="module glass reveal" href="/participant360">
+        <p class="tag-line">For participants · Participant360</p>
+        <h3>A study portal participants can actually use.</h3>
+        <p class="desc">Their study journey, daily diaries, questionnaires and upcoming visits, in plain language and in English or Spanish.</p>
+        <span class="more">Open the portal →</span>
+      </a>
+      <a class="module glass reveal" href="/trialfinder360.html">
+        <p class="tag-line">For patients · TrialFinder360</p>
+        <h3>Help patients find a trial that fits.</h3>
+        <p class="desc">Search recruiting trials from ClinicalTrials.gov, read them in plain language and see who to contact.</p>
+        <span class="more">Find a trial →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="compliance">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Compliance</p>
+      <h2>The controls an inspector expects, built in.</h2>
+      <p>These are enforced by the database itself, not by screens that could be bypassed. The evidence for each one is on our <a href="/trust">Trust page</a>.</p>
+    </div>
+    <div class="table-wrap glass reveal">
+      <table>
+        <thead><tr><th scope="col">Control</th><th scope="col">How Trial360 handles it</th></tr></thead>
+        <tbody>
+          <tr><td>Audit trail</td><td>TMF360 and the Site360 ISF record every change with who, what and when. Entries are hash-chained and append-only, so they cannot be altered or removed.</td></tr>
+          <tr><td>Electronic signatures</td><td>In TMF360, signing requires the user's password again and records the meaning of the signature, as 21 CFR Part 11 requires.</td></tr>
+          <tr><td>Record retention</td><td>Records are never hard-deleted. In TMF360, deletions need a coded reason, Final records need a second person's signed approval, and legal holds block deletion entirely.</td></tr>
+          <tr><td>Timestamps</td><td>All times come from the server. The browser can never set when something happened.</td></tr>
+          <tr><td>Access</td><td>Access is granted per organisation, study and site, and enforced by row-level security in the database.</td></tr>
+          <tr><td>File integrity</td><td>TMF360 fingerprints every file with SHA-256 on upload and re-checks it, so duplicates and changes are detected.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="modules">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Modules</p>
+      <h2>Every module, one foundation.</h2>
+      <p>Four modules are live today. The rest are planned and built on the same foundation. Ask us about timing for your study.</p>
+    </div>
+    <div class="tiles">
+      <a class="tile glass reveal" id="agent-etmf" href="/landing.html"><strong>TMF360</strong><span>Trial master file and inspection readiness</span><span class="go">Explore →</span></a>
+      <a class="tile glass reveal" id="agent-site" href="/site360/home"><strong>Site360</strong><span>Investigator site file and site workflows</span><span class="go">Explore →</span></a>
+      <a class="tile glass reveal" id="agent-participant" href="/participant360"><strong>Participant360</strong><span>Study portal for participants</span><span class="go">Explore →</span></a>
+      <a class="tile glass reveal" id="agent-trialfinder" href="/trialfinder360.html"><strong>TrialFinder360</strong><span>Plain-language search of recruiting trials</span><span class="go">Explore →</span></a>
+      <div class="tile glass reveal" id="agent-ctms"><strong>CTMS360</strong><span>Study timelines, milestones and enrolment</span></div>
+      <div class="tile glass reveal" id="agent-cdm"><strong>CDM360</strong><span>Data capture, edit checks and queries</span></div>
+      <div class="tile glass reveal" id="agent-budget"><strong>Budget360</strong><span>Budgets, site payments and forecasts</span></div>
+      <div class="tile glass reveal" id="agent-consent"><strong>Consent360</strong><span>eConsent and re-consent</span></div>
+      <div class="tile glass reveal" id="agent-vendor"><strong>Vendor360</strong><span>Vendor contracts and oversight</span></div>
+      <div class="tile glass reveal" id="agent-regulatory"><strong>Regulatory360</strong><span>Submissions and health authority correspondence</span></div>
+      <div class="tile glass reveal" id="agent-connect"><strong>Connect360</strong><span>Site and monitor questions</span></div>
+      <a class="tile glass reveal" id="agent-sign" href="/sign360.html"><strong>Sign360</strong><span>Part 11 e-signatures for trial documents</span></a>
+      <div class="tile glass reveal" id="agent-secure"><strong>Secure360</strong><span>SOPs, change control and training</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <div class="wrap">
+    <div class="arch">
+      <div class="arch-text reveal">
+        <p class="eyebrow">Architecture</p>
+        <h2>One foundation. Independent modules on top.</h2>
+        <p>Modules never read or write each other's records. What they share is the foundation underneath, so every one follows the same rules.</p>
+      </div>
+      <div class="layers">
+        <div class="layer glass reveal">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/></svg>
+          <h3>Modules</h3><p>TMF360, Site360, Participant360 and TrialFinder360, each with its own workflows, data and screens.</p>
+        </div>
+        <div class="layer glass core reveal">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <h3>Trial360 OS core</h3><p>Organisations, studies and roles, access control, tamper-evident audit trails and AI with human approval.</p>
+        </div>
+        <div class="layer glass reveal">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v5M15 2v5"/><path d="M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/></svg>
+          <h3>Integrations</h3><p>A REST ingestion API today. EDC, CTMS and CDISC connectors are on the roadmap.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-sec">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>See it with a study like yours.</h2>
+        <p>A walkthrough of the platform with your questions answered, including how validation would work for your organisation.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/book-demo">Book a demo</a>
+        <a class="btn btn-outline" href="/trust">Read the trust documentation</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="/" class="logo"><img class="logo-mark" src="/images/home/logo-mark.png" width="157" height="139" alt=""><span class="logo-word">Trial360 <span>OS</span></span></a>
+        <p>Clinical trial software for sponsors, CROs and sites.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Platform</h5>
+        <a href="#platform">Overview</a>
+        <a href="#modules">Modules</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#architecture">Architecture</a>
+      </div>
+      <div class="foot-col">
+        <h5>Modules</h5>
+        <a href="/landing.html">TMF360</a>
+        <a href="/site360/home">Site360</a>
+        <a href="/participant360">Participant360</a>
+        <a href="/trialfinder360.html">Find a Clinical Trial</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="/contact.html">Talk to sales</a>
+        <a href="/trust">Trust Center</a>
+        <a href="/blog">Blog</a>
+        <a href="/platform">Sign in</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-mark">
+    <div class="wrap">
+      <div class="foot-mark-word" aria-hidden="true"><img src="/images/home/logo-mark-light.png" width="157" height="139" alt="" loading="lazy">Trial360&nbsp;<span>OS</span></div>
+      <div class="foot-mark-rule"></div>
+      <p class="foot-copy">&copy; 2026 Trial360 OS. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ================= platform dropdown + scroll reveal ================= */
+(function(){
+  var drop = document.querySelector('.nav-drop'), b = drop && drop.querySelector('button');
+  if (drop) {
+    function close(){ drop.classList.remove('open'); b.setAttribute('aria-expanded','false'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); var open = drop.classList.toggle('open'); b.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+    drop.querySelector('.nav-menu').addEventListener('click', close);
+    document.addEventListener('click', close);
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && drop.classList.contains('open')) { close(); b.focus(); } });
+  }
+  if (document.documentElement.classList.contains('motion')) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }
+})();
+
+/* ================= hero heading types itself, slowly ================= */
+/* Every letter is laid out from the start (only hidden), so nothing moves while it types.
+   Screen readers get the plain text; reduced motion / no JS shows the heading as normal. */
+(function(){
+  if (!document.documentElement.classList.contains('motion')) return;
+  var h1 = document.querySelector('.hero h1');
+  if (!h1) return;
+  var chars = [];
+  h1.querySelectorAll('.h1-line').forEach(function(line){
+    var text = line.textContent;
+    line.textContent = '';
+    var sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = text; line.appendChild(sr);
+    var vis = document.createElement('span'); vis.setAttribute('aria-hidden', 'true'); line.appendChild(vis);
+    for (var i = 0; i < text.length; i++) {
+      var c = document.createElement('span'); c.className = 'ch'; c.textContent = text[i];
+      vis.appendChild(c); chars.push({ el:c, lineEnd: i === text.length - 1 });
+    }
+  });
+  var caret = document.createElement('span'); caret.className = 'caret'; caret.setAttribute('aria-hidden', 'true');
+  h1.classList.add('typing');
+  var first = h1.querySelector('.h1-line [aria-hidden]');
+  first.insertBefore(caret, first.firstChild);
+  var n = 0;
+  function step(){
+    if (n >= chars.length) { setTimeout(function(){ caret.classList.add('done'); }, 2600); return; }
+    var c = chars[n++];
+    c.el.classList.add('on');
+    c.el.parentNode.insertBefore(caret, c.el.nextSibling);
+    var delay = c.lineEnd ? 520 : (c.el.textContent === ' ' ? 120 : 75 + Math.random() * 45);
+    setTimeout(step, delay);
+  }
+  setTimeout(step, 500);
+})();
+
+/* ================= orbital mechanics engine (canvas) ================= */
+(function(){
+  const container = document.getElementById('orbitContainer');
+  const canvas = document.getElementById('orbitCanvas');
+  const ctx = canvas.getContext('2d');
+  const tooltip = document.getElementById('tooltip');
+  const ttName = tooltip.querySelector('.tt-name');
+  const ttTag = tooltip.querySelector('.tt-tag');
+  const ttList = tooltip.querySelector('ul');
+  const srList = document.getElementById('srAgentList');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const RING_CONF = [
+    { radiusRatio:0.68, period:70, dir:1 },
+  ];
+  const TILT = 1;
+
+  function icoCTMS(c){ c.beginPath(); if(c.roundRect) c.roundRect(3,4,18,17,2); else c.rect(3,4,18,17); c.stroke();
+    c.beginPath(); c.moveTo(3,9); c.lineTo(21,9); c.stroke();
+    c.beginPath(); c.moveTo(8,2); c.lineTo(8,6); c.moveTo(16,2); c.lineTo(16,6); c.stroke(); }
+  function icoCDM(c){ c.beginPath(); c.ellipse(12,6,7,3,0,0,Math.PI*2); c.stroke();
+    c.beginPath(); c.moveTo(5,6); c.lineTo(5,18); c.stroke();
+    c.beginPath(); c.moveTo(19,6); c.lineTo(19,18); c.stroke();
+    c.beginPath(); c.ellipse(12,12,7,3,0,0,Math.PI); c.stroke();
+    c.beginPath(); c.ellipse(12,18,7,3,0,0,Math.PI); c.stroke(); }
+  function icoETMF(c){ c.stroke(new Path2D("M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z")); }
+  function icoBudget(c){ c.beginPath(); c.arc(12,12,9,0,Math.PI*2); c.stroke();
+    c.stroke(new Path2D("M12 7v10M9.3 9.8c0-1.3 1.2-2.1 2.7-2.1s2.7.9 2.7 2c0 2.6-5.4 1.2-5.4 3.8 0 1.1 1.2 2 2.7 2s2.7-.8 2.7-2.1")); }
+  function icoConsent(c){ c.stroke(new Path2D("M4 4h11l5 5v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z")); c.stroke(new Path2D("M8 13l2.5 2.5L16 10")); }
+  function icoVendor(c){ c.beginPath(); c.arc(8,12,4,0,Math.PI*2); c.stroke(); c.beginPath(); c.arc(16,12,4,0,Math.PI*2); c.stroke(); c.beginPath(); c.moveTo(11,12); c.lineTo(13,12); c.stroke(); }
+  function icoRegulatory(c){ c.stroke(new Path2D("M12 2l9 5H3z")); c.stroke(new Path2D("M4 9v10M9 9v10M15 9v10M20 9v10")); c.stroke(new Path2D("M2 21h20")); }
+  function icoSite(c){ c.beginPath(); if(c.roundRect) c.roundRect(4,8,16,13,1); else c.rect(4,8,16,13); c.stroke(); c.stroke(new Path2D("M12 3v5M9.5 5.5h5")); c.stroke(new Path2D("M12 12v5M9.5 14.5h5")); }
+  function icoConnect(c){ c.beginPath(); c.arc(9,8,3,0,Math.PI*2); c.stroke(); c.stroke(new Path2D("M4 20c0-3 2.5-5 5-5s5 2 5 5")); c.beginPath(); c.arc(17,9,2.3,0,Math.PI*2); c.stroke(); c.stroke(new Path2D("M14.7 20c.3-2 1.7-3.5 3.3-3.8")); }
+  function icoSign(c){ c.stroke(new Path2D("M14.5 4.5l3 3-8 8-3.5 1 1-3.5z")); c.stroke(new Path2D("M3 18c1.5-2.3 2.5 2 4-.3s2.5 2 4-.3 2.5 2 4-.3")); }
+  function icoParticipant(c){ c.beginPath(); c.arc(12,7,3.5,0,Math.PI*2); c.stroke(); c.stroke(new Path2D("M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5")); }
+  function icoFinder(c){ c.beginPath(); c.arc(10.5,10.5,6.5,0,Math.PI*2); c.stroke(); c.stroke(new Path2D("M15.5 15.5L21 21")); }
+  function icoSecure(c){ c.stroke(new Path2D("M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z")); c.stroke(new Path2D("M8.5 12l2.5 2.5 4.5-4.5")); }
+
+  const AGENTS = [
+    { id:'ctms', name:'CTMS360', tag:'CLINICAL TRIAL MANAGEMENT', points:['Study planning & timelines','Milestones & site oversight','Monitoring visit scheduling'], color:'#ff6a1a', ring:0, offset:0.000, draw:icoCTMS },
+    { id:'cdm', name:'CDM360', tag:'CLINICAL DATA MANAGEMENT', points:['Electronic data capture','Edit checks & queries','SDTM-ready mapping'], color:'#2f6fed', ring:0, offset:0.483, draw:icoCDM },
+    { id:'etmf', name:'TMF360', tag:'TRIAL MASTER FILE', points:['Document completeness','Zone and artifact indexing','Inspection-ready archive'], color:'#2f6fed', ring:0, offset:0.967, draw:icoETMF },
+    { id:'budget', name:'Budget360', tag:'BUDGET MANAGEMENT', points:['Budget build & versioning','Milestone-based payments','Burn-rate forecasting'], color:'#2f6fed', ring:0, offset:1.450, draw:icoBudget },
+    { id:'consent', name:'Consent360', tag:'ECONSENT MANAGEMENT', points:['Consent form versioning','E-signature capture','Re-consent tracking'], color:'#2f6fed', ring:0, offset:1.933, draw:icoConsent },
+    { id:'participant', name:'Participant360', tag:'PARTICIPANT PORTAL', points:['Study journey & upcoming visits','Daily diaries & questionnaires','Plain language, English or Spanish'], color:'#2f6fed', ring:0, offset:2.417, draw:icoParticipant },
+    { id:'trialfinder', name:'TrialFinder360', tag:'TRIAL SEARCH FOR PATIENTS', points:['Recruiting trials from ClinicalTrials.gov','Plain-language trial summaries','Who to contact'], color:'#2f6fed', ring:0, offset:2.900, draw:icoFinder },
+    { id:'vendor', name:'Vendor360', tag:'VENDOR MANAGEMENT', points:['Vendor selection & contracts','Performance oversight','Invoice reconciliation'], color:'#ff6a1a', ring:0, offset:3.383, draw:icoVendor },
+    { id:'regulatory', name:'Regulatory360', tag:'REGULATORY SUBMISSIONS', points:['IND/CTA submission tracking','Health authority correspondence','Amendment management'], color:'#2f6fed', ring:0, offset:3.867, draw:icoRegulatory },
+    { id:'site', name:'Site360', tag:'SITE MANAGEMENT PORTAL', points:['Site-level task management','Document exchange','Payment visibility'], color:'#2f6fed', ring:0, offset:4.350, draw:icoSite },
+    { id:'connect', name:'Connect360', tag:'SITE & MONITOR COMMS', points:['Query routing','Medical question triage','SLA tracking on responses'], color:'#2f6fed', ring:0, offset:4.833, draw:icoConnect },
+    { id:'sign', name:'Sign360', tag:'ELECTRONIC SIGNATURES', points:['21 CFR Part 11 e-signatures','Document approval workflows','Audit-ready signature trails'], color:'#2f6fed', ring:0, offset:5.317, draw:icoSign },
+    { id:'secure', name:'Secure360', tag:'QUALITY & SOP MANAGEMENT', points:['SOP management','Change control','Training records'], color:'#2f6fed', ring:0, offset:5.800, draw:icoSecure },
+  ];
+  AGENTS.forEach(a=> a.angle = a.offset);
+
+  srList.innerHTML = AGENTS.map(a=>'<li>'+a.name+': '+a.tag+'</li>').join('');
+
+  let W=0,H=0,cx=0,cy=0,dpr=Math.min(window.devicePixelRatio||1,2);
+  let hubR=0, ringRadii=[0,0,0], nodeScale=1;
+  let hoveredId=null, focusedId=null, focusT=0;
+  let parX=0, parY=0, targetParX=0, targetParY=0;
+
+  let flowPts = [];
+  AGENTS.forEach(a=>{
+    for(let i=0;i<5;i++){
+      flowPts.push({ agentId:a.id, prog:Math.random(), spd:0.09+Math.random()*0.09, sz:Math.random()*1.4+0.5, op:Math.random()*0.5+0.25 });
+    }
+  });
+
+  let dustPts = [];
+  function initDust(){
+    dustPts = [];
+    for(let i=0;i<26;i++){
+      dustPts.push({ x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-0.5)*6, vy:(Math.random()-0.5)*6, r:Math.random()*1.2+0.3, a:Math.random()*0.25+0.05 });
+    }
+  }
+
+  let sparks = [];
+  function spawnSparks(){
+    for(let i=0;i<9;i++){
+      const a = Math.random()*Math.PI*2, sp = 40+Math.random()*46;
+      sparks.push({ x:0, y:0, vx:Math.cos(a)*sp, vy:Math.sin(a)*sp, life:1, dec:0.55+Math.random()*0.5, sz:Math.random()*2+0.6 });
+    }
+  }
+  setInterval(()=>{ if(!reduceMotion) spawnSparks(); }, 2800);
+
+  function resize(){
+    const rect = container.getBoundingClientRect();
+    W = rect.width; H = rect.height;
+    canvas.width = W*dpr; canvas.height = H*dpr;
+    canvas.style.width = W+'px'; canvas.style.height = H+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    cx = W/2; cy = H/2 + H*0.02;
+    hubR = Math.min(W,H)*0.155;
+    ringRadii = RING_CONF.map(r=> (W/2) * r.radiusRatio);
+    nodeScale = Math.min(1, W/470);
+    initDust();
+  }
+  new ResizeObserver(resize).observe(container);
+  resize();
+
+  container.addEventListener('mousemove', e=>{
+    const r = container.getBoundingClientRect();
+    targetParX = ((e.clientX - r.left)/r.width - 0.5) * 2;
+    targetParY = ((e.clientY - r.top)/r.height - 0.5) * 2;
+  });
+  container.addEventListener('mouseleave', ()=>{ targetParX=0; targetParY=0; });
+
+  let lastTime = performance.now();
+  let scenePos = {};
+
+  function draw(now){
+    const dt = Math.min((now-lastTime)/1000, 0.05);
+    lastTime = now;
+
+    parX += (targetParX-parX)*0.06;
+    parY += (targetParY-parY)*0.06;
+
+    ctx.clearRect(0,0,W,H);
+
+    const coreOriginX = cx - parX*5;
+    const coreOriginY = cy - parY*3.5;
+    const originX = cx - parX*15;
+    const originY = cy - parY*9;
+    const tilt = TILT + parY*0.03;
+
+    dustPts.forEach(p=>{
+      p.x += p.vx*dt; p.y += p.vy*dt;
+      if(p.x<0||p.x>W) p.vx*=-1;
+      if(p.y<0||p.y>H) p.vy*=-1;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = 'rgba(255,255,255,'+(p.a*2.2)+')';
+      ctx.fill();
+    });
+
+    AGENTS.forEach(a=>{
+      const conf = RING_CONF[a.ring];
+      if(!reduceMotion && a.id!==hoveredId){
+        a.angle += conf.dir * (Math.PI*2/conf.period) * dt;
+      }
+    });
+
+    AGENTS.forEach(a=>{
+      const R = ringRadii[a.ring];
+      const x = originX + R*Math.cos(a.angle);
+      const y = originY + R*Math.sin(a.angle)*tilt;
+      const depth = Math.sin(a.angle);
+      const scale = nodeScale;
+      const opacity = 1;
+      scenePos[a.id] = {x,y,depth,scale,opacity,r:26*scale};
+    });
+
+    ctx.save();
+    ctx.strokeStyle = 'rgba(140,165,215,0.4)';
+    ctx.setLineDash([2,6]);
+    ringRadii.forEach(R=>{
+      ctx.beginPath();
+      ctx.ellipse(originX, originY, R, R*tilt, 0, 0, Math.PI*2);
+      ctx.stroke();
+    });
+    ctx.restore();
+
+    AGENTS.forEach(a=>{
+      const p = scenePos[a.id];
+      ctx.save();
+      ctx.strokeStyle = a.color;
+      ctx.globalAlpha = 0.12 * p.opacity;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(coreOriginX, coreOriginY);
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+      ctx.restore();
+    });
+
+    flowPts.forEach(fp=>{
+      fp.prog += fp.spd*dt;
+      if(fp.prog>1) fp.prog -= 1;
+      const p = scenePos[fp.agentId];
+      const agent = AGENTS.find(a=>a.id===fp.agentId);
+      const fx = coreOriginX + (p.x-coreOriginX)*fp.prog;
+      const fy = coreOriginY + (p.y-coreOriginY)*fp.prog;
+      const fade = Math.sin(Math.min(fp.prog,1)*Math.PI);
+      ctx.beginPath();
+      ctx.arc(fx,fy,fp.sz,0,Math.PI*2);
+      ctx.fillStyle = agent.color;
+      ctx.globalAlpha = fp.op * fade * p.opacity;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    });
+
+    const sorted = AGENTS.slice().sort((a,b)=> scenePos[a.id].depth - scenePos[b.id].depth);
+    const back = sorted.filter(a=> scenePos[a.id].depth < 0);
+    const front = sorted.filter(a=> scenePos[a.id].depth >= 0);
+
+    function drawAgent(a){
+      const p = scenePos[a.id];
+      let alpha = p.opacity;
+      let scale = p.scale;
+      if(focusedId){
+        if(a.id===focusedId){ scale *= 1 + focusT*0.35; }
+        else { alpha *= (1-focusT*0.85); }
+      }
+      if(a.id===hoveredId){ scale *= 1.14; }
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(p.x, p.y);
+      ctx.scale(scale, scale);
+
+      ctx.beginPath();
+      if(ctx.roundRect) ctx.roundRect(-24,-24,48,48,14); else ctx.rect(-24,-24,48,48);
+      ctx.shadowColor = 'rgba(30,60,120,0.16)';
+      ctx.shadowBlur = a.id===hoveredId ? 22 : 14;
+      ctx.shadowOffsetY = 4;
+      ctx.fillStyle = '#ffffff';
+      ctx.fill();
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetY = 0;
+      if(a.id===hoveredId){
+        ctx.lineWidth = 1.4;
+        ctx.strokeStyle = a.color;
+        ctx.stroke();
+      }
+
+      ctx.save();
+      const s = 22/24;
+      ctx.translate(-12*s,-12*s);
+      ctx.scale(s,s);
+      ctx.strokeStyle = a.color;
+      ctx.lineWidth = 1.7/(scale*s);
+      ctx.lineJoin='round'; ctx.lineCap='round';
+      a.draw(ctx);
+      ctx.restore();
+      ctx.restore();
+
+      ctx.save();
+      ctx.globalAlpha = alpha*0.9;
+      ctx.font = '600 '+(nodeScale<1 ? 10 : 11)+'px "Inter", sans-serif';
+      ctx.fillStyle = '#101828';
+      ctx.textAlign = 'center';
+      ctx.fillText(a.name, p.x, p.y + 24*scale + 16);
+      ctx.restore();
+    }
+
+    back.forEach(drawAgent);
+
+    ctx.save();
+    ctx.globalAlpha = focusedId ? 0.3+0.05*Math.sin(now/300) : 1;
+    const breathe = 1 + Math.sin(now/1000)*0.045;
+    ctx.translate(coreOriginX, coreOriginY);
+
+    [[hubR*2.1,'rgba(255,255,255,0.5)'],[hubR*1.5,'rgba(255,150,80,0.20)'],[hubR*1.1,'rgba(255,120,50,0.28)']].forEach(([r,c])=>{
+      const g = ctx.createRadialGradient(0,0,0, 0,0,r*breathe);
+      g.addColorStop(0,c); g.addColorStop(1,'transparent');
+      ctx.beginPath(); ctx.arc(0,0,r*breathe,0,Math.PI*2);
+      ctx.fillStyle = g; ctx.fill();
+    });
+
+    const pp = (now/2200)%1;
+    ctx.beginPath();
+    ctx.arc(0,0,hubR*(1+pp*1.4),0,Math.PI*2);
+    ctx.strokeStyle = 'rgba(255,150,80,'+((1-pp)*0.3)+')';
+    ctx.lineWidth = 1.3;
+    ctx.stroke();
+
+    ctx.save();
+    ctx.scale(breathe,breathe);
+
+    const grad = ctx.createRadialGradient(-hubR*0.35,-hubR*0.4,4, -hubR*0.1,-hubR*0.1,hubR*1.15);
+    grad.addColorStop(0,'#fff6ea');
+    grad.addColorStop(0.22,'#ffb648');
+    grad.addColorStop(0.5,'#ff6a1a');
+    grad.addColorStop(0.78,'#7a2a10');
+    grad.addColorStop(1,'#10192c');
+    ctx.beginPath(); ctx.arc(0,0,hubR,0,Math.PI*2);
+    ctx.fillStyle = grad; ctx.fill();
+
+    const shadowGrad = ctx.createRadialGradient(hubR*0.5,hubR*0.5,0, hubR*0.35,hubR*0.35,hubR*1.1);
+    shadowGrad.addColorStop(0,'rgba(8,14,26,0.65)');
+    shadowGrad.addColorStop(1,'rgba(8,14,26,0)');
+    ctx.beginPath(); ctx.arc(0,0,hubR,0,Math.PI*2);
+    ctx.fillStyle = shadowGrad; ctx.fill();
+
+    const sa = (now/2600)%(Math.PI*2);
+    const sweepGrad = ctx.createLinearGradient(Math.cos(sa)*hubR, Math.sin(sa)*hubR, -Math.cos(sa)*hubR, -Math.sin(sa)*hubR);
+    sweepGrad.addColorStop(0,'rgba(255,255,255,0.9)');
+    sweepGrad.addColorStop(0.5,'rgba(255,106,26,0.04)');
+    sweepGrad.addColorStop(1,'rgba(255,255,255,0.9)');
+    ctx.beginPath(); ctx.arc(0,0,hubR,0,Math.PI*2);
+    ctx.strokeStyle = sweepGrad;
+    ctx.lineWidth = 1.6;
+    ctx.stroke();
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '700 '+Math.round(hubR*0.2)+'px "Space Grotesk", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Trial360', 0, -hubR*0.14);
+    ctx.fillStyle = '#ff9142';
+    ctx.font = '700 '+Math.round(hubR*0.22)+'px "Space Grotesk", sans-serif';
+    ctx.fillText('OS', 0, hubR*0.13);
+    ctx.fillStyle = 'rgba(255,255,255,0.85)';
+    ctx.font = '8.5px "IBM Plex Mono", monospace';
+    ctx.fillText('UNIFIED', 0, hubR*0.32);
+    ctx.fillText('AI-POWERED SYSTEM', 0, hubR*0.45);
+    ctx.fillText('FOR CLINICAL RESEARCH', 0, hubR*0.58);
+    ctx.restore();
+
+    sparks.forEach(s=>{
+      s.x += s.vx*dt; s.y += s.vy*dt; s.vy += 14*dt;
+      s.life -= s.dec*dt;
+      ctx.beginPath();
+      ctx.arc(s.x,s.y,Math.max(0,s.sz*s.life),0,Math.PI*2);
+      ctx.fillStyle = 'rgba(255,214,163,'+Math.max(0,s.life*0.9)+')';
+      ctx.fill();
+    });
+    sparks = sparks.filter(s=>s.life>0);
+
+    ctx.restore();
+
+    front.forEach(drawAgent);
+
+    if(focusedId){ focusT = Math.min(focusT + dt/0.35, 1); }
+    else { focusT = 0; }
+
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+
+  function findAgentAt(mx,my){
+    let found=null, best=1e9;
+    for(const a of AGENTS){
+      const p = scenePos[a.id];
+      if(!p) continue;
+      const d = Math.hypot(mx-p.x, my-p.y);
+      if(d < p.r+10 && d < best){ best=d; found=a; }
+    }
+    return found;
+  }
+
+  canvas.addEventListener('mousemove', e=>{
+    const r = canvas.getBoundingClientRect();
+    const mx = e.clientX - r.left, my = e.clientY - r.top;
+    const hit = findAgentAt(mx,my);
+    hoveredId = hit ? hit.id : null;
+    canvas.style.cursor = hit ? 'pointer' : 'default';
+    if(hit){
+      ttName.textContent = hit.name;
+      ttTag.textContent = hit.tag;
+      ttTag.style.color = hit.color;
+      ttList.innerHTML = hit.points.map(p=>'<li>'+p+'</li>').join('');
+      let left = e.clientX + 18;
+      if(left+250 > window.innerWidth) left = e.clientX - 268;
+      tooltip.style.left = Math.max(12,left)+'px';
+      tooltip.style.top = Math.max(12, e.clientY-40)+'px';
+      tooltip.classList.add('show');
+    } else {
+      tooltip.classList.remove('show');
+    }
+  });
+  canvas.addEventListener('mouseleave', ()=>{ hoveredId=null; tooltip.classList.remove('show'); });
+
+  canvas.addEventListener('click', e=>{
+    const r = canvas.getBoundingClientRect();
+    const mx = e.clientX - r.left, my = e.clientY - r.top;
+    const hit = findAgentAt(mx,my);
+    if(!hit) return;
+    if(hit.id==='etmf'){ window.location.href='/landing.html'; return; }
+    if(hit.id==='sign'){ window.location.href='/sign360.html'; return; }
+    if(hit.id==='site'){ window.location.href='/site360/home'; return; }
+    if(hit.id==='participant'){ window.location.href='/participant360'; return; }
+    if(hit.id==='trialfinder'){ window.location.href='/trialfinder360.html'; return; }
+    focusedId = hit.id;
+    tooltip.classList.remove('show');
+    setTimeout(()=>{
+      focusedId = null;
+      const target = document.getElementById('agent-'+hit.id);
+      if(target){
+        target.scrollIntoView({behavior:'smooth', block:'center'});
+        target.classList.add('card-flash');
+        setTimeout(()=>target.classList.remove('card-flash'), 1400);
+      }
+    }, 480);
+  });
+})();
+</script>
+
+</body>
+</html>

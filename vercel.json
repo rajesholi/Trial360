@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/tmf-report",
+      "schedule": "0 8 * * 1"
+    },
+    {
+      "path": "/api/cron/expiry-check",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/health",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/p360-alerts",
+      "schedule": "30 6 * * *"
+    }
+  ]
+}

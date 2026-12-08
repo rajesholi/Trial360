@@ -1,0 +1,53 @@
+{
+  "_about": "Part 46 (P46-9): answer cases run against lib/p360/questionnaire.ts checkAnswers (unit) and p360_check_answers (integration, DEV). expect = null (saved) or the error key.",
+  "questionnaires": {
+    "sample": "lib/p360/samples/daily-symptom-diary.json",
+    "logic": {
+      "resourceType": "Questionnaire",
+      "status": "draft",
+      "title": "Logic cases",
+      "item": [
+        { "linkId": "temp", "type": "decimal", "required": false, "text": "Temperature (°C)",
+          "extension": [{ "url": "http://hl7.org/fhir/StructureDefinition/minValue", "valueDecimal": 34 }, { "url": "http://hl7.org/fhir/StructureDefinition/maxValue", "valueDecimal": 43 }] },
+        { "linkId": "fever_note", "type": "string", "required": true, "text": "What did you take for the fever?",
+          "enableWhen": [{ "question": "temp", "operator": ">=", "answerDecimal": 38 }] },
+        { "linkId": "mood", "type": "choice", "required": true, "text": "Mood",
+          "answerOption": [{ "valueCoding": { "code": "good", "display": "Good" } }, { "valueCoding": { "code": "low", "display": "Low" } }] },
+        { "linkId": "why", "type": "text", "required": true, "text": "Why?",
+          "enableWhen": [{ "question": "mood", "operator": "=", "answerCoding": { "code": "low" } }, { "question": "temp", "operator": ">", "answerDecimal": 39 }],
+          "enableBehavior": "any" },
+        { "linkId": "no_temp", "type": "boolean", "required": true, "text": "Is your thermometer broken?",
+          "enableWhen": [{ "question": "temp", "operator": "exists", "answerBoolean": false }] },
+        { "linkId": "not_good", "type": "integer", "required": false, "text": "How many hours felt bad?",
+          "enableWhen": [{ "question": "mood", "operator": "!=", "answerCoding": { "code": "good" } }] },
+        { "linkId": "info", "type": "display", "text": "Thank you." }
+      ]
+    }
+  },
+  "cases": [
+    { "q": "sample", "name": "no symptoms", "payload": { "any_symptoms": false, "sleep_hours": 7.5 }, "expect": null },
+    { "q": "sample", "name": "symptoms answered", "payload": { "any_symptoms": true, "worst_pain": 4, "nausea": "mild", "sleep_hours": 6, "notes": "tired" }, "expect": null },
+    { "q": "sample", "name": "required question in a shown group missing", "payload": { "any_symptoms": true, "nausea": "mild", "sleep_hours": 6 }, "expect": "missing_answer" },
+    { "q": "sample", "name": "answer to a hidden question", "payload": { "any_symptoms": false, "worst_pain": 3, "sleep_hours": 6 }, "expect": "answer_not_expected" },
+    { "q": "sample", "name": "choice code not in the list", "payload": { "any_symptoms": true, "worst_pain": 4, "nausea": "awful", "sleep_hours": 6 }, "expect": "bad_answer" },
+    { "q": "sample", "name": "above the range", "payload": { "any_symptoms": true, "worst_pain": 11, "nausea": "mild", "sleep_hours": 6 }, "expect": "out_of_range" },
+    { "q": "sample", "name": "decimal on a whole-number question", "payload": { "any_symptoms": true, "worst_pain": 4.5, "nausea": "mild", "sleep_hours": 6 }, "expect": "bad_answer" },
+    { "q": "sample", "name": "unknown question id", "payload": { "any_symptoms": false, "sleep_hours": 6, "zzz": 1 }, "expect": "bad_payload" },
+    { "q": "sample", "name": "text for a yes/no question", "payload": { "any_symptoms": "yes", "sleep_hours": 6 }, "expect": "bad_answer" },
+    { "q": "sample", "name": "required first question missing", "payload": { "sleep_hours": 6 }, "expect": "missing_answer" },
+    { "q": "sample", "name": "empty text counts as unanswered", "payload": { "any_symptoms": false, "sleep_hours": 6, "notes": "" }, "expect": null },
+    { "q": "sample", "name": "null counts as unanswered", "payload": { "any_symptoms": false, "sleep_hours": null }, "expect": "missing_answer" },
+    { "q": "logic", "name": "fever triggers the note (>=)", "payload": { "temp": 38, "mood": "good" }, "expect": "missing_answer" },
+    { "q": "logic", "name": "no fever, no note", "payload": { "temp": 37.9, "mood": "good" }, "expect": null },
+    { "q": "logic", "name": "note given without fever", "payload": { "temp": 37, "mood": "good", "fever_note": "x" }, "expect": "answer_not_expected" },
+    { "q": "logic", "name": "any: low mood shows why", "payload": { "temp": 37, "mood": "low", "not_good": 2 }, "expect": "missing_answer" },
+    { "q": "logic", "name": "any: high fever shows why", "payload": { "temp": 39.5, "fever_note": "paracetamol", "mood": "good", "why": "fever" }, "expect": null },
+    { "q": "logic", "name": "any: neither, why not expected", "payload": { "temp": 37, "mood": "good", "why": "x" }, "expect": "answer_not_expected" },
+    { "q": "logic", "name": "exists false: no temperature asks about thermometer", "payload": { "mood": "good" }, "expect": "missing_answer" },
+    { "q": "logic", "name": "exists false answered", "payload": { "mood": "good", "no_temp": true }, "expect": null },
+    { "q": "logic", "name": "!= shows hours when mood is low", "payload": { "temp": 37, "mood": "low", "why": "tired", "not_good": 3 }, "expect": null },
+    { "q": "logic", "name": "!= hides hours when mood is good", "payload": { "temp": 37, "mood": "good", "not_good": 3 }, "expect": "answer_not_expected" },
+    { "q": "logic", "name": "below decimal range", "payload": { "temp": 30, "mood": "good" }, "expect": "out_of_range" },
+    { "q": "logic", "name": "display item cannot be answered", "payload": { "temp": 37, "mood": "good", "info": "x" }, "expect": "bad_payload" }
+  ]
+}

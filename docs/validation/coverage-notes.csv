@@ -1,0 +1,242 @@
+id,coverage,note,evidence
+AI-01,Built,"Top-3 record types of the study's taxonomy with confidence (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-02,Built,"Metadata extraction with the page and text each value came from (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-03,Built,"Pre-QC flags for the listed checks (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-04,Built,"Content-based near-duplicates among the study's Final documents of the same type (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-05,Built,"Document summary in the team's viewer when switched on (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-06,Built,"Every AI output is an ai_recommendations row with model/version, prompt version, confidence, evidence and the person's decision (Part 12a)",tests/integration/ai-recommendations.test.ts
+AI-07,Built,"Each capability has its own switch per organisation; everything works with all AI off (Part 12a)",tests/integration/ai-recommendations.test.ts
+AZB-01,Built,"Search runs as the user under RLS (titles, full-text, Navigator); site, zone and blinding rules apply in the query",tests/integration/navigator.test.ts tests/integration/full-text-search.test.ts tests/integration/site-access.test.ts tests/integration/zone-permissions.test.ts
+AZB-02,Built,"Tiles, completeness, Expected Artifacts and health are computed as the user (security-invoker views, RLS)",tests/integration/navigator.test.ts tests/integration/site-access.test.ts tests/integration/placeholders.test.ts
+AZB-03,Built,"Notices are written by the server to readers only: overdue notices go to people who can work the task and see its document; export emails to the requester; users read only their own notices and cannot write any (Parts 27, 29)",tests/integration/part27.test.ts tests/integration/part29.test.ts
+AZB-04,Built,"Reports and exports run as the requester; download links are short-lived and only for jobs (and their parts) the user can see",tests/integration/reports-exports.test.ts tests/integration/export-parts.test.ts
+AZB-05,Built,"Links are read only when both documents are visible (policy) and the Navigator view runs as the user, so link lists and the Links count leave out hidden records; tested with a site-limited user (Parts 13, 27, 29)",tests/integration/navigator.test.ts tests/integration/part29.test.ts
+AZB-06,Built,"Files, renditions and previews are served through 60-second links after an access check",tests/integration/navigator.test.ts tests/integration/part23.test.ts tests/integration/part24.test.ts
+AZB-07,Built,"Not found and not permitted give the same 404 (loadStudy, notFound)",tests/integration/route-security.test.ts tests/integration/authorization-boundaries.test.ts
+AZB-08,Built,"AI reads the file as the user (RLS and storage policies); recommendations readable only with the item or document (no hidden-record test yet)",tests/integration/ai-recommendations.test.ts
+AZB-09,Built,"A duplicate the uploader cannot read is never named: a same-file match only says the file cannot be accepted; a same-name match is not reported (Part 26)",tests/integration/part26.test.ts
+AZB-10,Built,"Audit trail: view_audit_trail roles read the organisation's trail; others only their own entries",tests/integration/reports-exports.test.ts
+AZB-11,Built,"Reassigning checks the new assignee's permission and that they can see the document (study, site, zone, blinding); tasks are visible only with their document (Part 26)",tests/integration/part26.test.ts
+AZB-12,Built,"Access is evaluated live in every query; revoked, expired or narrowed access stops at once",tests/integration/cro-access.test.ts tests/integration/site-access.test.ts
+CCP-01,Built,"Certified copy recorded with source description, location, method and source hash for electronic duplicates (Part 13b)",tests/integration/certified-copies.test.ts
+CCP-02,Built,"Owner, approver or designated certifier may certify; a study can require designated certifiers only (audited) (Parts 13b, 27)",tests/integration/certified-copies.test.ts tests/integration/part27.test.ts tests/e2e/part27.mjs
+CCP-03,Built,"Method and every verification check recorded (Part 13b)",tests/integration/certified-copies.test.ts
+CCP-04,Built,"Electronic signature ""Certified as a true copy of the original"" bound to the file hash (Part 13b)",tests/integration/certified-copies.test.ts
+CCP-05,Built,"Certified status in the viewer banner and metadata, in the ZIP metadata spreadsheet and in archive signatures (Parts 13b, 27)",tests/integration/certified-copies.test.ts tests/integration/part27.test.ts
+CCP-06,Built,"A new file version clears the certified mark (audited); the same version cannot be certified twice (Parts 13b, 26)",tests/integration/certified-copies.test.ts tests/integration/part26.test.ts
+CCP-07,Built,"Certify a scanned batch of selected documents with one password entry: each document gets its own signature, certified-copy record and audit entry under the single-document rules; all or nothing; up to 200 per batch (Part 30)",tests/integration/part30.test.ts tests/e2e/part30.mjs
+DI-01,Built,"Files stored once by SHA-256 (content-addressed path); no overwrite or delete (Part 4a/4b)",tests/integration/file-versions.test.ts tests/integration/document-intake.test.ts tests/integration/document-access.test.ts
+DI-02,Built,"document_file_versions records every file change; earlier versions retrievable (Part 4b)",tests/integration/file-versions.test.ts
+DI-03,Built,"document_metadata_versions with user, time and reason; history viewable (Pillar 3, Part 8b)",tests/integration/post-filing.test.ts tests/integration/server-timestamps.test.ts
+DI-04,Built,"PDF renditions of images and OCR text stored as derived objects with the source hash; signposts carry a generated PDF; Office files have no rendition (no converter) (Part 23)",tests/integration/part23.test.ts
+DI-05,Built,"Reason required for reclassification, revision, deletion, Final metadata corrections and permission changes (Parts 8b, 11b)",tests/integration/post-filing.test.ts
+DI-06,By design,"Soft delete with 180-day restore and legal hold; purge deliberately not provided (D34, project rule 9)",tests/integration/post-filing.test.ts tests/integration/retention-archive.test.ts
+DI-07,Built,"On-demand verification and nightly re-hash of stored files; failures audited and raised as findings (Part 24)",tests/integration/file-versions.test.ts tests/integration/part24.test.ts
+DI-08,Built,"audit_trail is append-only and hash-chained; verify_audit_chain (Pillar 1)",tests/integration/security-baseline.test.ts tests/integration/isf-audit-chain.test.ts
+DI-09,Built,"Receipt, filing and approval times stamped by the database (Pillar 6)",tests/integration/server-timestamps.test.ts
+DI-10,Built,"AI suggestions stored as recommendations; only values the person confirms become metadata (Part 12a)",tests/integration/ai-recommendations.test.ts
+EXP-01,Built,"Navigator grid to Excel for the current filter (Part 11b)",tests/integration/reports-exports.test.ts
+EXP-02,Built,"ZIP in taxonomy folders with a metadata spreadsheet, manifest and hashes (Part 11b); a large study arrives as several ZIP parts, each with its own manifest, a document never split (Fix 11)",tests/integration/reports-exports.test.ts tests/integration/export-parts.test.ts tests/unit/export-parts.test.ts tests/e2e/export-parts.mjs
+EXP-03,Partial,"Signed archive package with every version, audit trail, signatures and manifest, split into parts when large (Fix 11); PDF/A renditions built (Part 33d) but switched off until the converter is deployed",tests/integration/retention-archive.test.ts tests/integration/export-parts.test.ts
+EXP-04,Built,"Background jobs, email on completion, expiring download link per part, each part download audited (Part 11b, Fix 11)",tests/integration/reports-exports.test.ts tests/integration/export-parts.test.ts tests/e2e/export-parts.mjs
+HLT-01,Built,"Five dimensions side by side, no merged score (Part 9)",tests/integration/health.test.ts
+HLT-02,Built,"All listed indicators, plus unverified Final files (Part 9)",tests/integration/health.test.ts
+HLT-03,Built,"Indicators drill down to country and site, and completeness by zone and artifact with a link to the Navigator records; every amber/red states its cause (Parts 9, 28)",tests/integration/health.test.ts tests/integration/part28.test.ts tests/e2e/part28.mjs
+HLT-04,Built,"Thresholds per organisation and per study (the study wins), with stated rules; editable in TMF Health (Parts 9, 27)",tests/integration/health.test.ts tests/integration/part27.test.ts tests/e2e/part27.mjs
+HLT-05,Built,"Readiness assessment with prioritized findings (what, where, why, suggested action), assignable and exportable (Part 9)",tests/integration/health.test.ts
+HLT-06,Built,"Daily snapshots store the study and each country's and site's figures; the trend can show the study, a country or a site (Parts 9, 28)",tests/integration/health.test.ts tests/integration/part28.test.ts tests/e2e/part28.mjs
+HLT-07,Built,"Readiness checklist templates per inspection type (sponsor audit, regulatory inspection, site inspection, internal audit, other), configurable per organisation with a standard starting set; checks copy the items into a study, are answered Yes/No/N/A (No needs a note) and become read-only when completed (Part 39)",tests/integration/part39.test.ts tests/e2e/part39.mjs
+HLT-08,Built,"Priority = criticality × severity × overdue × scope with every factor shown (Part 9, D18)",tests/integration/health.test.ts
+IDX-01,Built,"Indexing form with the received file previewed beside it (Part 24)",tests/integration/part24.test.ts tests/e2e/part24.mjs
+IDX-02,Built,"Bulk indexing: common metadata applied to selected items, then per-item completion (Part 14c)",tests/integration/bulk-indexing.test.ts
+IDX-03,Built,"Choosing the artifact fixes its taxonomy position and level and loads its type-specific fields (Parts 3, 5, 22)",tests/integration/document-intake.test.ts tests/integration/fields-annotations.test.ts
+IDX-04,Built,"Title, version, owner, author, country/site, effective date, receipt date, certified-copy flag, comments with a 64,000-character counter (Part 24)",tests/integration/part24.test.ts tests/e2e/part24.mjs
+IDX-05,Built,"Sponsor-study-site-artifact-sequence ID assigned by the database, immutable (Part 23)",tests/integration/part23.test.ts
+IDX-06,Built,"Title patterns per artifact; Document Intake suggests the title (Part 23)",tests/unit/titlepattern.test.ts tests/integration/part23.test.ts
+IDX-07,Built,"Save (index later), Define timeline section, File to TMF (Part 24)",tests/e2e/part24.mjs
+IDX-08,Built,"Unsaved-changes guard: Keep editing / Discard and leave (Part 22)",tests/e2e/fields-annotations.mjs
+IDX-09,Built,"AI type and metadata shown as suggestions the person applies (Part 12a)",tests/integration/ai-recommendations.test.ts
+INS-01,Built,"Time-boxed sessions with inspector identity, organisation and purpose; expire automatically (Part 11a)",tests/integration/inspection.test.ts
+INS-02,Built,"Scope per session: countries, sites, taxonomy nodes, statuses, version history and audit trail (Part 11a)",tests/integration/inspection.test.ts
+INS-03,Built,"Inspectors have no account and only read endpoints (Part 11a)",tests/integration/inspection.test.ts
+INS-04,Built,"Inspection portal with taxonomy navigation, search, viewer and in-scope audit trail (Part 11a)",tests/integration/inspection.test.ts tests/e2e/inspection.mjs
+INS-05,Built,"AI always off in Inspection Mode (D29)",tests/integration/inspection.test.ts
+INS-06,Built,"View only, watermarked download or no download per session (Part 11a)",tests/integration/inspection.test.ts
+INS-07,Built,"Request queue with time-stamped responses and scope extension (Part 11a)",tests/integration/inspection.test.ts
+INS-08,Built,"Every search, view, page time, download and request logged; exportable as Excel (Part 11a)",tests/integration/inspection.test.ts
+INS-09,Built,"Live inspection view for the study team (Part 11a)",tests/integration/inspection.test.ts
+LNK-01,Built,"Links with add, view, remove (reason) and multi-select (Part 14b)",tests/integration/links-signposts.test.ts
+LNK-02,Built,"Typed links shown in both directions (Part 14b)",tests/integration/links-signposts.test.ts
+LNK-03,Built,"Per-target results when some links in a batch fail (Part 14b)",tests/integration/links-signposts.test.ts
+MIG-01,Built,"Isolated import batches; nothing reaches the TMF before signed acceptance (Part 12b)",tests/integration/migration-import.test.ts
+MIG-02,Built,"Reusable mappings per organisation (Part 12b)",tests/integration/migration-import.test.ts
+MIG-03,Built,"Dry run with counts, unmapped values, missing metadata, duplicates and conflicts (Part 12b)",tests/integration/migration-import.test.ts
+MIG-04,Built,"Exception queue: re-map, exclude with justification, retry (Part 12b)",tests/integration/migration-import.test.ts
+MIG-05,Built,"Reconciliation of counts and server hashes item by item (Part 12b)",tests/integration/migration-import.test.ts
+MIG-06,Built,"Import audit report with the approver's signature (Part 12b)",tests/integration/migration-import.test.ts
+MIG-07,Built,"Original dates, versions and provenance kept; import audit-trailed (Part 12b)",tests/integration/migration-import.test.ts
+MIG-08,Built,"TMF Reference Model Exchange Mechanism import and export (Part 14h)",tests/integration/tmf-exchange.test.ts
+MIG-09,Built,"Exchange packages and signed archive/transfer packages with versions, metadata, audit trail and links (Parts 11c, 14h)",tests/integration/tmf-exchange.test.ts tests/integration/retention-archive.test.ts
+MIG-10,Built,"Documented ingestion API (docs/api/ingestion.md) with per-organisation keys: signed upload, server re-hash, duplicate checks, Document Intake item, audit (Part 26)",tests/integration/part26.test.ts tests/e2e/part26.mjs
+NAV-01,Built,"My Trial (study → country → site) and taxonomy trees built from data (Part 6); no contact level",tests/integration/navigator.test.ts
+NAV-02,Built,"Tree chips combine with AND and are removed individually (Part 6)",tests/integration/navigator.test.ts
+NAV-03,Built,"Completeness and five tiles; each tile's count equals the rows it shows (Part 6)",tests/integration/navigator.test.ts tests/integration/reference-study.test.ts
+NAV-04,Built,"TMF level (study, country, site) and current/historical index (Part 6); no contact level",tests/integration/navigator.test.ts
+NAV-05,Built,"Listed columns incl. Links; column picker with search, Show all, Hide all, Reset and Move up/down; the grid and CSV/Excel export follow the chosen order (Parts 27, 29)",tests/integration/navigator.test.ts tests/integration/part27.test.ts tests/integration/part29.test.ts tests/e2e/part29.mjs
+NAV-06,Built,"Filter builder, density toggle, sorting and server-side paging with totals (Parts 6, 27)",tests/integration/navigator.test.ts tests/e2e/part27.mjs
+NAV-07,Built,"Title and document-ID search with recent searches; full-text search of document content (Parts 14a, 27)",tests/integration/navigator.test.ts tests/integration/full-text-search.test.ts
+NAV-08,Built,"View Metadata, Export, Add Expected Artifact, Revision request, Reclassify, Delete (Parts 6, 8)",tests/integration/navigator.test.ts tests/integration/post-filing.test.ts
+NAV-09,Built,"Saved views per user and study (tree selections, tile, level, search, filters, sort, columns, density): save, apply, save over, remove (soft); private to the owner by row-level security (Part 29)",tests/integration/part29.test.ts tests/e2e/part29.mjs
+OPS-01,Built,"Delete with a coded reason and comment (Part 8b)",tests/integration/post-filing.test.ts
+OPS-02,Built,"Final documents need a deletion request approved with a signature by someone else (Part 8b)",tests/integration/post-filing.test.ts
+OPS-03,Built,"Recycle bin with 180-day restore; deletion stays in the audit trail (Part 8b)",tests/integration/post-filing.test.ts
+OPS-04,Built,"Reclassification with a reason; open tasks cancelled; runs at once (the document ID is kept by design, D71)",tests/integration/post-filing.test.ts
+OPS-05,Built,"Revision request with rationale and process (file as Final with attestation, or collaboration) (Part 8b)",tests/integration/post-filing.test.ts
+OPS-06,Built,"All versions retained and viewable; Inspection Mode shows history only when in scope (Parts 4b, 11a)",tests/integration/file-versions.test.ts tests/integration/inspection.test.ts
+OVS-01,Built,"Oversight activity list with status, reference, type, rationale, dates and assignees (Part 11d)",tests/integration/risk-oversight.test.ts
+OVS-02,Built,"New activity with type, rationale type (planned / ad hoc), rationale, description, due date, review duration, assignees and selection criteria by zone, artifact, level, country, site and status (Parts 11d, 28)",tests/integration/risk-oversight.test.ts tests/integration/part28.test.ts tests/e2e/part28.mjs
+OVS-03,Built,"Sample percentage with Check targeted artifacts: matching documents (only those the user can see) and the sample size before anything is created (Part 28)",tests/integration/part28.test.ts tests/e2e/part28.mjs
+OVS-04,Built,"Initiate draws a random sample and creates one review task per document shared among the assignees; a finding raises a query; completion (signed) needs every review done and every query closed; all audited (Parts 11d, 28)",tests/integration/risk-oversight.test.ts tests/integration/part28.test.ts tests/e2e/part28.mjs
+PLC-01,Built,"eTMF plan: expected artifacts by level and quantity, triggered by milestones (Part 8a)",tests/integration/placeholders.test.ts
+PLC-02,Built,"Placeholders created when a milestone is reached or the plan is applied; manual Add Expected Artifact (Part 8a)",tests/integration/placeholders.test.ts
+PLC-03,Built,"Placeholder fields incl. instructions, responsible organisation/department and due date (Part 8a)",tests/integration/placeholders.test.ts
+PLC-04,Built,"Expected becomes Missing when the due date passes (Part 8a)",tests/integration/placeholders.test.ts
+PLC-05,Built,"Automatic matching on type and level; manual link/unlink with a reason (Part 8a)",tests/integration/placeholders.test.ts
+PLC-06,Built,"Completeness = Final ÷ all five statuses at every node and filter (Part 8a)",tests/integration/placeholders.test.ts tests/integration/reference-study.test.ts
+PLC-07,Built,"Expected Artifacts counts grouped by zone, section and artifact with drill-down (Part 8a)",tests/integration/placeholders.test.ts
+PLT-01,Partial,"Local accounts with two-factor sign-in and an organisation requirement (Part 14d); SSO needs each client's identity provider registered (owner action)",tests/integration/mfa.test.ts
+PLT-02,Not built,"Removed at the owner's request on 2026-10-13: the TMF360 header shows the Trial360 logo linking home instead of the module launcher (built in Part 29). Site360 and Participant360 are reached at their own addresses. Should-level requirement; can be restored if wanted.",tests/e2e/part29.mjs
+PLT-03,Built,"Header with study selector, task badge (open and overdue), notifications and settings on every TMF360 screen (Part 27)",tests/e2e/screens.mjs tests/integration/part27.test.ts tests/e2e/part27.mjs
+PLT-04,Built,"Job status in panels, email on completion, and My activity across studies (Part 24)",tests/integration/part24.test.ts tests/e2e/part24.mjs
+PLT-05,Built,"Training-only users reach training studies only; other users can use both; training studies are kept out of the portfolio and inspections (Part 23)",tests/integration/part23.test.ts
+PLT-06,Built,"Password re-authentication for every signature and attestation; organisation idle sign-out (Part 24)",tests/integration/qc-api.test.ts tests/integration/part24.test.ts tests/e2e/part24.mjs
+QC-01,Built,"Task screen with metadata, viewer and task panel (Part 7)",tests/integration/qc-api.test.ts tests/e2e/qc.mjs
+QC-02,Built,"Accept or Reject; Reject needs coded reasons and a comment; reasons configurable per organisation (Part 7)",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts
+QC-03,Built,"""What happens next"" before Confirm & Close (Part 7)",tests/e2e/qc.mjs
+QC-04,Built,"File Plan steps with role routing (Inbound, optional Post-Approval); owners cannot approve by editing (Part 7)",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts
+QC-05,Built,"Rejected documents return to Draft with reasons; resubmission starts a new cycle (Part 7)",tests/integration/qc-workflow.test.ts
+QC-06,Built,"AI pre-QC flags recorded at intake are shown to the reviewer on the QC task before deciding (Parts 12a, 27)",tests/integration/ai-recommendations.test.ts tests/integration/part27.test.ts
+REG-01,Built,"Database-written, server-timed audit trail with who, what, when, old/new values and reason; users cannot change it (Parts 1, 11b)",tests/integration/security-baseline.test.ts tests/integration/server-timestamps.test.ts tests/integration/reports-exports.test.ts
+REG-02,Built,"Audit trail never deleted, reviewable by audit roles and exported in reports and archive packages",tests/integration/reports-exports.test.ts tests/integration/retention-archive.test.ts
+REG-03,Built,"Unique accounts; authority checks in the API and RLS",tests/integration/security-baseline.test.ts tests/integration/authorization-boundaries.test.ts
+REG-04,Built,"ALCOA+ controls of Section 4 (DI-01..10)",tests/integration/file-versions.test.ts tests/integration/server-timestamps.test.ts tests/integration/security-baseline.test.ts
+REG-05,Built,"Signatures show signer, time and meaning, are linked to the file version and are append-only (Part 7)",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts
+REG-06,Built,"Human-readable and electronic copies through the viewer, Inspection Mode, exports and archive packages",tests/integration/inspection.test.ts tests/integration/reports-exports.test.ts
+REG-07,Built,"Retention policies and legal holds (Part 11c)",tests/integration/retention-archive.test.ts
+REG-08,Built,"Direct read access for inspectors through Inspection Mode; exports and transfer packages (Parts 11a, 11c)",tests/integration/inspection.test.ts
+REG-09,Built,"Certified copies marked and the certification recorded with a signature (Part 13b)",tests/integration/certified-copies.test.ts
+REG-10,Built,"Blinded documents restricted to Unblinded Contribute; unblinding grants need a second approver and are audited (Part 14g)",tests/integration/zone-permissions.test.ts
+REG-11,Process,"Validation pack (plan, IQ/OQ/PQ, traceability, change control); signatures pending (owner action)",
+REG-12,Partial,"Access control and minimisation in the application; regional hosting and GDPR/HIPAA processes are organisational (see docs/enterprise/phi-handling.md)",tests/integration/authorization-boundaries.test.ts
+REG-13,Platform,"Database clock (managed, NTP-synchronised) with time-zone-aware timestamps",tests/integration/server-timestamps.test.ts
+REG-14,Process,"Managed backups; restore drill and business continuity are owner actions (readiness checklist #3)",
+REG-15,Built,"Migration keeps content, meaning and metadata with reconciliation evidence (Part 12b)",tests/integration/migration-import.test.ts
+REG-16,Built,"AI outputs recorded with model and prompt version, reviewed by a person, switched per organisation (Part 12a)",tests/integration/ai-recommendations.test.ts
+REG-17,Built,"Access rules hold in every channel: grid, search, files, exports, AI, inspection (Section 3.1)",tests/integration/authorization-boundaries.test.ts tests/integration/site-access.test.ts tests/integration/zone-permissions.test.ts
+RET-01,Built,"Retention policy per study with an organisation default (Part 11c)",tests/integration/retention-archive.test.ts
+RET-02,Built,"Legal holds at organisation, study or document level, audited (Part 11c)",tests/integration/retention-archive.test.ts
+RET-03,Built,"Signed close-out: read-only study, open tasks cancelled, final snapshot (Part 11c)",tests/integration/retention-archive.test.ts tests/integration/lifecycle.test.ts
+RET-04,Partial,"Signed archive package with versions, metadata, audit trail, links, signatures and hash manifest, in parts when large (Fix 11); PDF/A switched off until the converter is deployed",tests/integration/retention-archive.test.ts tests/integration/export-parts.test.ts
+RET-05,Built,"Transfer package with a signed transfer record (in parts when large, Fix 11), or a TMF exchange package (one file; Parts 11c, 14h)",tests/integration/retention-archive.test.ts tests/integration/tmf-exchange.test.ts tests/integration/export-parts.test.ts
+RET-06,By design,"Purge deliberately not provided; records past retention are reported (D34, project rule 9)",
+RM-01,Partial,"Stable taxonomy_artifact_id on documents and configuration, resolved in the study's pinned taxonomy version (Part 41a); much data still keys on the artifact number (plan: docs/part41-plan.md phases 2-4)",tests/integration/taxonomy.test.ts tests/integration/part41.test.ts
+RM-02,Built,"Taxonomy versions, zones, sections, artifacts and sub-artifacts (Part 3)",tests/integration/taxonomy.test.ts
+RM-03,Built,"TMF Reference Model v3.3.1 loaded as the first package (Part 3)",tests/integration/taxonomy.test.ts
+RM-04,Built,"Each study pinned to one taxonomy version (Part 14f)",tests/integration/taxonomy-migration.test.ts
+RM-05,Built,"Version mappings with impact report and signed study migration (Part 14f)",tests/integration/taxonomy-migration.test.ts
+RM-06,Built,"Required and type-specific fields per artifact, enforced at filing and Submit for QC (Part 22)",tests/integration/fields-annotations.test.ts
+RM-07,Built,"Organisation document types mapped to a record type; their name leads the suggested title; stored on the intake item and document (Part 26)",tests/integration/part26.test.ts tests/e2e/part26.mjs
+RM-08,Built,"Core / Recommended criticality per record type used by health and risk (Parts 9, 11d)",tests/integration/health.test.ts tests/integration/risk-oversight.test.ts
+RPT-01,Built,"Immutable audit trail incl. access and setting changes (Parts 1, 11b)",tests/integration/reports-exports.test.ts tests/integration/security-baseline.test.ts
+RPT-02,Built,"Seven Excel reports with date range and study scope (Part 11b)",tests/integration/reports-exports.test.ts
+RPT-03,Built,"Timeliness report: intake → filed, filed → Final against thresholds, and expiry (Part 11b)",tests/integration/reports-exports.test.ts
+RPT-04,Built,"TMF Health trend view and the portfolio dashboard (Parts 9, 16)",tests/integration/portfolio.test.ts
+RPT-05,Built,"Report builder: documents, expected documents or workflow tasks of a study; listed fields only; columns, up to 10 filters, count by, sort; preview and audited Excel export, run with the user's own access; saved private or shared with the organisation (Part 40)",tests/unit/reportBuilder.test.ts tests/integration/part40.test.ts tests/e2e/part40.mjs
+RSK-01,Built,"Weighted factors in three categories; weights 0.1–5.0, 0 disables (Part 11d)",tests/integration/risk-oversight.test.ts tests/integration/reference-study.test.ts
+RSK-02,Built,"Indexing and processing thresholds, configurable (Part 11d)",tests/integration/risk-oversight.test.ts
+RSK-03,Built,"Artifact score = Σ weight × events × impact, rolled up by zone, country, site and owner (Part 11d)",tests/integration/risk-oversight.test.ts
+RSK-04,Built,"The document's metadata panel shows its artifact's risk impact (Core 3, Recommended 2, other 1) and current risk score at its location with the explanation, for roles that see risk (Part 29)",tests/integration/part29.test.ts tests/e2e/part29.mjs
+RSK-05,Built,"Every score lists its factors and counts (Part 11d)",tests/integration/risk-oversight.test.ts
+SGN-01,Built,"Signpost from intake with a required reference and a generated PDF (Part 14b)",tests/integration/links-signposts.test.ts
+SGN-02,Built,"Signposts indexed, matched to placeholders, counted; status irreversible (Part 14b)",tests/integration/links-signposts.test.ts
+SIG-01,Built,"Password re-authentication; manifestation (name, time, meaning) on screen, in timelines and archive packages; the meaning is set by the action rather than chosen",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts tests/integration/retention-archive.test.ts
+SIG-02,Built,"Signature events linked to the exact file version and append-only (Part 7)",tests/integration/qc-workflow.test.ts
+SIG-03,Built,"Attestations with re-authentication and audit (QC decisions by default, revision filing) (Part 7)",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts
+SIG-04,Built,"signature_matrix lists every signed or attested action with its control and meaning, changed only by migration (change control) and shown in QC settings; QC decisions configurable per organisation (Parts 7, 28)",tests/integration/qc-api.test.ts tests/integration/part28.test.ts tests/e2e/part28.mjs
+SIG-05,Built,"Archive and transfer packages include every signature manifestation (signatures.xlsx) (Part 11c)",tests/integration/retention-archive.test.ts
+STG-01,Built,"Drag-and-drop and file-picker upload into Document Intake (Part 5)",tests/integration/document-intake.test.ts tests/e2e/intake.mjs
+STG-02,Built,"Intake email address per study through a signed webhook (Part 14e); routing the mail domain is an owner action",tests/integration/intake-email.test.ts
+STG-03,Built,"Sender allow-list; refused senders get the submission guidelines (Part 14e)",tests/integration/intake-email.test.ts
+STG-04,Built,"Each file reported as received, possible duplicate or blocked (Part 5b)",tests/integration/document-intake.test.ts
+STG-05,Built,"Duplicates by file name, hash and text similarity (Parts 5b, 12a)",tests/integration/document-intake.test.ts tests/integration/ai-recommendations.test.ts
+STG-06,Built,"Document Template Center and Add from template (Part 23)",tests/integration/part23.test.ts
+STG-07,Built,"Add signpost in Document Intake (Part 14b)",tests/integration/links-signposts.test.ts
+STG-08,Built,"Intake list view with the listed columns and missing fields (Part 24)",tests/e2e/part24.mjs
+STG-09,Built,"Bulk edit, bulk file, bulk reject (intake items are never deleted) and Export selected (Parts 14c, 24)",tests/integration/bulk-indexing.test.ts tests/e2e/part24.mjs
+STU-01,Built,"Create studies with study number, product, sponsor, sponsor code and an optional intake email alias, set through the intake-email route with its uniqueness check and audit (Parts 14e, 27, 29)",tests/e2e/part27.mjs tests/integration/part29.test.ts tests/e2e/part29.mjs
+STU-02,Built,"Countries and sites with number and name; contacts from the directory (Part 2b)",tests/integration/study-structure.test.ts
+STU-03,Built,"Lifecycle statuses for study, country and site (Parts 2b, 18)",tests/integration/study-structure.test.ts tests/integration/lifecycle.test.ts
+STU-04,Built,"Site status changes show old and new status, need a reason and are audited (Part 2b)",tests/integration/study-structure.test.ts
+STU-05,Built,"Country and site nodes in the Navigator's My Trial tree have a menu: Change state (with reason; Deactivate for sites), Add expected artifact, Add contact, Manage access (Part 28); the same actions in Countries & sites",tests/e2e/screens.mjs tests/e2e/part28.mjs
+STU-06,Built,"Milestones at study, country and site; site status completes milestones (Part 2c)",tests/integration/milestones.test.ts
+STU-07,Built,"Organisations and contacts directory shared across studies (Part 2b)",tests/integration/study-structure.test.ts
+USR-01,Built,"Invite, edit, deactivate; name, display name, email, role, environment and status; Export list as CSV (Part 27)",tests/e2e/screens.mjs tests/integration/part27.test.ts tests/e2e/part27.mjs
+USR-02,Built,"Administrators (incl. user administration) and Super User, read-only across studies (Part 24)",tests/integration/part24.test.ts
+USR-03,Built,"Inspector only through Inspection Mode, QC groups by role, and a Trial Administrator who manages structure and plans, reads documents, deletes and decides deletion requests (Parts 7, 11a, 24, 27)",tests/integration/inspection.test.ts tests/integration/qc-workflow.test.ts tests/integration/part27.test.ts
+USR-04,Built,"Per-zone content levels None / Read-only / Contribute / Unblinded Contribute per user and study (Part 14g)",tests/integration/zone-permissions.test.ts
+USR-05,Built,"Blinded documents hidden without Unblinded Contribute; granting it needs a second approver (Part 14g)",tests/integration/zone-permissions.test.ts
+USR-06,Built,"Site-level restriction per study membership, enforced in every read policy and on filing (Part 25)",tests/integration/site-access.test.ts tests/e2e/site-access.mjs
+USR-07,Built,"Parties typed as sponsor, CRO, site or vendor; Site organisations and CRO memberships use the same permission model (Parts 2b, 17)",tests/integration/study-structure.test.ts tests/integration/cro-access.test.ts
+USR-08,Built,"Permission framework: roles in lib/permissions.ts mirrored in role_permissions (tested), plus study, site, zone and blinding rules in RLS",tests/integration/study-structure.test.ts tests/integration/authorization-boundaries.test.ts
+VWR-01,Built,"pdf.js viewer with thumbnails, navigation, zoom, fit and rotate (Part 6); Word, Excel and PowerPoint (.docx/.xlsx/.pptx) shown as an in-browser preview of text, tables, sheet values and slide text, labelled as a preview with the original as the record (Part 30); legacy .doc/.xls/.ppt are downloaded",tests/e2e/navigator.mjs tests/unit/office-preview.test.ts tests/e2e/part30.mjs
+VWR-02,Built,"Download and print through permission-checked short links, audited (Part 6)",tests/integration/navigator.test.ts
+VWR-03,Built,"Reviewer notes pinned to a page, stored separately, resolved not deleted (Part 22)",tests/integration/fields-annotations.test.ts tests/e2e/fields-annotations.mjs
+VWR-04,Built,"The viewer's AI summary shows the record it summarises and the AI pre-QC flags for the file; key points and flags link to their pages (Parts 12a, 29)",tests/integration/ai-recommendations.test.ts tests/integration/part29.test.ts tests/e2e/part29.mjs
+VWR-05,Built,"Loading states and signpost pages (Part 14b)",tests/integration/links-signposts.test.ts
+WFL-01,Built,"File Plan: ordered steps per artifact with a role and a duration in days (Part 7)",tests/integration/qc-workflow.test.ts tests/integration/qc-api.test.ts
+WFL-02,Built,"Timeline per document: filed, optional Collaboration steps, Inbound and Post-Approval QC, Final, each with assignee, due date and status (Parts 7, 26)",tests/integration/qc-api.test.ts tests/integration/part26.test.ts tests/e2e/part26.mjs
+WFL-03,Built,"Define timeline step sets expiry and milestone (Part 24) and shows the File Plan steps the document will follow, adjustable per document (role, days); Sync with File Plan on Drafts, audited (Part 28)",tests/e2e/part24.mjs tests/integration/part28.test.ts tests/e2e/part28.mjs
+WFL-04,Built,"Each step's status, users, dates and the metadata snapshot (Parts 7, 8b)",tests/integration/qc-api.test.ts tests/integration/post-filing.test.ts
+WFL-05,Built,"Study Tasks: my open tasks by default, listed columns, open, export and reassign (Part 7)",tests/integration/qc-api.test.ts
+WFL-06,Built,"The first group member to complete closes the task for the group; the task lists every member who could work it with the outcome or that it was closed for them (Parts 7, 28)",tests/integration/qc-workflow.test.ts tests/integration/part28.test.ts
+WFL-07,Built,"Overdue tasks highlighted, counted in health and timeliness, and notified once by email and in the app to the people who can work them (Part 27)",tests/integration/health.test.ts tests/integration/part27.test.ts
+ENT-01,Built,"ISO country reference list (Part 15)",tests/integration/hierarchy.test.ts
+ENT-02,Built,"Institution details and enrollment, audited (Part 15)",tests/integration/hierarchy.test.ts tests/e2e/hierarchy.mjs
+ENT-03,Built,"Rollups from site to country to study as the user (Part 15)",tests/integration/hierarchy.test.ts
+ENT-04,Built,"Indexes created by the Part 15 migration; the IQ check confirms them on each environment",scripts/iq-check.sql
+ENT-05,Built,"Portfolio across studies with rollups, filters, drill-through and Excel (Part 16)",tests/integration/portfolio.test.ts tests/e2e/portfolio.mjs
+ENT-06,Built,"CRO access to named studies with scope, end date and revocation (Part 17)",tests/integration/cro-access.test.ts tests/e2e/cro-access.mjs
+ENT-07,Built,"Memberships organisation-only, changed by user managers, never deleted (Part 17)",tests/integration/cro-access.test.ts
+ENT-08,Built,"Study list shows only accessible studies (Part 17)",tests/integration/cro-access.test.ts
+ENT-09,Built,"Study lifecycle one step at a time, signed close and archive (Part 18)",tests/integration/lifecycle.test.ts tests/e2e/lifecycle.mjs
+ENT-10,Built,"Read-only and inspection banners on every panel (Part 18)",tests/integration/lifecycle.test.ts
+ENT-11,Built,"Protocol amendment cascade with acknowledgements and re-consent (Part 19)",tests/integration/amendments.test.ts tests/e2e/amendments.mjs
+ENT-12,Built,"CSV import of studies and sites with dry run (Part 20)",tests/integration/bulk-import.test.ts tests/e2e/bulk-import.mjs
+ENT-13,Built,"Unique study code per organisation (Part 20)",tests/integration/bulk-import.test.ts
+ESN-01,Built,"Requirement IDs traced to unit, integration and end-to-end tests (Part 36a)",tests/integration/part36a.test.ts tests/unit/sign360-pdf.test.ts tests/e2e/part36.mjs
+ESN-02,Built,"Stamped PDF plus certificate of completion with source hash, signatures and event log; kept in Sign360 by hash and, for a request linked to a study, handed to TMF360 Document Intake (Parts 36a, 37a)",tests/unit/sign360-pdf.test.ts tests/integration/part36a.test.ts tests/integration/part37a.test.ts
+ESN-03,Built,"No deletes: guard triggers refuse deletes and direct writes; requests end completed, declined or voided (Part 36a)",tests/integration/part36a.test.ts
+ESN-04,Built,"sign360_can_see in every read policy (sender and administrators with study access, or the signer themselves); only the open signer at their turn can sign; sending needs upload_document (Parts 36a, 37a)",tests/integration/part36a.test.ts tests/integration/part37a.test.ts
+ESN-05,Built,"sign_events hash chain per request, append-only, verified by verify_sign360_events (Part 36a)",tests/integration/part36a.test.ts
+ESN-06,Built,"sign360_sign refuses a signer whose position is not the lowest open one (Part 36a)",tests/integration/part36a.test.ts tests/e2e/part36.mjs
+ESN-07,Partial,"TLS only; the PAdES digital seal needs a document-signing certificate (Part 36b)",tests/integration/part36a.test.ts
+ESN-08,Built,"Name, meaning and UTC server time stamped at each field (meaning wraps, never cut) and on the certificate (Part 36a)",tests/unit/sign360-pdf.test.ts
+ESN-09,Partial,"Signature hash over request, source SHA-256, signer, meaning and time is built; the PAdES seal on the signed copy is Part 36b",tests/integration/part36a.test.ts
+ESN-10,Built,"Sender records the identity basis; the server creates an unconfirmed account; a single-use 7-day link (SHA-256 only stored) lets the signer confirm the address and choose a password; statement and user ID + password before signing; signers see only their own requests (Part 37a)",tests/integration/part37a.test.ts tests/e2e/part37.mjs
+ESN-11,Not built,"RFC 3161 timestamps and long-term validation are Part 36b",
+ESN-12,Not built,"Qualified signatures through a trust service provider, on client demand",
+TRN-01,Built,"Look-up tools run as the user under RLS (Part 42b2)",tests/integration/part42b.test.ts
+TRN-02,Built,"Provenance per answer; column grants and append-only trigger (Part 63 Phase 0 A1)",tests/integration/part42a.test.ts tests/integration/part42b.test.ts
+TRN-03,Built,"[R#] citations limited to look-up results (Part 42b2)",tests/unit/trinity-citations.test.ts tests/integration/part42b.test.ts
+TRN-04,Built,"Read-only tools; look-up cap; files go to Document Intake (Part 42)",tests/integration/part42b.test.ts
+TRN-05,Built,"Trinity switch, monthly limit, rate limit (Part 42b, OWASP action 5)",tests/integration/part42b.test.ts
+TRN-06,Built,"untrusted() wrapper in chat tools and inspection context (Part 42b2, Part 63 Phase 0 A2)",tests/unit/trinity-context.test.ts
+TRN-07,Built,"Append-only trinity_inspection_runs; settleResults; scoreResults (Part 42b)",tests/integration/part42b.test.ts
+DRQ-01,Built,"document_requests + POST /studies/:id/document-requests (Part 63b)",tests/integration/part63b-document-requests.test.ts tests/e2e/document-requests.mjs
+DRQ-02,Built,"Guard trigger, no delete, cancel route with reason (Part 63b)",tests/integration/part63b-document-requests.test.ts tests/e2e/document-requests.mjs
+DRQ-03,Built,"Fulfilment trigger on placeholders (Part 63b)",tests/integration/part63b-document-requests.test.ts
+AGT-01,Built,"ai_settings trinity_agent, startRun permission check (Part 63a)",tests/integration/part63a-trinity-agent.test.ts tests/e2e/trinity-tasks.mjs
+AGT-02,Built,"confirmProposal atomic claim, execute via createRequest (Part 63a)",tests/integration/part63a-trinity-agent.test.ts tests/e2e/trinity-tasks.mjs
+AGT-03,Built,"Action-selector ids, validate, cleanMessage (Part 63a)",tests/unit/trinity-agent.test.ts tests/integration/part63a-trinity-agent.test.ts
+AGT-04,Built,"trinity_proposals guard, server-only RLS, finalize narrow-only, structure_audit (Part 63a)",tests/integration/part63a-trinity-agent.test.ts tests/unit/trinity-agent.test.ts tests/e2e/trinity-tasks.mjs
+AGT-05,Built,"trinity_agent_runs, trinity_usage kind agent + run_id, MAX_STEPS, RUN_COST_CAP_USD (Part 63a)",tests/integration/part63a-trinity-agent.test.ts

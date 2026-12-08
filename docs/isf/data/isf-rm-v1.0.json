@@ -1,0 +1,4692 @@
+{
+  "version": "1.0-provisional",
+  "source_sha256": "f38259a98fb8c7ab3cf170ffc887bc569ad48cd2be5f4c271967158e67e7d552",
+  "zones": [
+    {
+      "code": "ISF_01",
+      "name": "Planning and Procedures",
+      "sort_order": 1
+    },
+    {
+      "code": "ISF_02",
+      "name": "Study Library",
+      "sort_order": 2
+    },
+    {
+      "code": "ISF_03",
+      "name": "Participant Materials",
+      "sort_order": 3
+    },
+    {
+      "code": "ISF_04",
+      "name": "Regulatory Submissions",
+      "sort_order": 4
+    },
+    {
+      "code": "ISF_05",
+      "name": "IRB or IEC",
+      "sort_order": 5
+    },
+    {
+      "code": "ISF_06",
+      "name": "Other Committees",
+      "sort_order": 6
+    },
+    {
+      "code": "ISF_07",
+      "name": "Site Documentation",
+      "sort_order": 7
+    },
+    {
+      "code": "ISF_08",
+      "name": "IP or Device Documentation",
+      "sort_order": 8
+    },
+    {
+      "code": "ISF_09",
+      "name": "Trial Supply Documentation",
+      "sort_order": 9
+    },
+    {
+      "code": "ISF_10",
+      "name": "Testing Facility Documentation",
+      "sort_order": 10
+    },
+    {
+      "code": "ISF_11",
+      "name": "Monitoring Logs and Reports",
+      "sort_order": 11
+    },
+    {
+      "code": "ISF_12",
+      "name": "Safety Events, Logs, and Reports",
+      "sort_order": 12
+    },
+    {
+      "code": "ISF_13",
+      "name": "Study and/or Participant Data and Logs",
+      "sort_order": 13
+    },
+    {
+      "code": "ISF_14",
+      "name": "Correspondence and Notes to File",
+      "sort_order": 14
+    }
+  ],
+  "sections": [
+    {
+      "code": "ISF_01.01",
+      "zone_code": "ISF_01",
+      "name": "ISF Plan",
+      "sort_order": 1
+    },
+    {
+      "code": "ISF_01.02",
+      "zone_code": "ISF_01",
+      "name": "Feasibility",
+      "sort_order": 2
+    },
+    {
+      "code": "ISF_01.03",
+      "zone_code": "ISF_01",
+      "name": "Site Selection and Activation",
+      "sort_order": 3
+    },
+    {
+      "code": "ISF_01.04",
+      "zone_code": "ISF_01",
+      "name": "Recruitment",
+      "sort_order": 4
+    },
+    {
+      "code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Guidance Documentation",
+      "sort_order": 5
+    },
+    {
+      "code": "ISF_01.06",
+      "zone_code": "ISF_01",
+      "name": "System Compliance Information",
+      "sort_order": 6
+    },
+    {
+      "code": "ISF_02.01",
+      "zone_code": "ISF_02",
+      "name": "Recruitment Materials",
+      "sort_order": 7
+    },
+    {
+      "code": "ISF_02.02",
+      "zone_code": "ISF_02",
+      "name": "Trial Team Details",
+      "sort_order": 8
+    },
+    {
+      "code": "ISF_02.03",
+      "zone_code": "ISF_02",
+      "name": "Product or Device Materials",
+      "sort_order": 9
+    },
+    {
+      "code": "ISF_02.04",
+      "zone_code": "ISF_02",
+      "name": "Protocol and Amendments",
+      "sort_order": 10
+    },
+    {
+      "code": "ISF_02.05",
+      "zone_code": "ISF_02",
+      "name": "SIV, KOM, or Other Meeting Materials",
+      "sort_order": 11
+    },
+    {
+      "code": "ISF_02.06",
+      "zone_code": "ISF_02",
+      "name": "Study Reports",
+      "sort_order": 12
+    },
+    {
+      "code": "ISF_03.01",
+      "zone_code": "ISF_03",
+      "name": "Participant Logs",
+      "sort_order": 13
+    },
+    {
+      "code": "ISF_03.02",
+      "zone_code": "ISF_03",
+      "name": "Participant Consent",
+      "sort_order": 14
+    },
+    {
+      "code": "ISF_03.03",
+      "zone_code": "ISF_03",
+      "name": "Blank Forms",
+      "sort_order": 15
+    },
+    {
+      "code": "ISF_03.04",
+      "zone_code": "ISF_03",
+      "name": "Other Participant Materials",
+      "sort_order": 16
+    },
+    {
+      "code": "ISF_04.01",
+      "zone_code": "ISF_04",
+      "name": "Regulatory Decisions",
+      "sort_order": 17
+    },
+    {
+      "code": "ISF_04.02",
+      "zone_code": "ISF_04",
+      "name": "Regulatory Submissions",
+      "sort_order": 18
+    },
+    {
+      "code": "ISF_04.03",
+      "zone_code": "ISF_04",
+      "name": "Regulatory Communications",
+      "sort_order": 19
+    },
+    {
+      "code": "ISF_05.01",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Qualifications",
+      "sort_order": 20
+    },
+    {
+      "code": "ISF_05.02",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Decisions",
+      "sort_order": 21
+    },
+    {
+      "code": "ISF_05.03",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Submissions",
+      "sort_order": 22
+    },
+    {
+      "code": "ISF_05.04",
+      "zone_code": "ISF_05",
+      "name": "Import or Export Licenses",
+      "sort_order": 23
+    },
+    {
+      "code": "ISF_05.05",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Communications",
+      "sort_order": 24
+    },
+    {
+      "code": "ISF_06.01",
+      "zone_code": "ISF_06",
+      "name": "Other Committee Submissions",
+      "sort_order": 25
+    },
+    {
+      "code": "ISF_06.02",
+      "zone_code": "ISF_06",
+      "name": "Other Committee Decisions",
+      "sort_order": 26
+    },
+    {
+      "code": "ISF_06.03",
+      "zone_code": "ISF_06",
+      "name": "Other Committee Communications",
+      "sort_order": 27
+    },
+    {
+      "code": "ISF_07.01",
+      "zone_code": "ISF_07",
+      "name": "Site Contact Details",
+      "sort_order": 28
+    },
+    {
+      "code": "ISF_07.02",
+      "zone_code": "ISF_07",
+      "name": "Insurance",
+      "sort_order": 29
+    },
+    {
+      "code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Investigator Agreements and Acknowledgements",
+      "sort_order": 30
+    },
+    {
+      "code": "ISF_07.04",
+      "zone_code": "ISF_07",
+      "name": "Other Site Agreements and Financial Documents",
+      "sort_order": 31
+    },
+    {
+      "code": "ISF_07.05",
+      "zone_code": "ISF_07",
+      "name": "Site CVs and Affiliations",
+      "sort_order": 32
+    },
+    {
+      "code": "ISF_07.06",
+      "zone_code": "ISF_07",
+      "name": "Site Licenses and Certifications",
+      "sort_order": 33
+    },
+    {
+      "code": "ISF_07.07",
+      "zone_code": "ISF_07",
+      "name": "Site Training Evidence",
+      "sort_order": 34
+    },
+    {
+      "code": "ISF_08.01",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Accountability",
+      "sort_order": 35
+    },
+    {
+      "code": "ISF_08.02",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Allocations",
+      "sort_order": 36
+    },
+    {
+      "code": "ISF_08.03",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Certifications",
+      "sort_order": 37
+    },
+    {
+      "code": "ISF_08.04",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Labeling Document",
+      "sort_order": 38
+    },
+    {
+      "code": "ISF_08.05",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Maintenance",
+      "sort_order": 39
+    },
+    {
+      "code": "ISF_08.06",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Recalls or Deficiencies",
+      "sort_order": 40
+    },
+    {
+      "code": "ISF_08.07",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Shipments",
+      "sort_order": 41
+    },
+    {
+      "code": "ISF_08.08",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Stability",
+      "sort_order": 42
+    },
+    {
+      "code": "ISF_08.09",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Storage and Excursions",
+      "sort_order": 43
+    },
+    {
+      "code": "ISF_08.10",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Communications",
+      "sort_order": 44
+    },
+    {
+      "code": "ISF_09.01",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Requests and Shipments",
+      "sort_order": 45
+    },
+    {
+      "code": "ISF_09.02",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Storage",
+      "sort_order": 46
+    },
+    {
+      "code": "ISF_09.03",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Communications",
+      "sort_order": 47
+    },
+    {
+      "code": "ISF_10.01",
+      "zone_code": "ISF_10",
+      "name": "Imports and Exports",
+      "sort_order": 48
+    },
+    {
+      "code": "ISF_10.02",
+      "zone_code": "ISF_10",
+      "name": "Normal Ranges",
+      "sort_order": 49
+    },
+    {
+      "code": "ISF_10.03",
+      "zone_code": "ISF_10",
+      "name": "Qualifications",
+      "sort_order": 50
+    },
+    {
+      "code": "ISF_10.04",
+      "zone_code": "ISF_10",
+      "name": "Record of Retained Samples",
+      "sort_order": 51
+    },
+    {
+      "code": "ISF_10.05",
+      "zone_code": "ISF_10",
+      "name": "Results",
+      "sort_order": 52
+    },
+    {
+      "code": "ISF_10.06",
+      "zone_code": "ISF_10",
+      "name": "Sample Storage Condition",
+      "sort_order": 53
+    },
+    {
+      "code": "ISF_10.07",
+      "zone_code": "ISF_10",
+      "name": "Other Testing Facility Documentation",
+      "sort_order": 54
+    },
+    {
+      "code": "ISF_10.08",
+      "zone_code": "ISF_10",
+      "name": "Testing Facility Communications",
+      "sort_order": 55
+    },
+    {
+      "code": "ISF_11.01",
+      "zone_code": "ISF_11",
+      "name": "Monitoring Logs",
+      "sort_order": 56
+    },
+    {
+      "code": "ISF_11.02",
+      "zone_code": "ISF_11",
+      "name": "Pre Trial Visit",
+      "sort_order": 57
+    },
+    {
+      "code": "ISF_11.03",
+      "zone_code": "ISF_11",
+      "name": "Initiation Visit",
+      "sort_order": 58
+    },
+    {
+      "code": "ISF_11.04",
+      "zone_code": "ISF_11",
+      "name": "Interim Visits",
+      "sort_order": 59
+    },
+    {
+      "code": "ISF_11.05",
+      "zone_code": "ISF_11",
+      "name": "Close Out Visit",
+      "sort_order": 60
+    },
+    {
+      "code": "ISF_11.06",
+      "zone_code": "ISF_11",
+      "name": "Other Monitoring Activity",
+      "sort_order": 61
+    },
+    {
+      "code": "ISF_12.01",
+      "zone_code": "ISF_12",
+      "name": "Safety Events at Site",
+      "sort_order": 62
+    },
+    {
+      "code": "ISF_12.02",
+      "zone_code": "ISF_12",
+      "name": "Sponsor Safety Reports",
+      "sort_order": 63
+    },
+    {
+      "code": "ISF_12.03",
+      "zone_code": "ISF_12",
+      "name": "Data and Safety Monitoring Reports",
+      "sort_order": 64
+    },
+    {
+      "code": "ISF_12.04",
+      "zone_code": "ISF_12",
+      "name": "Safety Communications",
+      "sort_order": 65
+    },
+    {
+      "code": "ISF_13.01",
+      "zone_code": "ISF_13",
+      "name": "Deviations",
+      "sort_order": 66
+    },
+    {
+      "code": "ISF_13.02",
+      "zone_code": "ISF_13",
+      "name": "System Management and Access Logs",
+      "sort_order": 67
+    },
+    {
+      "code": "ISF_13.03",
+      "zone_code": "ISF_13",
+      "name": "Source Data and Device Extracts",
+      "sort_order": 68
+    },
+    {
+      "code": "ISF_13.04",
+      "zone_code": "ISF_13",
+      "name": "Unblinding Documentation",
+      "sort_order": 69
+    },
+    {
+      "code": "ISF_14.01",
+      "zone_code": "ISF_14",
+      "name": "Other Relevant Communications",
+      "sort_order": 70
+    },
+    {
+      "code": "ISF_14.02",
+      "zone_code": "ISF_14",
+      "name": "Filenotes",
+      "sort_order": 71
+    }
+  ],
+  "artifacts": [
+    {
+      "code": "ISF_01.01.01",
+      "section_code": "ISF_01.01",
+      "zone_code": "ISF_01",
+      "name": "ISF/eISF Index",
+      "tmf_artifact": null,
+      "sort_order": 1
+    },
+    {
+      "code": "ISF_01.02.01",
+      "section_code": "ISF_01.02",
+      "zone_code": "ISF_01",
+      "name": "Feasibility Documentation",
+      "tmf_artifact": "05.01.03 Feasibility Documentation",
+      "sort_order": 2
+    },
+    {
+      "code": "ISF_01.03.01",
+      "section_code": "ISF_01.03",
+      "zone_code": "ISF_01",
+      "name": "Site Activation Document",
+      "tmf_artifact": "05.02.17 IP Site Release Documentation",
+      "sort_order": 3
+    },
+    {
+      "code": "ISF_01.04.01",
+      "section_code": "ISF_01.04",
+      "zone_code": "ISF_01",
+      "name": "Recruitment Plan",
+      "tmf_artifact": "01.01.06 Recruitment Plan",
+      "sort_order": 4
+    },
+    {
+      "code": "ISF_01.05.01",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Informed Consent Plan",
+      "tmf_artifact": null,
+      "sort_order": 5
+    },
+    {
+      "code": "ISF_01.05.02",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "IP or Device Instructions for Handling",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 6
+    },
+    {
+      "code": "ISF_01.05.03",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "IP or Device Labeling Plan",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 7
+    },
+    {
+      "code": "ISF_01.05.04",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "IP or Device Transfer Documentation",
+      "tmf_artifact": "06.01.06 IP Transfer Documentation",
+      "sort_order": 8
+    },
+    {
+      "code": "ISF_01.05.05",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "IP or Device Recall Plan",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 9
+    },
+    {
+      "code": "ISF_01.05.06",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Unblinding Plan",
+      "tmf_artifact": "06.03.02 IP Unblinding Plan",
+      "sort_order": 10
+    },
+    {
+      "code": "ISF_01.05.07",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "IRT User Manual",
+      "tmf_artifact": "06.06.04 IRT User Manual",
+      "sort_order": 11
+    },
+    {
+      "code": "ISF_01.05.08",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Trial Supply Plan",
+      "tmf_artifact": "06.05.01 Non-IP Supply Plan",
+      "sort_order": 12
+    },
+    {
+      "code": "ISF_01.05.09",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Operational Procedure Manual",
+      "tmf_artifact": "01.01.05 Operational Procedure Manual",
+      "sort_order": 13
+    },
+    {
+      "code": "ISF_01.05.10",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Other Plan",
+      "tmf_artifact": null,
+      "sort_order": 14
+    },
+    {
+      "code": "ISF_01.05.11",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Safety Manual",
+      "tmf_artifact": null,
+      "sort_order": 15
+    },
+    {
+      "code": "ISF_01.05.12",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Site Policies or Procedures",
+      "tmf_artifact": null,
+      "sort_order": 16
+    },
+    {
+      "code": "ISF_01.05.13",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Manual",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 17
+    },
+    {
+      "code": "ISF_01.05.14",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Source Data Agreement",
+      "tmf_artifact": "05.04.02 Source Data Verification",
+      "sort_order": 18
+    },
+    {
+      "code": "ISF_01.05.15",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Data Entry Guideline",
+      "tmf_artifact": "10.02.01 CRF Completion Requirements",
+      "sort_order": 19
+    },
+    {
+      "code": "ISF_01.05.16",
+      "section_code": "ISF_01.05",
+      "zone_code": "ISF_01",
+      "name": "Sample Case Report Form",
+      "tmf_artifact": "02.01.07 Sample Case Report Form",
+      "sort_order": 20
+    },
+    {
+      "code": "ISF_01.06.01",
+      "section_code": "ISF_01.06",
+      "zone_code": "ISF_01",
+      "name": "System Compliance Document",
+      "tmf_artifact": "10.04.03 Validation Documentation",
+      "sort_order": 21
+    },
+    {
+      "code": "ISF_02.01.01",
+      "section_code": "ISF_02.01",
+      "zone_code": "ISF_02",
+      "name": "Template Recruitment Document",
+      "tmf_artifact": "02.02.06 Advertisements for Subject Recruitment",
+      "sort_order": 22
+    },
+    {
+      "code": "ISF_02.02.01",
+      "section_code": "ISF_02.02",
+      "zone_code": "ISF_02",
+      "name": "Trial Team Details",
+      "tmf_artifact": "01.02.01 Trial Team Details",
+      "sort_order": 23
+    },
+    {
+      "code": "ISF_02.03.01",
+      "section_code": "ISF_02.03",
+      "zone_code": "ISF_02",
+      "name": "Investigator's Brochure",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 24
+    },
+    {
+      "code": "ISF_02.03.02",
+      "section_code": "ISF_02.03",
+      "zone_code": "ISF_02",
+      "name": "Marketed Product Material",
+      "tmf_artifact": "02.01.11 Marketed Product Material",
+      "sort_order": 25
+    },
+    {
+      "code": "ISF_02.04.01",
+      "section_code": "ISF_02.04",
+      "zone_code": "ISF_02",
+      "name": "Protocol",
+      "tmf_artifact": "02.01.02 Protocol",
+      "sort_order": 26
+    },
+    {
+      "code": "ISF_02.04.02",
+      "section_code": "ISF_02.04",
+      "zone_code": "ISF_02",
+      "name": "Protocol Amendment",
+      "tmf_artifact": "02.01.04 Protocol Amendment",
+      "sort_order": 27
+    },
+    {
+      "code": "ISF_02.04.03",
+      "section_code": "ISF_02.04",
+      "zone_code": "ISF_02",
+      "name": "Protocol Clarification",
+      "tmf_artifact": "02.01.04 Protocol Amendment",
+      "sort_order": 28
+    },
+    {
+      "code": "ISF_02.04.04",
+      "section_code": "ISF_02.04",
+      "zone_code": "ISF_02",
+      "name": "Protocol Synopsis",
+      "tmf_artifact": "02.01.03 Protocol Synopsis",
+      "sort_order": 29
+    },
+    {
+      "code": "ISF_02.05.01",
+      "section_code": "ISF_02.05",
+      "zone_code": "ISF_02",
+      "name": "Investigators Meeting Material",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 30
+    },
+    {
+      "code": "ISF_02.05.02",
+      "section_code": "ISF_02.05",
+      "zone_code": "ISF_02",
+      "name": "Other Meeting Material",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 31
+    },
+    {
+      "code": "ISF_02.06.01",
+      "section_code": "ISF_02.06",
+      "zone_code": "ISF_02",
+      "name": "Clinical Study Report",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 32
+    },
+    {
+      "code": "ISF_03.01.01",
+      "section_code": "ISF_03.01",
+      "zone_code": "ISF_03",
+      "name": "Participant Identification Log",
+      "tmf_artifact": "05.04.10 Subject Identification Log",
+      "sort_order": 33
+    },
+    {
+      "code": "ISF_03.01.02",
+      "section_code": "ISF_03.01",
+      "zone_code": "ISF_03",
+      "name": "Participant Log",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 34
+    },
+    {
+      "code": "ISF_03.02.01",
+      "section_code": "ISF_03.02",
+      "zone_code": "ISF_03",
+      "name": "Signed ICF",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 35
+    },
+    {
+      "code": "ISF_03.02.02",
+      "section_code": "ISF_03.02",
+      "zone_code": "ISF_03",
+      "name": "Source Data",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 36
+    },
+    {
+      "code": "ISF_03.03.01",
+      "section_code": "ISF_03.03",
+      "zone_code": "ISF_03",
+      "name": "Blank ICF",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 37
+    },
+    {
+      "code": "ISF_03.03.02",
+      "section_code": "ISF_03.03",
+      "zone_code": "ISF_03",
+      "name": "Participant Reported Outcome Data",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 38
+    },
+    {
+      "code": "ISF_03.04.01",
+      "section_code": "ISF_03.04",
+      "zone_code": "ISF_03",
+      "name": "Other Information Given to Participants",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 39
+    },
+    {
+      "code": "ISF_04.01.01",
+      "section_code": "ISF_04.01",
+      "zone_code": "ISF_04",
+      "name": "Regulatory Authority Decision",
+      "tmf_artifact": "03.01.02 Regulatory Authority Decision",
+      "sort_order": 40
+    },
+    {
+      "code": "ISF_04.02.01",
+      "section_code": "ISF_04.02",
+      "zone_code": "ISF_04",
+      "name": "Regulatory Submission",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 41
+    },
+    {
+      "code": "ISF_04.03.01",
+      "section_code": "ISF_04.03",
+      "zone_code": "ISF_04",
+      "name": "Relevant Communications",
+      "tmf_artifact": "03.04.01 Relevant Communications",
+      "sort_order": 42
+    },
+    {
+      "code": "ISF_05.01.01",
+      "section_code": "ISF_05.01",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Compliance Document",
+      "tmf_artifact": "04.01.05 IRB or IEC Compliance Documentation",
+      "sort_order": 43
+    },
+    {
+      "code": "ISF_05.01.02",
+      "section_code": "ISF_05.01",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Composition Document",
+      "tmf_artifact": "04.01.03 IRB or IEC Composition",
+      "sort_order": 44
+    },
+    {
+      "code": "ISF_05.01.03",
+      "section_code": "ISF_05.01",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Non-Voting Status Document",
+      "tmf_artifact": "04.01.04 IRB or IEC Documentation of Non Voting Status",
+      "sort_order": 45
+    },
+    {
+      "code": "ISF_05.02.01",
+      "section_code": "ISF_05.02",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Decision",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 46
+    },
+    {
+      "code": "ISF_05.03.01",
+      "section_code": "ISF_05.03",
+      "zone_code": "ISF_05",
+      "name": "IRB or IEC Submission",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 47
+    },
+    {
+      "code": "ISF_05.04.01",
+      "section_code": "ISF_05.04",
+      "zone_code": "ISF_05",
+      "name": "Import or Export Documentation",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 48
+    },
+    {
+      "code": "ISF_05.05.01",
+      "section_code": "ISF_05.05",
+      "zone_code": "ISF_05",
+      "name": "Relevant Communications",
+      "tmf_artifact": "04.04.01 Relevant Communications",
+      "sort_order": 49
+    },
+    {
+      "code": "ISF_06.01.01",
+      "section_code": "ISF_06.01",
+      "zone_code": "ISF_06",
+      "name": "Other Committee Submission",
+      "tmf_artifact": "04.02.01 Other Submissions",
+      "sort_order": 50
+    },
+    {
+      "code": "ISF_06.02.01",
+      "section_code": "ISF_06.02",
+      "zone_code": "ISF_06",
+      "name": "Other Committee Decision",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 51
+    },
+    {
+      "code": "ISF_06.03.01",
+      "section_code": "ISF_06.03",
+      "zone_code": "ISF_06",
+      "name": "Relevant Communications",
+      "tmf_artifact": null,
+      "sort_order": 52
+    },
+    {
+      "code": "ISF_07.01.01",
+      "section_code": "ISF_07.01",
+      "zone_code": "ISF_07",
+      "name": "Site Contact Details",
+      "tmf_artifact": "05.01.01 Site Contact Details",
+      "sort_order": 53
+    },
+    {
+      "code": "ISF_07.02.01",
+      "section_code": "ISF_07.02",
+      "zone_code": "ISF_07",
+      "name": "Insurance",
+      "tmf_artifact": "02.01.06 Insurance",
+      "sort_order": 54
+    },
+    {
+      "code": "ISF_07.03.01",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Acceptance of Investigator Brochure",
+      "tmf_artifact": "05.02.01 Acceptance of Investigator Brochure",
+      "sort_order": 55
+    },
+    {
+      "code": "ISF_07.03.02",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Clinical Trial Agreement",
+      "tmf_artifact": "05.01.12 Clinical Trial Agreement",
+      "sort_order": 56
+    },
+    {
+      "code": "ISF_07.03.03",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Confidentiality Agreement",
+      "tmf_artifact": "05.01.02 Confidentiality Agreement",
+      "sort_order": 57
+    },
+    {
+      "code": "ISF_07.03.04",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Debarment Statement",
+      "tmf_artifact": "01.01.11 Debarment Statement",
+      "sort_order": 58
+    },
+    {
+      "code": "ISF_07.03.05",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Site Signature Sheet",
+      "tmf_artifact": "05.02.18 Site Signature Sheet",
+      "sort_order": 59
+    },
+    {
+      "code": "ISF_07.03.06",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Financial Disclosure Form",
+      "tmf_artifact": "05.02.10 Financial Disclosure Form",
+      "sort_order": 60
+    },
+    {
+      "code": "ISF_07.03.07",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Form FDA 1572 or Equivalent",
+      "tmf_artifact": "05.02.08 Form FDA 1572",
+      "sort_order": 61
+    },
+    {
+      "code": "ISF_07.03.08",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Investigator Agreement (Device)",
+      "tmf_artifact": "05.02.19 Investigators Agreement (Device)",
+      "sort_order": 62
+    },
+    {
+      "code": "ISF_07.03.09",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Data Privacy Agreement",
+      "tmf_artifact": "05.02.11 Data Privacy Agreement",
+      "sort_order": 63
+    },
+    {
+      "code": "ISF_07.03.10",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Data Sharing Agreement",
+      "tmf_artifact": null,
+      "sort_order": 64
+    },
+    {
+      "code": "ISF_07.03.11",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Protocol Amendment Signature Page",
+      "tmf_artifact": "05.02.03 Protocol Amendment Signature Page",
+      "sort_order": 65
+    },
+    {
+      "code": "ISF_07.03.12",
+      "section_code": "ISF_07.03",
+      "zone_code": "ISF_07",
+      "name": "Protocol Signature Page",
+      "tmf_artifact": "05.02.02 Protocol Signature Page",
+      "sort_order": 66
+    },
+    {
+      "code": "ISF_07.04.01",
+      "section_code": "ISF_07.04",
+      "zone_code": "ISF_07",
+      "name": "Other Financial Agreement",
+      "tmf_artifact": "05.02.14 Other Financial Agreements",
+      "sort_order": 67
+    },
+    {
+      "code": "ISF_07.04.02",
+      "section_code": "ISF_07.04",
+      "zone_code": "ISF_07",
+      "name": "Other Financial Document",
+      "tmf_artifact": null,
+      "sort_order": 68
+    },
+    {
+      "code": "ISF_07.05.01",
+      "section_code": "ISF_07.05",
+      "zone_code": "ISF_07",
+      "name": "Principal Investigator Curriculum Vitae",
+      "tmf_artifact": "05.02.04 Principal Investigator Curriculum Vitae",
+      "sort_order": 69
+    },
+    {
+      "code": "ISF_07.05.02",
+      "section_code": "ISF_07.05",
+      "zone_code": "ISF_07",
+      "name": "Sub-Investigator Curriculum Vitae",
+      "tmf_artifact": "05.02.05 Sub Investigator Curriculum Vitae",
+      "sort_order": 70
+    },
+    {
+      "code": "ISF_07.05.03",
+      "section_code": "ISF_07.05",
+      "zone_code": "ISF_07",
+      "name": "Other Curriculum Vitae",
+      "tmf_artifact": "05.02.06 Other Curriculum Vitae",
+      "sort_order": 71
+    },
+    {
+      "code": "ISF_07.06.01",
+      "section_code": "ISF_07.06",
+      "zone_code": "ISF_07",
+      "name": "Site Staff Qualification Supporting Information",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 72
+    },
+    {
+      "code": "ISF_07.07.01",
+      "section_code": "ISF_07.07",
+      "zone_code": "ISF_07",
+      "name": "Site Evidence of Training",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 73
+    },
+    {
+      "code": "ISF_08.01.01",
+      "section_code": "ISF_08.01",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Accountability Documentation",
+      "tmf_artifact": "06.01.05 IP Accountability Documentation",
+      "sort_order": 74
+    },
+    {
+      "code": "ISF_08.01.02",
+      "section_code": "ISF_08.01",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Certificate of Destruction",
+      "tmf_artifact": "06.01.11 IP Certificate of Destruction",
+      "sort_order": 75
+    },
+    {
+      "code": "ISF_08.02.01",
+      "section_code": "ISF_08.02",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Allocation",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 76
+    },
+    {
+      "code": "ISF_08.02.02",
+      "section_code": "ISF_08.02",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Emergency Decoding Authorization",
+      "tmf_artifact": "06.03.03 IP Treatment Decoding Documentation",
+      "sort_order": 77
+    },
+    {
+      "code": "ISF_08.03.01",
+      "section_code": "ISF_08.03",
+      "zone_code": "ISF_08",
+      "name": "IP or Device GMP Certification",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 78
+    },
+    {
+      "code": "ISF_08.03.02",
+      "section_code": "ISF_08.03",
+      "zone_code": "ISF_08",
+      "name": "IP or Device QP (Qualified Person) Certification",
+      "tmf_artifact": "06.02.01 QP (Qualified Person) Certification",
+      "sort_order": 79
+    },
+    {
+      "code": "ISF_08.04.01",
+      "section_code": "ISF_08.04",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Re-labeling Documentation",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 80
+    },
+    {
+      "code": "ISF_08.04.02",
+      "section_code": "ISF_08.04",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Sample Label",
+      "tmf_artifact": "06.01.03 IP Sample Label",
+      "sort_order": 81
+    },
+    {
+      "code": "ISF_08.05.01",
+      "section_code": "ISF_08.05",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Maintenance Logs",
+      "tmf_artifact": "06.04.03 Maintenance Logs",
+      "sort_order": 82
+    },
+    {
+      "code": "ISF_08.06.01",
+      "section_code": "ISF_08.06",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Quality Complaint Form",
+      "tmf_artifact": "06.01.09 IP Quality Complaint Form",
+      "sort_order": 83
+    },
+    {
+      "code": "ISF_08.06.02",
+      "section_code": "ISF_08.06",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Recall Documentation",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 84
+    },
+    {
+      "code": "ISF_08.07.01",
+      "section_code": "ISF_08.07",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Shipment Documentation",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 85
+    },
+    {
+      "code": "ISF_08.08.01",
+      "section_code": "ISF_08.08",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Stability Document",
+      "tmf_artifact": "06.01.12 IP Retest and Expiry Documentation",
+      "sort_order": 86
+    },
+    {
+      "code": "ISF_08.09.01",
+      "section_code": "ISF_08.09",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Storage Condition Documentation",
+      "tmf_artifact": "06.04.01 IP Storage Condition Documentation",
+      "sort_order": 87
+    },
+    {
+      "code": "ISF_08.09.02",
+      "section_code": "ISF_08.09",
+      "zone_code": "ISF_08",
+      "name": "IP or Device Storage Condition Excursion Documentation",
+      "tmf_artifact": "06.04.02 IP Storage Condition Excursion Documentation",
+      "sort_order": 88
+    },
+    {
+      "code": "ISF_08.10.01",
+      "section_code": "ISF_08.10",
+      "zone_code": "ISF_08",
+      "name": "Relevant Communications",
+      "tmf_artifact": "06.07.01 Relevant Communications",
+      "sort_order": 89
+    },
+    {
+      "code": "ISF_09.01.01",
+      "section_code": "ISF_09.01",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Shipment Documentation",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 90
+    },
+    {
+      "code": "ISF_09.01.02",
+      "section_code": "ISF_09.01",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Return Documentation",
+      "tmf_artifact": "06.05.03 Non-IP Return Documentation",
+      "sort_order": 91
+    },
+    {
+      "code": "ISF_09.02.01",
+      "section_code": "ISF_09.02",
+      "zone_code": "ISF_09",
+      "name": "Trial Supply Storage Documentation",
+      "tmf_artifact": "06.05.04 Non-IP Storage Documentation",
+      "sort_order": 92
+    },
+    {
+      "code": "ISF_09.03.01",
+      "section_code": "ISF_09.03",
+      "zone_code": "ISF_09",
+      "name": "Relevant Communications",
+      "tmf_artifact": "06.07.01 Relevant Communications",
+      "sort_order": 93
+    },
+    {
+      "code": "ISF_10.01.01",
+      "section_code": "ISF_10.01",
+      "zone_code": "ISF_10",
+      "name": "Supply Import Documentation",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 94
+    },
+    {
+      "code": "ISF_10.01.02",
+      "section_code": "ISF_10.01",
+      "zone_code": "ISF_10",
+      "name": "Sample Import or Export Documentation",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 95
+    },
+    {
+      "code": "ISF_10.02.01",
+      "section_code": "ISF_10.02",
+      "zone_code": "ISF_10",
+      "name": "Normal Ranges",
+      "tmf_artifact": "08.01.04 Normal Ranges",
+      "sort_order": 96
+    },
+    {
+      "code": "ISF_10.03.01",
+      "section_code": "ISF_10.03",
+      "zone_code": "ISF_10",
+      "name": "Facility Certification or Accreditation",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 97
+    },
+    {
+      "code": "ISF_10.03.02",
+      "section_code": "ISF_10.03",
+      "zone_code": "ISF_10",
+      "name": "Head of Facility Curriculum Vitae",
+      "tmf_artifact": "08.01.07 Head of Facility Curriculum Vitae",
+      "sort_order": 98
+    },
+    {
+      "code": "ISF_10.04.01",
+      "section_code": "ISF_10.04",
+      "zone_code": "ISF_10",
+      "name": "Record of Retained Samples",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 99
+    },
+    {
+      "code": "ISF_10.05.01",
+      "section_code": "ISF_10.05",
+      "zone_code": "ISF_10",
+      "name": "Results Documentation",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 100
+    },
+    {
+      "code": "ISF_10.06.01",
+      "section_code": "ISF_10.06",
+      "zone_code": "ISF_10",
+      "name": "Sample Storage Condition Log",
+      "tmf_artifact": "08.02.03 Sample Storage Condition Log",
+      "sort_order": 101
+    },
+    {
+      "code": "ISF_10.07.01",
+      "section_code": "ISF_10.07",
+      "zone_code": "ISF_10",
+      "name": "Other Testing Facility Document",
+      "tmf_artifact": null,
+      "sort_order": 102
+    },
+    {
+      "code": "ISF_10.08.01",
+      "section_code": "ISF_10.08",
+      "zone_code": "ISF_10",
+      "name": "Relevant Communications",
+      "tmf_artifact": "08.03.01 Relevant Communications",
+      "sort_order": 103
+    },
+    {
+      "code": "ISF_11.01.01",
+      "section_code": "ISF_11.01",
+      "zone_code": "ISF_11",
+      "name": "Monitoring Log",
+      "tmf_artifact": "05.04.04 Visit Log",
+      "sort_order": 104
+    },
+    {
+      "code": "ISF_11.02.01",
+      "section_code": "ISF_11.02",
+      "zone_code": "ISF_11",
+      "name": "Pre Trial Monitoring Report",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 105
+    },
+    {
+      "code": "ISF_11.03.01",
+      "section_code": "ISF_11.03",
+      "zone_code": "ISF_11",
+      "name": "Trial Initiation Monitoring Report",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 106
+    },
+    {
+      "code": "ISF_11.04.01",
+      "section_code": "ISF_11.04",
+      "zone_code": "ISF_11",
+      "name": "Monitoring Visit Report",
+      "tmf_artifact": "05.04.03 Monitoring Visit Report",
+      "sort_order": 107
+    },
+    {
+      "code": "ISF_11.05.01",
+      "section_code": "ISF_11.05",
+      "zone_code": "ISF_11",
+      "name": "Final Trial Close Out Monitoring Report",
+      "tmf_artifact": "05.04.08 Final Trial Close Out Monitoring Report",
+      "sort_order": 108
+    },
+    {
+      "code": "ISF_11.06.01",
+      "section_code": "ISF_11.06",
+      "zone_code": "ISF_11",
+      "name": "Additional Monitoring Activity",
+      "tmf_artifact": "05.04.05 Additional Monitoring Activity",
+      "sort_order": 109
+    },
+    {
+      "code": "ISF_12.01.01",
+      "section_code": "ISF_12.01",
+      "zone_code": "ISF_12",
+      "name": "Site Safety Report",
+      "tmf_artifact": null,
+      "sort_order": 110
+    },
+    {
+      "code": "ISF_12.02.01",
+      "section_code": "ISF_12.02",
+      "zone_code": "ISF_12",
+      "name": "Expedited Sponsor Safety Report",
+      "tmf_artifact": "07.02.01 Expedited Safety Report",
+      "sort_order": 111
+    },
+    {
+      "code": "ISF_12.02.02",
+      "section_code": "ISF_12.02",
+      "zone_code": "ISF_12",
+      "name": "Notification to Investigators of Safety Information",
+      "tmf_artifact": "05.04.09 Notification to Investigators of Safety Information",
+      "sort_order": 112
+    },
+    {
+      "code": "ISF_12.02.03",
+      "section_code": "ISF_12.02",
+      "zone_code": "ISF_12",
+      "name": "Pharmacovigilance Database Line Listing",
+      "tmf_artifact": "07.01.02 Pharmacovigilance Database Line Listing",
+      "sort_order": 113
+    },
+    {
+      "code": "ISF_12.03.01",
+      "section_code": "ISF_12.03",
+      "zone_code": "ISF_12",
+      "name": "Data and Safety Monitoring Report",
+      "tmf_artifact": null,
+      "sort_order": 114
+    },
+    {
+      "code": "ISF_12.04.01",
+      "section_code": "ISF_12.04",
+      "zone_code": "ISF_12",
+      "name": "Relevant Communications",
+      "tmf_artifact": "07.03.01 Relevant Communications",
+      "sort_order": 115
+    },
+    {
+      "code": "ISF_13.01.01",
+      "section_code": "ISF_13.01",
+      "zone_code": "ISF_13",
+      "name": "Protocol Deviations",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 116
+    },
+    {
+      "code": "ISF_13.02.01",
+      "section_code": "ISF_13.02",
+      "zone_code": "ISF_13",
+      "name": "System Account Management",
+      "tmf_artifact": "10.04.01 System Account Management",
+      "sort_order": 117
+    },
+    {
+      "code": "ISF_13.03.01",
+      "section_code": "ISF_13.03",
+      "zone_code": "ISF_13",
+      "name": "Data Clarification Document",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 118
+    },
+    {
+      "code": "ISF_13.03.02",
+      "section_code": "ISF_13.03",
+      "zone_code": "ISF_13",
+      "name": "Documentation of Corrections to Entered Data",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 119
+    },
+    {
+      "code": "ISF_13.03.03",
+      "section_code": "ISF_13.03",
+      "zone_code": "ISF_13",
+      "name": "Final Participant Data",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 120
+    },
+    {
+      "code": "ISF_13.04.01",
+      "section_code": "ISF_13.04",
+      "zone_code": "ISF_13",
+      "name": "Unblinding Document",
+      "tmf_artifact": "11.02.06 End of Trial or Interim Unblinding",
+      "sort_order": 121
+    },
+    {
+      "code": "ISF_14.01.01",
+      "section_code": "ISF_14.01",
+      "zone_code": "ISF_14",
+      "name": "Relevant Communication",
+      "tmf_artifact": "Varied",
+      "sort_order": 122
+    },
+    {
+      "code": "ISF_14.02.01",
+      "section_code": "ISF_14.02",
+      "zone_code": "ISF_14",
+      "name": "Filenote",
+      "tmf_artifact": "Varied",
+      "sort_order": 123
+    }
+  ],
+  "subartifacts": [
+    {
+      "code": "ISF_01.01.01-01",
+      "artifact_code": "ISF_01.01.01",
+      "name": "ISF/eISF Index",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 1
+    },
+    {
+      "code": "ISF_01.01.01-02",
+      "artifact_code": "ISF_01.01.01",
+      "name": "ISF Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 2
+    },
+    {
+      "code": "ISF_01.01.01-03",
+      "artifact_code": "ISF_01.01.01",
+      "name": "ISF Table of Contents",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 3
+    },
+    {
+      "code": "ISF_01.02.01-01",
+      "artifact_code": "ISF_01.02.01",
+      "name": "Technical Capabilities Questionnaire",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.01.03 Feasibility Documentation",
+      "sort_order": 4
+    },
+    {
+      "code": "ISF_01.02.01-02",
+      "artifact_code": "ISF_01.02.01",
+      "name": "Feasibility Documentation",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.01.03 Feasibility Documentation",
+      "sort_order": 5
+    },
+    {
+      "code": "ISF_01.02.01-03",
+      "artifact_code": "ISF_01.02.01",
+      "name": "Site Selection Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.01.03 Feasibility Documentation",
+      "sort_order": 6
+    },
+    {
+      "code": "ISF_01.03.01-01",
+      "artifact_code": "ISF_01.03.01",
+      "name": "Site Activation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.17 IP Site Release Documentation",
+      "sort_order": 7
+    },
+    {
+      "code": "ISF_01.03.01-02",
+      "artifact_code": "ISF_01.03.01",
+      "name": "Site Green Light Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.17 IP Site Release Documentation",
+      "sort_order": 8
+    },
+    {
+      "code": "ISF_01.04.01-01",
+      "artifact_code": "ISF_01.04.01",
+      "name": "Recruiting Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.06 Recruitment Plan",
+      "sort_order": 9
+    },
+    {
+      "code": "ISF_01.04.01-02",
+      "artifact_code": "ISF_01.04.01",
+      "name": "Recruiting Progress",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.06 Recruitment Plan",
+      "sort_order": 10
+    },
+    {
+      "code": "ISF_01.05.01-01",
+      "artifact_code": "ISF_01.05.01",
+      "name": "Informed Consent Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 11
+    },
+    {
+      "code": "ISF_01.05.02-01",
+      "artifact_code": "ISF_01.05.02",
+      "name": "IP Manual",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 12
+    },
+    {
+      "code": "ISF_01.05.02-02",
+      "artifact_code": "ISF_01.05.02",
+      "name": "IP Directions for Use",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 13
+    },
+    {
+      "code": "ISF_01.05.02-03",
+      "artifact_code": "ISF_01.05.02",
+      "name": "Device User Manual",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 14
+    },
+    {
+      "code": "ISF_01.05.02-04",
+      "artifact_code": "ISF_01.05.02",
+      "name": "Pharmacy Manual",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 15
+    },
+    {
+      "code": "ISF_01.05.02-05",
+      "artifact_code": "ISF_01.05.02",
+      "name": "IP Instructions for Handling",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 16
+    },
+    {
+      "code": "ISF_01.05.02-06",
+      "artifact_code": "ISF_01.05.02",
+      "name": "Supply Chain Pathway Plan",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.02 IP Instructions for Handling",
+      "sort_order": 17
+    },
+    {
+      "code": "ISF_01.05.03-01",
+      "artifact_code": "ISF_01.05.03",
+      "name": "IP or Device Labeling Plan",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 18
+    },
+    {
+      "code": "ISF_01.05.04-01",
+      "artifact_code": "ISF_01.05.04",
+      "name": "IP or Device Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.06 IP Transfer Documentation",
+      "sort_order": 19
+    },
+    {
+      "code": "ISF_01.05.04-02",
+      "artifact_code": "ISF_01.05.04",
+      "name": "IP or Device Transfer Plan",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.06 IP Transfer Documentation",
+      "sort_order": 20
+    },
+    {
+      "code": "ISF_01.05.05-01",
+      "artifact_code": "ISF_01.05.05",
+      "name": "IP or Device Recall Plan",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 21
+    },
+    {
+      "code": "ISF_01.05.06-01",
+      "artifact_code": "ISF_01.05.06",
+      "name": "Unblinding Plan",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.02 IP Unblinding Plan",
+      "sort_order": 22
+    },
+    {
+      "code": "ISF_01.05.07-01",
+      "artifact_code": "ISF_01.05.07",
+      "name": "IRT Manual",
+      "inclusion": "Core",
+      "tmf_artifact": "06.06.04 IRT User Manual",
+      "sort_order": 23
+    },
+    {
+      "code": "ISF_01.05.07-02",
+      "artifact_code": "ISF_01.05.07",
+      "name": "IRT Quick Reference Guide",
+      "inclusion": "Core",
+      "tmf_artifact": "06.06.04 IRT User Manual",
+      "sort_order": 24
+    },
+    {
+      "code": "ISF_01.05.08-01",
+      "artifact_code": "ISF_01.05.08",
+      "name": "Non-IP Supply Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.01 Non-IP Supply Plan",
+      "sort_order": 25
+    },
+    {
+      "code": "ISF_01.05.08-02",
+      "artifact_code": "ISF_01.05.08",
+      "name": "Trial Supply Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.01 Non-IP Supply Plan",
+      "sort_order": 26
+    },
+    {
+      "code": "ISF_01.05.09-01",
+      "artifact_code": "ISF_01.05.09",
+      "name": "Operating Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.05 Operational Procedure Manual",
+      "sort_order": 27
+    },
+    {
+      "code": "ISF_01.05.09-02",
+      "artifact_code": "ISF_01.05.09",
+      "name": "Quick Reference Guide",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.05 Operational Procedure Manual",
+      "sort_order": 28
+    },
+    {
+      "code": "ISF_01.05.10-01",
+      "artifact_code": "ISF_01.05.10",
+      "name": "Other Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 29
+    },
+    {
+      "code": "ISF_01.05.11-01",
+      "artifact_code": "ISF_01.05.11",
+      "name": "DSM Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 30
+    },
+    {
+      "code": "ISF_01.05.11-02",
+      "artifact_code": "ISF_01.05.11",
+      "name": "Safety Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 31
+    },
+    {
+      "code": "ISF_01.05.11-03",
+      "artifact_code": "ISF_01.05.11",
+      "name": "Reportable New Information (RNI) Criteria",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 32
+    },
+    {
+      "code": "ISF_01.05.12-01",
+      "artifact_code": "ISF_01.05.12",
+      "name": "Site Operational Procedures TOC",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 33
+    },
+    {
+      "code": "ISF_01.05.12-02",
+      "artifact_code": "ISF_01.05.12",
+      "name": "Site Operating Procedure",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 34
+    },
+    {
+      "code": "ISF_01.05.12-03",
+      "artifact_code": "ISF_01.05.12",
+      "name": "Site SOP",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 35
+    },
+    {
+      "code": "ISF_01.05.12-04",
+      "artifact_code": "ISF_01.05.12",
+      "name": "Site Policy",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 36
+    },
+    {
+      "code": "ISF_01.05.13-01",
+      "artifact_code": "ISF_01.05.13",
+      "name": "Imaging Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 37
+    },
+    {
+      "code": "ISF_01.05.13-02",
+      "artifact_code": "ISF_01.05.13",
+      "name": "Laboratory Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 38
+    },
+    {
+      "code": "ISF_01.05.13-03",
+      "artifact_code": "ISF_01.05.13",
+      "name": "Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 39
+    },
+    {
+      "code": "ISF_01.05.13-04",
+      "artifact_code": "ISF_01.05.13",
+      "name": "Other Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 40
+    },
+    {
+      "code": "ISF_01.05.13-05",
+      "artifact_code": "ISF_01.05.13",
+      "name": "Testing Manual",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.05 Manual",
+      "sort_order": 41
+    },
+    {
+      "code": "ISF_01.05.14-01",
+      "artifact_code": "ISF_01.05.14",
+      "name": "Source Data Agreement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.02 Source Data Verification",
+      "sort_order": 42
+    },
+    {
+      "code": "ISF_01.05.15-01",
+      "artifact_code": "ISF_01.05.15",
+      "name": "Data Entry Guideline",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.01 CRF Completion Requirements",
+      "sort_order": 43
+    },
+    {
+      "code": "ISF_01.05.15-02",
+      "artifact_code": "ISF_01.05.15",
+      "name": "CRF Completion Reference",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.01 CRF Completion Requirements",
+      "sort_order": 44
+    },
+    {
+      "code": "ISF_01.05.16-01",
+      "artifact_code": "ISF_01.05.16",
+      "name": "CRF Summary of Pages",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.07 Sample Case Report Form",
+      "sort_order": 45
+    },
+    {
+      "code": "ISF_01.05.16-02",
+      "artifact_code": "ISF_01.05.16",
+      "name": "Sample Case Report Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.07 Sample Case Report Form",
+      "sort_order": 46
+    },
+    {
+      "code": "ISF_01.05.16-03",
+      "artifact_code": "ISF_01.05.16",
+      "name": "SAE Form Template",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 47
+    },
+    {
+      "code": "ISF_01.05.16-04",
+      "artifact_code": "ISF_01.05.16",
+      "name": "Other Form Template",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 48
+    },
+    {
+      "code": "ISF_01.06.01-01",
+      "artifact_code": "ISF_01.06.01",
+      "name": "System Compliance Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "10.04.03 Validation Documentation",
+      "sort_order": 49
+    },
+    {
+      "code": "ISF_01.06.01-02",
+      "artifact_code": "ISF_01.06.01",
+      "name": "Electronic Signature Authorization Form",
+      "inclusion": "Recommended",
+      "tmf_artifact": "10.04.03 Validation Documentation",
+      "sort_order": 50
+    },
+    {
+      "code": "ISF_02.01.01-01",
+      "artifact_code": "ISF_02.01.01",
+      "name": "Advertisements for Participant Recruitment",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.06 Advertisements for Subject Recruitment",
+      "sort_order": 51
+    },
+    {
+      "code": "ISF_02.01.01-02",
+      "artifact_code": "ISF_02.01.01",
+      "name": "Other Recruitment Material",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.06 Advertisements for Subject Recruitment",
+      "sort_order": 52
+    },
+    {
+      "code": "ISF_02.01.01-03",
+      "artifact_code": "ISF_02.01.01",
+      "name": "Recruitment Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.06 Advertisements for Subject Recruitment",
+      "sort_order": 53
+    },
+    {
+      "code": "ISF_02.02.01-01",
+      "artifact_code": "ISF_02.02.01",
+      "name": "Sponsor/CRO Contact Details",
+      "inclusion": "Core",
+      "tmf_artifact": "01.02.01 Trial Team Details",
+      "sort_order": 54
+    },
+    {
+      "code": "ISF_02.02.01-02",
+      "artifact_code": "ISF_02.02.01",
+      "name": "Trial Team Details",
+      "inclusion": "Core",
+      "tmf_artifact": "01.02.01 Trial Team Details",
+      "sort_order": 55
+    },
+    {
+      "code": "ISF_02.03.01-01",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Investigational Medicinal Product Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 56
+    },
+    {
+      "code": "ISF_02.03.01-02",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Investigator's Brochure",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 57
+    },
+    {
+      "code": "ISF_02.03.01-03",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Investigator's Brochure Addendum",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 58
+    },
+    {
+      "code": "ISF_02.03.01-04",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Investigator's Brochure Extension",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 59
+    },
+    {
+      "code": "ISF_02.03.01-05",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Investigator's Brochure Summary of Changes",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 60
+    },
+    {
+      "code": "ISF_02.03.01-06",
+      "artifact_code": "ISF_02.03.01",
+      "name": "Report of Prior Investigations",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.01 Investigator's Brochure",
+      "sort_order": 61
+    },
+    {
+      "code": "ISF_02.03.02-01",
+      "artifact_code": "ISF_02.03.02",
+      "name": "Marketed Product Material",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.11 Marketed Product Material",
+      "sort_order": 62
+    },
+    {
+      "code": "ISF_02.03.02-02",
+      "artifact_code": "ISF_02.03.02",
+      "name": "Package Insert",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.11 Marketed Product Material",
+      "sort_order": 63
+    },
+    {
+      "code": "ISF_02.03.02-03",
+      "artifact_code": "ISF_02.03.02",
+      "name": "Summary of Product Characteristics",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.11 Marketed Product Material",
+      "sort_order": 64
+    },
+    {
+      "code": "ISF_02.04.01-01",
+      "artifact_code": "ISF_02.04.01",
+      "name": "Protocol",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.02 Protocol",
+      "sort_order": 65
+    },
+    {
+      "code": "ISF_02.04.02-01",
+      "artifact_code": "ISF_02.04.02",
+      "name": "Protocol Amendment",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.04 Protocol Amendment",
+      "sort_order": 66
+    },
+    {
+      "code": "ISF_02.04.02-02",
+      "artifact_code": "ISF_02.04.02",
+      "name": "Protocol Summary of Changes",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.04 Protocol Amendment",
+      "sort_order": 67
+    },
+    {
+      "code": "ISF_02.04.03-01",
+      "artifact_code": "ISF_02.04.03",
+      "name": "Protocol Clarification",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.01.04 Protocol Amendment",
+      "sort_order": 68
+    },
+    {
+      "code": "ISF_02.04.04-01",
+      "artifact_code": "ISF_02.04.04",
+      "name": "Protocol Synopsis",
+      "inclusion": "Core",
+      "tmf_artifact": "02.01.03 Protocol Synopsis",
+      "sort_order": 69
+    },
+    {
+      "code": "ISF_02.05.01-01",
+      "artifact_code": "ISF_02.05.01",
+      "name": "Investigators Meeting Material",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 70
+    },
+    {
+      "code": "ISF_02.05.01-02",
+      "artifact_code": "ISF_02.05.01",
+      "name": "SIV or KOM Materials",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 71
+    },
+    {
+      "code": "ISF_02.05.01-03",
+      "artifact_code": "ISF_02.05.01",
+      "name": "Training Materials",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 72
+    },
+    {
+      "code": "ISF_02.05.01-04",
+      "artifact_code": "ISF_02.05.01",
+      "name": "Training Agenda",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 73
+    },
+    {
+      "code": "ISF_02.05.01-05",
+      "artifact_code": "ISF_02.05.01",
+      "name": "Training Attendance Sheet",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 74
+    },
+    {
+      "code": "ISF_02.05.01-06",
+      "artifact_code": "ISF_02.05.01",
+      "name": "Training Minutes",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 75
+    },
+    {
+      "code": "ISF_02.05.02-01",
+      "artifact_code": "ISF_02.05.02",
+      "name": "Other Meeting Material",
+      "inclusion": "Core",
+      "tmf_artifact": "01.04.03 Investigators Meeting Material",
+      "sort_order": 76
+    },
+    {
+      "code": "ISF_02.06.01-01",
+      "artifact_code": "ISF_02.06.01",
+      "name": "Clinical Investigation Report",
+      "inclusion": "Core",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 77
+    },
+    {
+      "code": "ISF_02.06.01-02",
+      "artifact_code": "ISF_02.06.01",
+      "name": "Clinical Study Report",
+      "inclusion": "Core",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 78
+    },
+    {
+      "code": "ISF_02.06.01-03",
+      "artifact_code": "ISF_02.06.01",
+      "name": "Clinical Study Report Synopsis",
+      "inclusion": "Core",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 79
+    },
+    {
+      "code": "ISF_02.06.01-04",
+      "artifact_code": "ISF_02.06.01",
+      "name": "Study Report",
+      "inclusion": "Core",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 80
+    },
+    {
+      "code": "ISF_02.06.01-05",
+      "artifact_code": "ISF_02.06.01",
+      "name": "Clinical Study Report Investigator Signature Page",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.03.01 Clinical Study Report",
+      "sort_order": 81
+    },
+    {
+      "code": "ISF_03.01.01-01",
+      "artifact_code": "ISF_03.01.01",
+      "name": "Participation Identification Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.10 Subject Identification Log",
+      "sort_order": 82
+    },
+    {
+      "code": "ISF_03.01.01-02",
+      "artifact_code": "ISF_03.01.01",
+      "name": "Subject Identification Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.10 Subject Identification Log",
+      "sort_order": 83
+    },
+    {
+      "code": "ISF_03.01.02-01",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Informed Consent Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 84
+    },
+    {
+      "code": "ISF_03.01.02-02",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Other Participant Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 85
+    },
+    {
+      "code": "ISF_03.01.02-03",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Eligibility Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 86
+    },
+    {
+      "code": "ISF_03.01.02-04",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Eligibility Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 87
+    },
+    {
+      "code": "ISF_03.01.02-05",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 88
+    },
+    {
+      "code": "ISF_03.01.02-06",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Pre-Screening Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 89
+    },
+    {
+      "code": "ISF_03.01.02-07",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Screening Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 90
+    },
+    {
+      "code": "ISF_03.01.02-08",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Participant Visit Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 91
+    },
+    {
+      "code": "ISF_03.01.02-09",
+      "artifact_code": "ISF_03.01.02",
+      "name": "Subject Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.01 Subject Log",
+      "sort_order": 92
+    },
+    {
+      "code": "ISF_03.02.01-01",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Child Assent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 93
+    },
+    {
+      "code": "ISF_03.02.01-02",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Consent to Release Information",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 94
+    },
+    {
+      "code": "ISF_03.02.01-03",
+      "artifact_code": "ISF_03.02.01",
+      "name": "ICF  Addendum",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 95
+    },
+    {
+      "code": "ISF_03.02.01-04",
+      "artifact_code": "ISF_03.02.01",
+      "name": "ICF Summary of Changes",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 96
+    },
+    {
+      "code": "ISF_03.02.01-05",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Informed Consent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 97
+    },
+    {
+      "code": "ISF_03.02.01-06",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Other Consent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 98
+    },
+    {
+      "code": "ISF_03.02.01-07",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Parent Permission Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 99
+    },
+    {
+      "code": "ISF_03.02.01-08",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Signed ICF",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 100
+    },
+    {
+      "code": "ISF_03.02.01-09",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Teen Assent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 101
+    },
+    {
+      "code": "ISF_03.02.01-10",
+      "artifact_code": "ISF_03.02.01",
+      "name": "Waiver Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 102
+    },
+    {
+      "code": "ISF_03.02.02-01",
+      "artifact_code": "ISF_03.02.02",
+      "name": "Final eConsent Data Extract",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 103
+    },
+    {
+      "code": "ISF_03.02.02-02",
+      "artifact_code": "ISF_03.02.02",
+      "name": "Source Data",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.11 Source Data",
+      "sort_order": 104
+    },
+    {
+      "code": "ISF_03.03.01-01",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Blank ICF",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 105
+    },
+    {
+      "code": "ISF_03.03.01-02",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Child Assent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 106
+    },
+    {
+      "code": "ISF_03.03.01-03",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Consent to Release Information",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 107
+    },
+    {
+      "code": "ISF_03.03.01-04",
+      "artifact_code": "ISF_03.03.01",
+      "name": "ICF  Addendum",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 108
+    },
+    {
+      "code": "ISF_03.03.01-05",
+      "artifact_code": "ISF_03.03.01",
+      "name": "ICF Summary of Changes",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 109
+    },
+    {
+      "code": "ISF_03.03.01-06",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Informed Consent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 110
+    },
+    {
+      "code": "ISF_03.03.01-07",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Other Consent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 111
+    },
+    {
+      "code": "ISF_03.03.01-08",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Parent Permission Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 112
+    },
+    {
+      "code": "ISF_03.03.01-09",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Teen Assent Form",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 113
+    },
+    {
+      "code": "ISF_03.03.01-10",
+      "artifact_code": "ISF_03.03.01",
+      "name": "Waiver Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.03  Informed Consent Form",
+      "sort_order": 114
+    },
+    {
+      "code": "ISF_03.03.02-01",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Blank Questionnaire",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 115
+    },
+    {
+      "code": "ISF_03.03.02-02",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Blank Diary",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 116
+    },
+    {
+      "code": "ISF_03.03.02-03",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Participant Diary",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 117
+    },
+    {
+      "code": "ISF_03.03.02-04",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Subject Diary",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 118
+    },
+    {
+      "code": "ISF_03.03.02-05",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Summary of Changes",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 119
+    },
+    {
+      "code": "ISF_03.03.02-06",
+      "artifact_code": "ISF_03.03.02",
+      "name": "Patient Reported Outcome Data",
+      "inclusion": "Core",
+      "tmf_artifact": "02.02.01 Subject Diary",
+      "sort_order": 120
+    },
+    {
+      "code": "ISF_03.04.01-01",
+      "artifact_code": "ISF_03.04.01",
+      "name": "Other Information Given to Subjects",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 121
+    },
+    {
+      "code": "ISF_03.04.01-02",
+      "artifact_code": "ISF_03.04.01",
+      "name": "Other Information Given to Participants",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 122
+    },
+    {
+      "code": "ISF_03.04.01-03",
+      "artifact_code": "ISF_03.04.01",
+      "name": "Other Participant Material",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 123
+    },
+    {
+      "code": "ISF_03.04.01-04",
+      "artifact_code": "ISF_03.04.01",
+      "name": "Subject Participation Card",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 124
+    },
+    {
+      "code": "ISF_03.04.01-05",
+      "artifact_code": "ISF_03.04.01",
+      "name": "Site Specific Recruitment Materials",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.02.07 Other Information Given to Subjects",
+      "sort_order": 125
+    },
+    {
+      "code": "ISF_04.01.01-01",
+      "artifact_code": "ISF_04.01.01",
+      "name": "Regulatory Authority Decision",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.02 Regulatory Authority Decision",
+      "sort_order": 126
+    },
+    {
+      "code": "ISF_04.02.01-01",
+      "artifact_code": "ISF_04.02.01",
+      "name": "Annual Report",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 127
+    },
+    {
+      "code": "ISF_04.02.01-02",
+      "artifact_code": "ISF_04.02.01",
+      "name": "IND Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 128
+    },
+    {
+      "code": "ISF_04.02.01-03",
+      "artifact_code": "ISF_04.02.01",
+      "name": "FDA 1571",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 129
+    },
+    {
+      "code": "ISF_04.02.01-04",
+      "artifact_code": "ISF_04.02.01",
+      "name": "FDA 3674",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 130
+    },
+    {
+      "code": "ISF_04.02.01-05",
+      "artifact_code": "ISF_04.02.01",
+      "name": "IDE Application",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 131
+    },
+    {
+      "code": "ISF_04.02.01-06",
+      "artifact_code": "ISF_04.02.01",
+      "name": "Regulatory Authority Submission",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 132
+    },
+    {
+      "code": "ISF_04.02.01-07",
+      "artifact_code": "ISF_04.02.01",
+      "name": "Regulatory Authority Response",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 133
+    },
+    {
+      "code": "ISF_04.02.01-08",
+      "artifact_code": "ISF_04.02.01",
+      "name": "Regulatory Submission",
+      "inclusion": "Core",
+      "tmf_artifact": "03.01.01 Regulatory Submission",
+      "sort_order": 134
+    },
+    {
+      "code": "ISF_04.03.01-01",
+      "artifact_code": "ISF_04.03.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "03.04.01 Relevant Communications",
+      "sort_order": 135
+    },
+    {
+      "code": "ISF_05.01.01-01",
+      "artifact_code": "ISF_05.01.01",
+      "name": "IRB or IEC Compliance Document",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.05 IRB or IEC Compliance Documentation",
+      "sort_order": 136
+    },
+    {
+      "code": "ISF_05.01.02-01",
+      "artifact_code": "ISF_05.01.02",
+      "name": "IRB or IEC Composition Document",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.03 IRB or IEC Composition",
+      "sort_order": 137
+    },
+    {
+      "code": "ISF_05.01.03-01",
+      "artifact_code": "ISF_05.01.03",
+      "name": "IRB or IEC Non-Voting Status Document",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.04 IRB or IEC Documentation of Non Voting Status",
+      "sort_order": 138
+    },
+    {
+      "code": "ISF_05.02.01-01",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Conditional Approval",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 139
+    },
+    {
+      "code": "ISF_05.02.01-02",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Ethics Approval",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 140
+    },
+    {
+      "code": "ISF_05.02.01-03",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Ethics Conditional Approval",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 141
+    },
+    {
+      "code": "ISF_05.02.01-04",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Ethics Decision",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 142
+    },
+    {
+      "code": "ISF_05.02.01-05",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Ethics Rejection",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 143
+    },
+    {
+      "code": "ISF_05.02.01-06",
+      "artifact_code": "ISF_05.02.01",
+      "name": "IRB or IEC Decision",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 144
+    },
+    {
+      "code": "ISF_05.02.01-07",
+      "artifact_code": "ISF_05.02.01",
+      "name": "List of Content Approved",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 145
+    },
+    {
+      "code": "ISF_05.02.01-08",
+      "artifact_code": "ISF_05.02.01",
+      "name": "Other Decisions",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.02 IRB or IEC Decision",
+      "sort_order": 146
+    },
+    {
+      "code": "ISF_05.03.01-01",
+      "artifact_code": "ISF_05.03.01",
+      "name": "Site IRB or IEC Package",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 147
+    },
+    {
+      "code": "ISF_05.03.01-02",
+      "artifact_code": "ISF_05.03.01",
+      "name": "Evidence of Distribution of Progress Report",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 148
+    },
+    {
+      "code": "ISF_05.03.01-03",
+      "artifact_code": "ISF_05.03.01",
+      "name": "IRB or IEC Progress Report",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 149
+    },
+    {
+      "code": "ISF_05.03.01-04",
+      "artifact_code": "ISF_05.03.01",
+      "name": "IRB or IEC Submission",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 150
+    },
+    {
+      "code": "ISF_05.03.01-05",
+      "artifact_code": "ISF_05.03.01",
+      "name": "Notification to IRB or IEC of Safety Information",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 151
+    },
+    {
+      "code": "ISF_05.03.01-06",
+      "artifact_code": "ISF_05.03.01",
+      "name": "IRB or IEC Notification of Site Closure",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 152
+    },
+    {
+      "code": "ISF_05.03.01-07",
+      "artifact_code": "ISF_05.03.01",
+      "name": "Other IRB or IEC Document",
+      "inclusion": "Core",
+      "tmf_artifact": "04.01.01 IRB or IEC Submission",
+      "sort_order": 153
+    },
+    {
+      "code": "ISF_05.04.01-01",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Import License",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 154
+    },
+    {
+      "code": "ISF_05.04.01-02",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Import or Export Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 155
+    },
+    {
+      "code": "ISF_05.04.01-03",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Export License",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 156
+    },
+    {
+      "code": "ISF_05.04.01-04",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Device Material Transfer Agreement",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 157
+    },
+    {
+      "code": "ISF_05.04.01-05",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Device Material Transfer Application",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 158
+    },
+    {
+      "code": "ISF_05.04.01-06",
+      "artifact_code": "ISF_05.04.01",
+      "name": "Device Material Transfer Justification",
+      "inclusion": "Core",
+      "tmf_artifact": "03.02.02 Import or Export Documentation",
+      "sort_order": 159
+    },
+    {
+      "code": "ISF_05.05.01-01",
+      "artifact_code": "ISF_05.05.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "04.04.01 Relevant Communications",
+      "sort_order": 160
+    },
+    {
+      "code": "ISF_06.01.01-01",
+      "artifact_code": "ISF_06.01.01",
+      "name": "Other Committee Submission",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.01 Other Submissions",
+      "sort_order": 161
+    },
+    {
+      "code": "ISF_06.02.01-01",
+      "artifact_code": "ISF_06.02.01",
+      "name": "Other Committee Approval",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 162
+    },
+    {
+      "code": "ISF_06.02.01-02",
+      "artifact_code": "ISF_06.02.01",
+      "name": "Other Conditional Approval",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 163
+    },
+    {
+      "code": "ISF_06.02.01-03",
+      "artifact_code": "ISF_06.02.01",
+      "name": "Other Committee Rejection",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 164
+    },
+    {
+      "code": "ISF_06.02.01-04",
+      "artifact_code": "ISF_06.02.01",
+      "name": "Other Committee Decision",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 165
+    },
+    {
+      "code": "ISF_06.02.01-05",
+      "artifact_code": "ISF_06.02.01",
+      "name": "Other Committee List of Content Approved",
+      "inclusion": "Recommended",
+      "tmf_artifact": "04.02.02 Other Approvals",
+      "sort_order": 166
+    },
+    {
+      "code": "ISF_06.03.01-01",
+      "artifact_code": "ISF_06.03.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 167
+    },
+    {
+      "code": "ISF_07.01.01-01",
+      "artifact_code": "ISF_07.01.01",
+      "name": "Clinical Trial Site Information Form",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.01.01 Site Contact Details",
+      "sort_order": 168
+    },
+    {
+      "code": "ISF_07.01.01-02",
+      "artifact_code": "ISF_07.01.01",
+      "name": "Site Contact Details",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.01.01 Site Contact Details",
+      "sort_order": 169
+    },
+    {
+      "code": "ISF_07.02.01-01",
+      "artifact_code": "ISF_07.02.01",
+      "name": "Evidence of Insurance",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.01.06 Insurance",
+      "sort_order": 170
+    },
+    {
+      "code": "ISF_07.02.01-02",
+      "artifact_code": "ISF_07.02.01",
+      "name": "Insurance",
+      "inclusion": "Recommended",
+      "tmf_artifact": "02.01.06 Insurance",
+      "sort_order": 171
+    },
+    {
+      "code": "ISF_07.03.01-01",
+      "artifact_code": "ISF_07.03.01",
+      "name": "Acceptance of Investigator Brochure",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.01 Acceptance of Investigator Brochure",
+      "sort_order": 172
+    },
+    {
+      "code": "ISF_07.03.01-02",
+      "artifact_code": "ISF_07.03.01",
+      "name": "Acknowledgement of IB",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.01 Acceptance of Investigator Brochure",
+      "sort_order": 173
+    },
+    {
+      "code": "ISF_07.03.01-03",
+      "artifact_code": "ISF_07.03.01",
+      "name": "Acknowledgement of Package Insert",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.01 Acceptance of Investigator Brochure",
+      "sort_order": 174
+    },
+    {
+      "code": "ISF_07.03.01-04",
+      "artifact_code": "ISF_07.03.01",
+      "name": "Acknowledgement of Summary of Product Characteristics",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.01 Acceptance of Investigator Brochure",
+      "sort_order": 175
+    },
+    {
+      "code": "ISF_07.03.02-01",
+      "artifact_code": "ISF_07.03.02",
+      "name": "Clinical Trial Agreement",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.12 Clinical Trial Agreement",
+      "sort_order": 176
+    },
+    {
+      "code": "ISF_07.03.02-02",
+      "artifact_code": "ISF_07.03.02",
+      "name": "Investigator Regulatory Agreement",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.12 Clinical Trial Agreement",
+      "sort_order": 177
+    },
+    {
+      "code": "ISF_07.03.02-03",
+      "artifact_code": "ISF_07.03.02",
+      "name": "Qualified Investigator Undertaking Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.12 Clinical Trial Agreement",
+      "sort_order": 178
+    },
+    {
+      "code": "ISF_07.03.02-04",
+      "artifact_code": "ISF_07.03.02",
+      "name": "Indemnity Agreement",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.12 Clinical Trial Agreement",
+      "sort_order": 179
+    },
+    {
+      "code": "ISF_07.03.03-01",
+      "artifact_code": "ISF_07.03.03",
+      "name": "Confidentiality Agreement",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.02 Confidentiality Agreement",
+      "sort_order": 180
+    },
+    {
+      "code": "ISF_07.03.04-01",
+      "artifact_code": "ISF_07.03.04",
+      "name": "Certification of Non-Debarment",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.11 Debarment Statement",
+      "sort_order": 181
+    },
+    {
+      "code": "ISF_07.03.04-02",
+      "artifact_code": "ISF_07.03.04",
+      "name": "Debarment Statement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "01.01.11 Debarment Statement",
+      "sort_order": 182
+    },
+    {
+      "code": "ISF_07.03.05-01",
+      "artifact_code": "ISF_07.03.05",
+      "name": "Delegation of Authority",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.18 Site Signature Sheet",
+      "sort_order": 183
+    },
+    {
+      "code": "ISF_07.03.05-02",
+      "artifact_code": "ISF_07.03.05",
+      "name": "Site Signature Sheet",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.18 Site Signature Sheet",
+      "sort_order": 184
+    },
+    {
+      "code": "ISF_07.03.05-03",
+      "artifact_code": "ISF_07.03.05",
+      "name": "Electronic DOA Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.18 Site Signature Sheet",
+      "sort_order": 185
+    },
+    {
+      "code": "ISF_07.03.06-01",
+      "artifact_code": "ISF_07.03.06",
+      "name": "Financial Disclosure Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.10 Financial Disclosure Form",
+      "sort_order": 186
+    },
+    {
+      "code": "ISF_07.03.06-02",
+      "artifact_code": "ISF_07.03.06",
+      "name": "Conflict of Interest (COI)",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.10 Financial Disclosure Form",
+      "sort_order": 187
+    },
+    {
+      "code": "ISF_07.03.07-01",
+      "artifact_code": "ISF_07.03.07",
+      "name": "Form FDA 1572 or equivalent",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.08 Form FDA 1572",
+      "sort_order": 188
+    },
+    {
+      "code": "ISF_07.03.08-01",
+      "artifact_code": "ISF_07.03.08",
+      "name": "Investigators Agreement (Device)",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.19 Investigators Agreement (Device)",
+      "sort_order": 189
+    },
+    {
+      "code": "ISF_07.03.08-02",
+      "artifact_code": "ISF_07.03.08",
+      "name": "Form FDA 3654",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.19 Investigators Agreement (Device)",
+      "sort_order": 190
+    },
+    {
+      "code": "ISF_07.03.09-01",
+      "artifact_code": "ISF_07.03.09",
+      "name": "Data Privacy Agreement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.02.11 Data Privacy Agreement",
+      "sort_order": 191
+    },
+    {
+      "code": "ISF_07.03.10-01",
+      "artifact_code": "ISF_07.03.10",
+      "name": "Data Management Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 192
+    },
+    {
+      "code": "ISF_07.03.10-02",
+      "artifact_code": "ISF_07.03.10",
+      "name": "Data Sharing Plan",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 193
+    },
+    {
+      "code": "ISF_07.03.11-01",
+      "artifact_code": "ISF_07.03.11",
+      "name": "Protocol Amendment Signature Page",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Protocol Amendment Signature Page",
+      "sort_order": 194
+    },
+    {
+      "code": "ISF_07.03.12-01",
+      "artifact_code": "ISF_07.03.12",
+      "name": "Protocol Signature Page",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.02 Protocol Signature Page",
+      "sort_order": 195
+    },
+    {
+      "code": "ISF_07.04.01-01",
+      "artifact_code": "ISF_07.04.01",
+      "name": "Laboratory Agreement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.02.14 Other Financial Agreements",
+      "sort_order": 196
+    },
+    {
+      "code": "ISF_07.04.01-02",
+      "artifact_code": "ISF_07.04.01",
+      "name": "Other Agreement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.02.14 Other Financial Agreements",
+      "sort_order": 197
+    },
+    {
+      "code": "ISF_07.04.01-03",
+      "artifact_code": "ISF_07.04.01",
+      "name": "Pharmacy Agreement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.02.14 Other Financial Agreements",
+      "sort_order": 198
+    },
+    {
+      "code": "ISF_07.04.02-01",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Budget",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 199
+    },
+    {
+      "code": "ISF_07.04.02-02",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Billing Grid",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 200
+    },
+    {
+      "code": "ISF_07.04.02-03",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Invoice",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 201
+    },
+    {
+      "code": "ISF_07.04.02-04",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Other Financial Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 202
+    },
+    {
+      "code": "ISF_07.04.02-05",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Payment",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 203
+    },
+    {
+      "code": "ISF_07.04.02-06",
+      "artifact_code": "ISF_07.04.02",
+      "name": "Receipt",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 204
+    },
+    {
+      "code": "ISF_07.05.01-01",
+      "artifact_code": "ISF_07.05.01",
+      "name": "Principal Investigator CV",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.04 Principal Investigator Curriculum Vitae",
+      "sort_order": 205
+    },
+    {
+      "code": "ISF_07.05.01-02",
+      "artifact_code": "ISF_07.05.01",
+      "name": "Principal Investigator Affiliation Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.04 Principal Investigator Curriculum Vitae",
+      "sort_order": 206
+    },
+    {
+      "code": "ISF_07.05.01-03",
+      "artifact_code": "ISF_07.05.01",
+      "name": "Principal Investigator Biographical Sketch",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.04 Principal Investigator Curriculum Vitae",
+      "sort_order": 207
+    },
+    {
+      "code": "ISF_07.05.02-01",
+      "artifact_code": "ISF_07.05.02",
+      "name": "Sub-Investigator CV",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.05 Sub Investigator Curriculum Vitae",
+      "sort_order": 208
+    },
+    {
+      "code": "ISF_07.05.02-02",
+      "artifact_code": "ISF_07.05.02",
+      "name": "Sub-Investigator Affiliation Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.05 Sub Investigator Curriculum Vitae",
+      "sort_order": 209
+    },
+    {
+      "code": "ISF_07.05.02-03",
+      "artifact_code": "ISF_07.05.02",
+      "name": "Sub-Investigator Biographical Sketch",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.05 Sub Investigator Curriculum Vitae",
+      "sort_order": 210
+    },
+    {
+      "code": "ISF_07.05.03-01",
+      "artifact_code": "ISF_07.05.03",
+      "name": "Other CV",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.06 Other Curriculum Vitae",
+      "sort_order": 211
+    },
+    {
+      "code": "ISF_07.05.03-02",
+      "artifact_code": "ISF_07.05.03",
+      "name": "Other Affiliation Form",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.06 Other Curriculum Vitae",
+      "sort_order": 212
+    },
+    {
+      "code": "ISF_07.05.03-03",
+      "artifact_code": "ISF_07.05.03",
+      "name": "Other Biographical Sketch",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.06 Other Curriculum Vitae",
+      "sort_order": 213
+    },
+    {
+      "code": "ISF_07.06.01-01",
+      "artifact_code": "ISF_07.06.01",
+      "name": "DEA License",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 214
+    },
+    {
+      "code": "ISF_07.06.01-02",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Evidence of Registration",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 215
+    },
+    {
+      "code": "ISF_07.06.01-03",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Medical License",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 216
+    },
+    {
+      "code": "ISF_07.06.01-04",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Professional License",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 217
+    },
+    {
+      "code": "ISF_07.06.01-05",
+      "artifact_code": "ISF_07.06.01",
+      "name": "IATA Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 218
+    },
+    {
+      "code": "ISF_07.06.01-06",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Other Accreditation",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 219
+    },
+    {
+      "code": "ISF_07.06.01-07",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Other Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 220
+    },
+    {
+      "code": "ISF_07.06.01-08",
+      "artifact_code": "ISF_07.06.01",
+      "name": "Site Staff Qualification Supporting Information",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.07 Site Staff Qualification Supporting Information",
+      "sort_order": 221
+    },
+    {
+      "code": "ISF_07.07.01-01",
+      "artifact_code": "ISF_07.07.01",
+      "name": "Bloodborne Pathogen Evidence of Training",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 222
+    },
+    {
+      "code": "ISF_07.07.01-02",
+      "artifact_code": "ISF_07.07.01",
+      "name": "HIPAA Evidence of Training",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 223
+    },
+    {
+      "code": "ISF_07.07.01-03",
+      "artifact_code": "ISF_07.07.01",
+      "name": "Human Subjects Research Training (HSRP) Evidence of Training",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 224
+    },
+    {
+      "code": "ISF_07.07.01-04",
+      "artifact_code": "ISF_07.07.01",
+      "name": "ICH-GCP Evidence of Training",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 225
+    },
+    {
+      "code": "ISF_07.07.01-05",
+      "artifact_code": "ISF_07.07.01",
+      "name": "Site Evidence of Training",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 226
+    },
+    {
+      "code": "ISF_07.07.01-06",
+      "artifact_code": "ISF_07.07.01",
+      "name": "Site Training Attendance Sheet",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 227
+    },
+    {
+      "code": "ISF_07.07.01-07",
+      "artifact_code": "ISF_07.07.01",
+      "name": "Site Training Certificate",
+      "inclusion": "Core",
+      "tmf_artifact": "05.02.03 Site Evidence of Training",
+      "sort_order": 228
+    },
+    {
+      "code": "ISF_08.01.01-01",
+      "artifact_code": "ISF_08.01.01",
+      "name": "IP or Device Accountability Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.05 IP Accountability Documentation",
+      "sort_order": 229
+    },
+    {
+      "code": "ISF_08.01.01-02",
+      "artifact_code": "ISF_08.01.01",
+      "name": "IP or Device Return Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.05 IP Accountability Documentation",
+      "sort_order": 230
+    },
+    {
+      "code": "ISF_08.01.01-03",
+      "artifact_code": "ISF_08.01.01",
+      "name": "IP or Device Transfer Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.05 IP Accountability Documentation",
+      "sort_order": 231
+    },
+    {
+      "code": "ISF_08.01.01-04",
+      "artifact_code": "ISF_08.01.01",
+      "name": "Notification of IP or Device Transfer",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.05 IP Accountability Documentation",
+      "sort_order": 232
+    },
+    {
+      "code": "ISF_08.01.02-01",
+      "artifact_code": "ISF_08.01.02",
+      "name": "IP or Device Certificate of Destruction",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.11 IP Certificate of Destruction",
+      "sort_order": 233
+    },
+    {
+      "code": "ISF_08.01.02-02",
+      "artifact_code": "ISF_08.01.02",
+      "name": "IP or Device Destruction Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.11 IP Certificate of Destruction",
+      "sort_order": 234
+    },
+    {
+      "code": "ISF_08.02.01-01",
+      "artifact_code": "ISF_08.02.01",
+      "name": "Device Allocation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 235
+    },
+    {
+      "code": "ISF_08.02.01-02",
+      "artifact_code": "ISF_08.02.01",
+      "name": "IP Treatment Allocation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 236
+    },
+    {
+      "code": "ISF_08.02.01-03",
+      "artifact_code": "ISF_08.02.01",
+      "name": "Kit List",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 237
+    },
+    {
+      "code": "ISF_08.02.01-04",
+      "artifact_code": "ISF_08.02.01",
+      "name": "Randomization Envelopes",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 238
+    },
+    {
+      "code": "ISF_08.02.01-05",
+      "artifact_code": "ISF_08.02.01",
+      "name": "Randomization List",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 239
+    },
+    {
+      "code": "ISF_08.02.01-06",
+      "artifact_code": "ISF_08.02.01",
+      "name": "Treatment Decoding Form",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.01 IP Treatment Allocation Documentation",
+      "sort_order": 240
+    },
+    {
+      "code": "ISF_08.02.02-01",
+      "artifact_code": "ISF_08.02.02",
+      "name": "IP or Device Emergency Decoding Authorization",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.03 IP Treatment Decoding Documentation",
+      "sort_order": 241
+    },
+    {
+      "code": "ISF_08.02.02-02",
+      "artifact_code": "ISF_08.02.02",
+      "name": "IP or Device Treatment Decoding Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "06.03.03 IP Treatment Decoding Documentation",
+      "sort_order": 242
+    },
+    {
+      "code": "ISF_08.03.01-01",
+      "artifact_code": "ISF_08.03.01",
+      "name": "DEA 223",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 243
+    },
+    {
+      "code": "ISF_08.03.01-02",
+      "artifact_code": "ISF_08.03.01",
+      "name": "GMP Certificate",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 244
+    },
+    {
+      "code": "ISF_08.03.01-03",
+      "artifact_code": "ISF_08.03.01",
+      "name": "GMP Manufacturer's Licensing",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 245
+    },
+    {
+      "code": "ISF_08.03.01-04",
+      "artifact_code": "ISF_08.03.01",
+      "name": "GMP Statement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 246
+    },
+    {
+      "code": "ISF_08.03.01-05",
+      "artifact_code": "ISF_08.03.01",
+      "name": "IP Verification Statement",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 247
+    },
+    {
+      "code": "ISF_08.03.01-06",
+      "artifact_code": "ISF_08.03.01",
+      "name": "Manufacturing Authorization",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 248
+    },
+    {
+      "code": "ISF_08.03.01-07",
+      "artifact_code": "ISF_08.03.01",
+      "name": "Manufacturer's Certificate of Compliance",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 249
+    },
+    {
+      "code": "ISF_08.03.01-08",
+      "artifact_code": "ISF_08.03.01",
+      "name": "Other Certification",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 250
+    },
+    {
+      "code": "ISF_08.03.01-09",
+      "artifact_code": "ISF_08.03.01",
+      "name": "TSE Certificate",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.02.03 IP Verification Statements",
+      "sort_order": 251
+    },
+    {
+      "code": "ISF_08.03.02-01",
+      "artifact_code": "ISF_08.03.02",
+      "name": "QP Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "06.02.01 QP (Qualified Person) Certification",
+      "sort_order": 252
+    },
+    {
+      "code": "ISF_08.04.01-01",
+      "artifact_code": "ISF_08.04.01",
+      "name": "IP or Device Evidence of Relabeling",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 253
+    },
+    {
+      "code": "ISF_08.04.01-02",
+      "artifact_code": "ISF_08.04.01",
+      "name": "IP or Device Relabeling Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 254
+    },
+    {
+      "code": "ISF_08.04.01-03",
+      "artifact_code": "ISF_08.04.01",
+      "name": "Notification of IP or Device Relabeling",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.07 IP Re labeling Documentation",
+      "sort_order": 255
+    },
+    {
+      "code": "ISF_08.04.02-01",
+      "artifact_code": "ISF_08.04.02",
+      "name": "IP or Device Master Label",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.03 IP Sample Label",
+      "sort_order": 256
+    },
+    {
+      "code": "ISF_08.04.02-02",
+      "artifact_code": "ISF_08.04.02",
+      "name": "IP or Device Sample Label",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.03 IP Sample Label",
+      "sort_order": 257
+    },
+    {
+      "code": "ISF_08.05.01-01",
+      "artifact_code": "ISF_08.05.01",
+      "name": "IP or Device Calibration Certificate",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.03 Maintenance Logs",
+      "sort_order": 258
+    },
+    {
+      "code": "ISF_08.05.01-02",
+      "artifact_code": "ISF_08.05.01",
+      "name": "IP or Device Calibration Log",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.03 Maintenance Logs",
+      "sort_order": 259
+    },
+    {
+      "code": "ISF_08.05.01-03",
+      "artifact_code": "ISF_08.05.01",
+      "name": "IP or Device Maintenance Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.03 Maintenance Logs",
+      "sort_order": 260
+    },
+    {
+      "code": "ISF_08.05.01-04",
+      "artifact_code": "ISF_08.05.01",
+      "name": "IP or Device Maintenance Log",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.03 Maintenance Logs",
+      "sort_order": 261
+    },
+    {
+      "code": "ISF_08.06.01-01",
+      "artifact_code": "ISF_08.06.01",
+      "name": "Device Deficiency Report",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.09 IP Quality Complaint Form",
+      "sort_order": 262
+    },
+    {
+      "code": "ISF_08.06.01-02",
+      "artifact_code": "ISF_08.06.01",
+      "name": "IP Quality Complaint Form",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.09 IP Quality Complaint Form",
+      "sort_order": 263
+    },
+    {
+      "code": "ISF_08.06.02-01",
+      "artifact_code": "ISF_08.06.02",
+      "name": "IP or Device Evidence of Recall",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 264
+    },
+    {
+      "code": "ISF_08.06.02-02",
+      "artifact_code": "ISF_08.06.02",
+      "name": "IP or Device Recall Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 265
+    },
+    {
+      "code": "ISF_08.06.02-03",
+      "artifact_code": "ISF_08.06.02",
+      "name": "Notification of IP or Device Recall",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.08 IP Recall Documentation",
+      "sort_order": 266
+    },
+    {
+      "code": "ISF_08.07.01-01",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Acknowledgement of Receipt",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 267
+    },
+    {
+      "code": "ISF_08.07.01-02",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Approval to Ship",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 268
+    },
+    {
+      "code": "ISF_08.07.01-03",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Invoice",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 269
+    },
+    {
+      "code": "ISF_08.07.01-04",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Shipment Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 270
+    },
+    {
+      "code": "ISF_08.07.01-05",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Packaging Order",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 271
+    },
+    {
+      "code": "ISF_08.07.01-06",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Shipment Request Form",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 272
+    },
+    {
+      "code": "ISF_08.07.01-07",
+      "artifact_code": "ISF_08.07.01",
+      "name": "IP or Device Temperature (TempTale) Monitoring",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 273
+    },
+    {
+      "code": "ISF_08.07.01-08",
+      "artifact_code": "ISF_08.07.01",
+      "name": "Significant Supply Disruption Log",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.04 IP Shipment Documentation",
+      "sort_order": 274
+    },
+    {
+      "code": "ISF_08.08.01-01",
+      "artifact_code": "ISF_08.08.01",
+      "name": "Expiry Extension",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.12 IP Retest and Expiry Documentation",
+      "sort_order": 275
+    },
+    {
+      "code": "ISF_08.08.01-02",
+      "artifact_code": "ISF_08.08.01",
+      "name": "IP or Device Retest and Expiry Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.12 IP Retest and Expiry Documentation",
+      "sort_order": 276
+    },
+    {
+      "code": "ISF_08.08.01-03",
+      "artifact_code": "ISF_08.08.01",
+      "name": "IP or Device Stability Confirmation",
+      "inclusion": "Core",
+      "tmf_artifact": "06.01.12 IP Retest and Expiry Documentation",
+      "sort_order": 277
+    },
+    {
+      "code": "ISF_08.09.01-01",
+      "artifact_code": "ISF_08.09.01",
+      "name": "Controlled IP Storage Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.01 IP Storage Condition Documentation",
+      "sort_order": 278
+    },
+    {
+      "code": "ISF_08.09.01-02",
+      "artifact_code": "ISF_08.09.01",
+      "name": "IP Storage Condition Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.01 IP Storage Condition Documentation",
+      "sort_order": 279
+    },
+    {
+      "code": "ISF_08.09.01-03",
+      "artifact_code": "ISF_08.09.01",
+      "name": "Temperature Log",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.01 IP Storage Condition Documentation",
+      "sort_order": 280
+    },
+    {
+      "code": "ISF_08.09.02-01",
+      "artifact_code": "ISF_08.09.02",
+      "name": "IP or Device Approval For Use (following temp excursion)",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.02 IP Storage Condition Excursion Documentation",
+      "sort_order": 281
+    },
+    {
+      "code": "ISF_08.09.02-02",
+      "artifact_code": "ISF_08.09.02",
+      "name": "IP or Device Storage Condition Excursion Document",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.02 IP Storage Condition Excursion Documentation",
+      "sort_order": 282
+    },
+    {
+      "code": "ISF_08.09.02-03",
+      "artifact_code": "ISF_08.09.02",
+      "name": "IP or Device Temperature Excursion Form",
+      "inclusion": "Core",
+      "tmf_artifact": "06.04.02 IP Storage Condition Excursion Documentation",
+      "sort_order": 283
+    },
+    {
+      "code": "ISF_08.10.01-01",
+      "artifact_code": "ISF_08.10.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "06.07.01 Relevant Communications",
+      "sort_order": 284
+    },
+    {
+      "code": "ISF_09.01.01-01",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply Acknowledgement of Receipt",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 285
+    },
+    {
+      "code": "ISF_09.01.01-02",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply Approval to Ship",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 286
+    },
+    {
+      "code": "ISF_09.01.01-03",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply Packaging Order",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 287
+    },
+    {
+      "code": "ISF_09.01.01-04",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply Shipment Request Form",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 288
+    },
+    {
+      "code": "ISF_09.01.01-05",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply  Shipment Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 289
+    },
+    {
+      "code": "ISF_09.01.01-06",
+      "artifact_code": "ISF_09.01.01",
+      "name": "Trial Supply Trial Supply Invoice",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.02 Non-IP Shipment Documentation",
+      "sort_order": 290
+    },
+    {
+      "code": "ISF_09.01.02-01",
+      "artifact_code": "ISF_09.01.02",
+      "name": "Trial Supply Acknowledgement of Return",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.03 Non-IP Return Documentation",
+      "sort_order": 291
+    },
+    {
+      "code": "ISF_09.01.02-02",
+      "artifact_code": "ISF_09.01.02",
+      "name": "Trial Supply Return Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.03 Non-IP Return Documentation",
+      "sort_order": 292
+    },
+    {
+      "code": "ISF_09.01.02-03",
+      "artifact_code": "ISF_09.01.02",
+      "name": "Trial Supply Return Form",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.03 Non-IP Return Documentation",
+      "sort_order": 293
+    },
+    {
+      "code": "ISF_09.02.01-01",
+      "artifact_code": "ISF_09.02.01",
+      "name": "Trial Supply Storage Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.04 Non-IP Storage Documentation",
+      "sort_order": 294
+    },
+    {
+      "code": "ISF_09.02.01-02",
+      "artifact_code": "ISF_09.02.01",
+      "name": "Trial Supply Storage Condition Excursion Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "06.05.04 Non-IP Storage Documentation",
+      "sort_order": 295
+    },
+    {
+      "code": "ISF_09.03.01-01",
+      "artifact_code": "ISF_09.03.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "06.07.01 Relevant Communications",
+      "sort_order": 296
+    },
+    {
+      "code": "ISF_10.01.01-01",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Biologic Supply Import",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 297
+    },
+    {
+      "code": "ISF_10.01.01-02",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Biosafety Statements",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 298
+    },
+    {
+      "code": "ISF_10.01.01-03",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Customs Statements",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 299
+    },
+    {
+      "code": "ISF_10.01.01-04",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Proforma Invoices",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 300
+    },
+    {
+      "code": "ISF_10.01.01-05",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Secure Handling of Material and Data",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 301
+    },
+    {
+      "code": "ISF_10.01.01-06",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Supply Import Documentation",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 302
+    },
+    {
+      "code": "ISF_10.01.01-07",
+      "artifact_code": "ISF_10.01.01",
+      "name": "Supply Import Licenses",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.06 Supply Import Documentation",
+      "sort_order": 303
+    },
+    {
+      "code": "ISF_10.01.02-01",
+      "artifact_code": "ISF_10.01.02",
+      "name": "Sample Import or Export Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 304
+    },
+    {
+      "code": "ISF_10.01.02-02",
+      "artifact_code": "ISF_10.01.02",
+      "name": "Specimen Export Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 305
+    },
+    {
+      "code": "ISF_10.01.02-03",
+      "artifact_code": "ISF_10.01.02",
+      "name": "Specimen Import Documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 306
+    },
+    {
+      "code": "ISF_10.01.02-04",
+      "artifact_code": "ISF_10.01.02",
+      "name": "Sample Log",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 307
+    },
+    {
+      "code": "ISF_10.01.02-05",
+      "artifact_code": "ISF_10.01.02",
+      "name": "Specimen Log",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.04 Sample Import or Export Documentation",
+      "sort_order": 308
+    },
+    {
+      "code": "ISF_10.02.01-01",
+      "artifact_code": "ISF_10.02.01",
+      "name": "Normal Ranges",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.04 Normal Ranges",
+      "sort_order": 309
+    },
+    {
+      "code": "ISF_10.03.01-01",
+      "artifact_code": "ISF_10.03.01",
+      "name": "CAP Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 310
+    },
+    {
+      "code": "ISF_10.03.01-02",
+      "artifact_code": "ISF_10.03.01",
+      "name": "CLIA Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 311
+    },
+    {
+      "code": "ISF_10.03.01-03",
+      "artifact_code": "ISF_10.03.01",
+      "name": "ISO Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 312
+    },
+    {
+      "code": "ISF_10.03.01-04",
+      "artifact_code": "ISF_10.03.01",
+      "name": "Other Accreditation",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 313
+    },
+    {
+      "code": "ISF_10.03.01-05",
+      "artifact_code": "ISF_10.03.01",
+      "name": "Other Certification",
+      "inclusion": "Core",
+      "tmf_artifact": "08.01.01 Certification or Accreditation",
+      "sort_order": 314
+    },
+    {
+      "code": "ISF_10.03.02-01",
+      "artifact_code": "ISF_10.03.02",
+      "name": "Facility CV",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.07 Head of Facility Curriculum Vitae",
+      "sort_order": 315
+    },
+    {
+      "code": "ISF_10.03.02-02",
+      "artifact_code": "ISF_10.03.02",
+      "name": "Head of Facility Curriculum Vitae",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.07 Head of Facility Curriculum Vitae",
+      "sort_order": 316
+    },
+    {
+      "code": "ISF_10.03.02-03",
+      "artifact_code": "ISF_10.03.02",
+      "name": "Other Curriculum Vitae",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.07 Head of Facility Curriculum Vitae",
+      "sort_order": 317
+    },
+    {
+      "code": "ISF_10.04.01-01",
+      "artifact_code": "ISF_10.04.01",
+      "name": "Biorepository",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 318
+    },
+    {
+      "code": "ISF_10.04.01-02",
+      "artifact_code": "ISF_10.04.01",
+      "name": "Destruction Records",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 319
+    },
+    {
+      "code": "ISF_10.04.01-03",
+      "artifact_code": "ISF_10.04.01",
+      "name": "Dispatch Form",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 320
+    },
+    {
+      "code": "ISF_10.04.01-04",
+      "artifact_code": "ISF_10.04.01",
+      "name": "Inventory From Lab",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 321
+    },
+    {
+      "code": "ISF_10.04.01-05",
+      "artifact_code": "ISF_10.04.01",
+      "name": "Record of Retained Samples",
+      "inclusion": "Core",
+      "tmf_artifact": "08.02.05 Record of Retained Samples",
+      "sort_order": 322
+    },
+    {
+      "code": "ISF_10.05.01-01",
+      "artifact_code": "ISF_10.05.01",
+      "name": "Biochemical Testing Results",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 323
+    },
+    {
+      "code": "ISF_10.05.01-02",
+      "artifact_code": "ISF_10.05.01",
+      "name": "Imaging Upload",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 324
+    },
+    {
+      "code": "ISF_10.05.01-03",
+      "artifact_code": "ISF_10.05.01",
+      "name": "Independent Rater Data",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 325
+    },
+    {
+      "code": "ISF_10.05.01-04",
+      "artifact_code": "ISF_10.05.01",
+      "name": "Laboratory Results",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 326
+    },
+    {
+      "code": "ISF_10.05.01-05",
+      "artifact_code": "ISF_10.05.01",
+      "name": "Results Documentation",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.01.03 Laboratory Results Document",
+      "sort_order": 327
+    },
+    {
+      "code": "ISF_10.06.01-01",
+      "artifact_code": "ISF_10.06.01",
+      "name": "Sample Storage Condition Log",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.02.03 Sample Storage Condition Log",
+      "sort_order": 328
+    },
+    {
+      "code": "ISF_10.06.01-02",
+      "artifact_code": "ISF_10.06.01",
+      "name": "Sample Storage Condition Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "08.02.03 Sample Storage Condition Log",
+      "sort_order": 329
+    },
+    {
+      "code": "ISF_10.07.01-01",
+      "artifact_code": "ISF_10.07.01",
+      "name": "Other Testing Facility Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 330
+    },
+    {
+      "code": "ISF_10.08.01-01",
+      "artifact_code": "ISF_10.08.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "08.03.01 Relevant Communications",
+      "sort_order": 331
+    },
+    {
+      "code": "ISF_11.01.01-01",
+      "artifact_code": "ISF_11.01.01",
+      "name": "External Monitoring Log",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.04 Visit Log",
+      "sort_order": 332
+    },
+    {
+      "code": "ISF_11.01.01-02",
+      "artifact_code": "ISF_11.01.01",
+      "name": "Internal Monitoring Log",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.04 Visit Log",
+      "sort_order": 333
+    },
+    {
+      "code": "ISF_11.01.01-03",
+      "artifact_code": "ISF_11.01.01",
+      "name": "Monitoring Log",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.04 Visit Log",
+      "sort_order": 334
+    },
+    {
+      "code": "ISF_11.02.01-01",
+      "artifact_code": "ISF_11.02.01",
+      "name": "Pre Trial Visit Confirmation Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 335
+    },
+    {
+      "code": "ISF_11.02.01-02",
+      "artifact_code": "ISF_11.02.01",
+      "name": "Pre Trial Visit Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 336
+    },
+    {
+      "code": "ISF_11.02.01-03",
+      "artifact_code": "ISF_11.02.01",
+      "name": "Pre Trial Visit Follow Up Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 337
+    },
+    {
+      "code": "ISF_11.02.01-04",
+      "artifact_code": "ISF_11.02.01",
+      "name": "Pre Trial Visit Waiver",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 338
+    },
+    {
+      "code": "ISF_11.02.01-05",
+      "artifact_code": "ISF_11.02.01",
+      "name": "Site Selection Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.01.04 Pre Trial Monitoring Report",
+      "sort_order": 339
+    },
+    {
+      "code": "ISF_11.03.01-01",
+      "artifact_code": "ISF_11.03.01",
+      "name": "Initiation Visit Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 340
+    },
+    {
+      "code": "ISF_11.03.01-02",
+      "artifact_code": "ISF_11.03.01",
+      "name": "Trial Initiation Monitoring Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 341
+    },
+    {
+      "code": "ISF_11.03.01-03",
+      "artifact_code": "ISF_11.03.01",
+      "name": "Trial Initiation Visit Confirmation Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 342
+    },
+    {
+      "code": "ISF_11.03.01-04",
+      "artifact_code": "ISF_11.03.01",
+      "name": "Trial Initiation Visit Follow Up Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 343
+    },
+    {
+      "code": "ISF_11.03.01-05",
+      "artifact_code": "ISF_11.03.01",
+      "name": "Trial Initiation Visit Waiver",
+      "inclusion": "Core",
+      "tmf_artifact": "05.03.01 Trial Initiation Monitoring Report",
+      "sort_order": 344
+    },
+    {
+      "code": "ISF_11.04.01-01",
+      "artifact_code": "ISF_11.04.01",
+      "name": "Internal Visit Monitoring Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.03 Monitoring Visit Report",
+      "sort_order": 345
+    },
+    {
+      "code": "ISF_11.04.01-02",
+      "artifact_code": "ISF_11.04.01",
+      "name": "Interim Visit Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.03 Monitoring Visit Report",
+      "sort_order": 346
+    },
+    {
+      "code": "ISF_11.04.01-03",
+      "artifact_code": "ISF_11.04.01",
+      "name": "Interim Monitoring Visit Confirmation Letter",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.03 Monitoring Visit Report",
+      "sort_order": 347
+    },
+    {
+      "code": "ISF_11.04.01-04",
+      "artifact_code": "ISF_11.04.01",
+      "name": "Interim Monitoring Visit Follow Up Letter",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.03 Monitoring Visit Report",
+      "sort_order": 348
+    },
+    {
+      "code": "ISF_11.05.01-01",
+      "artifact_code": "ISF_11.05.01",
+      "name": "Close Out Visit Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.08 Final Trial Close Out Monitoring Report",
+      "sort_order": 349
+    },
+    {
+      "code": "ISF_11.05.01-02",
+      "artifact_code": "ISF_11.05.01",
+      "name": "Close Out Visit Confirmation Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.08 Final Trial Close Out Monitoring Report",
+      "sort_order": 350
+    },
+    {
+      "code": "ISF_11.05.01-03",
+      "artifact_code": "ISF_11.05.01",
+      "name": "Close Out Visit Follow Up Letter",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.08 Final Trial Close Out Monitoring Report",
+      "sort_order": 351
+    },
+    {
+      "code": "ISF_11.05.01-04",
+      "artifact_code": "ISF_11.05.01",
+      "name": "Final Trial Close Out Monitoring Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.08 Final Trial Close Out Monitoring Report",
+      "sort_order": 352
+    },
+    {
+      "code": "ISF_11.06.01-01",
+      "artifact_code": "ISF_11.06.01",
+      "name": "Audit Materials",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.05 Additional Monitoring Activity",
+      "sort_order": 353
+    },
+    {
+      "code": "ISF_11.06.01-02",
+      "artifact_code": "ISF_11.06.01",
+      "name": "Other Monitoring Document",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.05 Additional Monitoring Activity",
+      "sort_order": 354
+    },
+    {
+      "code": "ISF_11.06.01-03",
+      "artifact_code": "ISF_11.06.01",
+      "name": "Non-Routine Monitoring Visit Confirmation Letter",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.05 Additional Monitoring Activity",
+      "sort_order": 355
+    },
+    {
+      "code": "ISF_11.06.01-04",
+      "artifact_code": "ISF_11.06.01",
+      "name": "Non-Routine Monitoring Visit Follow Up Letter",
+      "inclusion": "Recommended",
+      "tmf_artifact": "05.04.05 Additional Monitoring Activity",
+      "sort_order": 356
+    },
+    {
+      "code": "ISF_12.01.01-01",
+      "artifact_code": "ISF_12.01.01",
+      "name": "AE Report",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 357
+    },
+    {
+      "code": "ISF_12.01.01-02",
+      "artifact_code": "ISF_12.01.01",
+      "name": "Pregnancy Report",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 358
+    },
+    {
+      "code": "ISF_12.01.01-03",
+      "artifact_code": "ISF_12.01.01",
+      "name": "Safety Event Log",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 359
+    },
+    {
+      "code": "ISF_12.01.01-04",
+      "artifact_code": "ISF_12.01.01",
+      "name": "Site Safety Report",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 360
+    },
+    {
+      "code": "ISF_12.01.01-05",
+      "artifact_code": "ISF_12.01.01",
+      "name": "SPEI Report",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 361
+    },
+    {
+      "code": "ISF_12.01.01-06",
+      "artifact_code": "ISF_12.01.01",
+      "name": "Unanticipated Device Report",
+      "inclusion": "Core",
+      "tmf_artifact": null,
+      "sort_order": 362
+    },
+    {
+      "code": "ISF_12.02.01-01",
+      "artifact_code": "ISF_12.02.01",
+      "name": "Expedited Sponsor Safety Report",
+      "inclusion": "Core",
+      "tmf_artifact": "07.02.01 Expedited Safety Report",
+      "sort_order": 363
+    },
+    {
+      "code": "ISF_12.02.02-01",
+      "artifact_code": "ISF_12.02.02",
+      "name": "Notification to Investigators of Safety Information",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.09 Notification to Investigators of Safety Information",
+      "sort_order": 364
+    },
+    {
+      "code": "ISF_12.02.02-02",
+      "artifact_code": "ISF_12.02.02",
+      "name": "Sponsor Safety Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.09 Notification to Investigators of Safety Information",
+      "sort_order": 365
+    },
+    {
+      "code": "ISF_12.02.02-03",
+      "artifact_code": "ISF_12.02.02",
+      "name": "Unanticipated Problem Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.09 Notification to Investigators of Safety Information",
+      "sort_order": 366
+    },
+    {
+      "code": "ISF_12.02.03-01",
+      "artifact_code": "ISF_12.02.03",
+      "name": "Annual Safety Report (ASR)",
+      "inclusion": "Core",
+      "tmf_artifact": "07.01.02 Pharmacovigilance Database Line Listing",
+      "sort_order": 367
+    },
+    {
+      "code": "ISF_12.02.03-02",
+      "artifact_code": "ISF_12.02.03",
+      "name": "Developmental Safety Update Report (DSUR)",
+      "inclusion": "Core",
+      "tmf_artifact": "07.01.02 Pharmacovigilance Database Line Listing",
+      "sort_order": 368
+    },
+    {
+      "code": "ISF_12.02.03-03",
+      "artifact_code": "ISF_12.02.03",
+      "name": "Sponsor Safety Report Listing",
+      "inclusion": "Core",
+      "tmf_artifact": "07.01.02 Pharmacovigilance Database Line Listing",
+      "sort_order": 369
+    },
+    {
+      "code": "ISF_12.03.01-01",
+      "artifact_code": "ISF_12.03.01",
+      "name": "Data and Safety Monitoring Report",
+      "inclusion": "Recommended",
+      "tmf_artifact": null,
+      "sort_order": 370
+    },
+    {
+      "code": "ISF_12.04.01-01",
+      "artifact_code": "ISF_12.04.01",
+      "name": "Relevant Communications",
+      "inclusion": "Core",
+      "tmf_artifact": "07.03.01 Relevant Communications",
+      "sort_order": 371
+    },
+    {
+      "code": "ISF_13.01.01-01",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Deviation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 372
+    },
+    {
+      "code": "ISF_13.01.01-02",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Other Deviation Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 373
+    },
+    {
+      "code": "ISF_13.01.01-03",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Other Deviation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 374
+    },
+    {
+      "code": "ISF_13.01.01-04",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Other Deviation Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 375
+    },
+    {
+      "code": "ISF_13.01.01-05",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Protocol Deviation Log",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 376
+    },
+    {
+      "code": "ISF_13.01.01-06",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Protocol Deviation Document",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 377
+    },
+    {
+      "code": "ISF_13.01.01-07",
+      "artifact_code": "ISF_13.01.01",
+      "name": "Protocol Deviation Report",
+      "inclusion": "Core",
+      "tmf_artifact": "05.04.06 Protocol Deviations",
+      "sort_order": 378
+    },
+    {
+      "code": "ISF_13.02.01-01",
+      "artifact_code": "ISF_13.02.01",
+      "name": "System Account Management Log",
+      "inclusion": "Core",
+      "tmf_artifact": "10.04.01 System Account Management",
+      "sort_order": 379
+    },
+    {
+      "code": "ISF_13.02.01-02",
+      "artifact_code": "ISF_13.02.01",
+      "name": "System Account Management",
+      "inclusion": "Core",
+      "tmf_artifact": "10.04.01 System Account Management",
+      "sort_order": 380
+    },
+    {
+      "code": "ISF_13.02.01-03",
+      "artifact_code": "ISF_13.02.01",
+      "name": "System Account Management Document",
+      "inclusion": "Core",
+      "tmf_artifact": "10.04.01 System Account Management",
+      "sort_order": 381
+    },
+    {
+      "code": "ISF_13.03.01-01",
+      "artifact_code": "ISF_13.03.01",
+      "name": "Data Clarification Document",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 382
+    },
+    {
+      "code": "ISF_13.03.01-02",
+      "artifact_code": "ISF_13.03.01",
+      "name": "Data Clarification Listing",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 383
+    },
+    {
+      "code": "ISF_13.03.01-03",
+      "artifact_code": "ISF_13.03.01",
+      "name": "Data Clarification Form",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 384
+    },
+    {
+      "code": "ISF_13.03.01-04",
+      "artifact_code": "ISF_13.03.01",
+      "name": "Data Query Form",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 385
+    },
+    {
+      "code": "ISF_13.03.02-01",
+      "artifact_code": "ISF_13.03.02",
+      "name": "Data Correction Document",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 386
+    },
+    {
+      "code": "ISF_13.03.02-02",
+      "artifact_code": "ISF_13.03.02",
+      "name": "Documentation of Corrections to Entered Data",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 387
+    },
+    {
+      "code": "ISF_13.03.02-03",
+      "artifact_code": "ISF_13.03.02",
+      "name": "Self evident correction documentation",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.04 Documentation of Corrections to Entered Data",
+      "sort_order": 388
+    },
+    {
+      "code": "ISF_13.03.03-01",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Data Extract",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 389
+    },
+    {
+      "code": "ISF_13.03.03-02",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Final Participant CRFs",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 390
+    },
+    {
+      "code": "ISF_13.03.03-03",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Final Participant Data",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 391
+    },
+    {
+      "code": "ISF_13.03.03-04",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Site Level Device Extract",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 392
+    },
+    {
+      "code": "ISF_13.03.03-05",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Site Level Source Data Worksheet",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 393
+    },
+    {
+      "code": "ISF_13.03.03-06",
+      "artifact_code": "ISF_13.03.03",
+      "name": "Final Participant CRFs Acknowledgement of Receipt",
+      "inclusion": "Core",
+      "tmf_artifact": "10.02.05 Final Subject Data",
+      "sort_order": 394
+    },
+    {
+      "code": "ISF_13.04.01-01",
+      "artifact_code": "ISF_13.04.01",
+      "name": "Administrative Interim Unblinding Request Form",
+      "inclusion": "Core",
+      "tmf_artifact": "11.02.06 End of Trial or Interim Unblinding",
+      "sort_order": 395
+    },
+    {
+      "code": "ISF_13.04.01-02",
+      "artifact_code": "ISF_13.04.01",
+      "name": "End of Trial or Interim Unblinding Document",
+      "inclusion": "Core",
+      "tmf_artifact": "11.02.06 End of Trial or Interim Unblinding",
+      "sort_order": 396
+    },
+    {
+      "code": "ISF_13.04.01-03",
+      "artifact_code": "ISF_13.04.01",
+      "name": "Results Release Authorization Memorandum",
+      "inclusion": "Core",
+      "tmf_artifact": "11.02.06 End of Trial or Interim Unblinding",
+      "sort_order": 397
+    },
+    {
+      "code": "ISF_13.04.01-04",
+      "artifact_code": "ISF_13.04.01",
+      "name": "Unblinding Document",
+      "inclusion": "Core",
+      "tmf_artifact": "11.02.06 End of Trial or Interim Unblinding",
+      "sort_order": 398
+    },
+    {
+      "code": "ISF_14.01.01-01",
+      "artifact_code": "ISF_14.01.01",
+      "name": "Relevant Communication",
+      "inclusion": "Core",
+      "tmf_artifact": "Varied",
+      "sort_order": 399
+    },
+    {
+      "code": "ISF_14.02.01-01",
+      "artifact_code": "ISF_14.02.01",
+      "name": "Filenote",
+      "inclusion": "Core",
+      "tmf_artifact": "Varied",
+      "sort_order": 400
+    }
+  ]
+}

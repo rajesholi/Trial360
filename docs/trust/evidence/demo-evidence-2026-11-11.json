@@ -1,0 +1,55 @@
+{
+  "run_at": "2026-11-11T07:03:48.262Z",
+  "environment": "DEV",
+  "documents": 600,
+  "file_kb": 200,
+  "seed_seconds": 34.749,
+  "zones_used": 11,
+  "artifacts_used": 250,
+  "ko1": {
+    "model": "TMF Reference Model",
+    "version": "3.3.1",
+    "zones": 11,
+    "sections": 48,
+    "artifacts": 250,
+    "zones_in_demo_study": 11,
+    "artifacts_in_demo_study": 250
+  },
+  "ko4_zip": {
+    "files": 600,
+    "expected": 600,
+    "missing": 0,
+    "bytes_identical": true,
+    "folders_not_in_rm_structure": 0,
+    "has_metadata_xlsx": true,
+    "zip_parts": 3,
+    "zip_mb": 91.1,
+    "server_seconds": 146.457,
+    "wall_seconds": 149.666,
+    "docs_per_second": 4.1,
+    "mb_per_second": 0.8
+  },
+  "ko4_transfer": {
+    "files": 600,
+    "manifest_mismatches": 0,
+    "audit_entries": 8,
+    "signed_approval": true,
+    "contents": [
+      "metadata.xlsx",
+      "audit-trail.xlsx",
+      "signatures.xlsx",
+      "manifest.json",
+      "TRANSFER-RECORD.txt"
+    ],
+    "zip_parts": 3,
+    "zip_mb": 91.1,
+    "server_seconds": 74.909,
+    "wall_seconds": 91.293
+  },
+  "audit_chain": {
+    "sponsor_rows": 14,
+    "sponsor_broken": 0,
+    "receiver_rows": 5,
+    "receiver_broken": 0
+  }
+}
